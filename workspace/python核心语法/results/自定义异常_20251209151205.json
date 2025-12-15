@@ -1,0 +1,383 @@
+{
+  "concept": "自定义异常",
+  "concept_slug": "自定义异常",
+  "topic": "python核心语法",
+  "quiz_time": "2025-12-09T15:12:05.275509",
+  "total_questions": 31,
+  "correct_count": 31,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "自定义异常最核心的定义是什么？",
+      "options": [
+        "由操作系统自动生成的运行时错误",
+        "程序员为满足特定需求而自行创建的异常类",
+        "编程语言内置的、用于处理所有错误的通用类",
+        "一种用于记录日志但不中断程序运行的工具"
+      ],
+      "user_answer": "程序员为满足特定需求而自行创建的异常类",
+      "correct_answer": "程序员为满足特定需求而自行创建的异常类",
+      "is_correct": true
+    },
+    {
+      "question": "在面向对象编程中，创建自定义异常类通常需要遵循什么关键原则？",
+      "options": [
+        "必须实现特定的接口",
+        "必须声明为静态类",
+        "必须继承自语言内置的异常基类",
+        "必须包含至少五个自定义方法"
+      ],
+      "user_answer": "必须继承自语言内置的异常基类",
+      "correct_answer": "必须继承自语言内置的异常基类",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪一项不属于自定义异常‘可定制性’的体现？",
+      "options": [
+        "为异常起一个有业务含义的名称",
+        "自定义异常被抛出时携带的错误信息",
+        "为异常类添加额外的属性以携带错误上下文",
+        "强制要求所有使用该异常的模块必须重启"
+      ],
+      "user_answer": "强制要求所有使用该异常的模块必须重启",
+      "correct_answer": "强制要求所有使用该异常的模块必须重启",
+      "is_correct": true
+    },
+    {
+      "question": "相比于使用通用的`ValueError`，抛出`AgeBelowZeroError`这样的自定义异常主要优势是什么？",
+      "options": [
+        "使代码的意图和错误语义更清晰明确",
+        "能完全防止程序崩溃",
+        "可以显著提升程序的运行速度",
+        "能够自动修复引发错误的逻辑"
+      ],
+      "user_answer": "使代码的意图和错误语义更清晰明确",
+      "correct_answer": "使代码的意图和错误语义更清晰明确",
+      "is_correct": true
+    },
+    {
+      "question": "通过创建不同的自定义异常类，可以对程序错误实现什么？",
+      "options": [
+        "完全消除所有潜在错误",
+        "进行精细化的分类和管理，便于不同级别的处理",
+        "确保错误信息自动翻译成多国语言",
+        "强制用户立即更新软件版本"
+      ],
+      "user_answer": "进行精细化的分类和管理，便于不同级别的处理",
+      "correct_answer": "进行精细化的分类和管理，便于不同级别的处理",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，自定义异常类通常继承自哪个基类？",
+      "options": [
+        "BaseException",
+        "Exception",
+        "Error",
+        "Object"
+      ],
+      "user_answer": "Exception",
+      "correct_answer": "Exception",
+      "is_correct": true
+    },
+    {
+      "question": "根据材料中的比喻，'迟到异常'、'未交作业异常'等自定义异常，相当于程序中的什么角色？",
+      "options": [
+        "异常处理器",
+        "抛出异常的对象",
+        "更具体、有针对性的异常类型",
+        "笼统的通用错误分类"
+      ],
+      "user_answer": "更具体、有针对性的异常类型",
+      "correct_answer": "更具体、有针对性的异常类型",
+      "is_correct": true
+    },
+    {
+      "question": "在Python代码示例中，自定义异常类`InvalidEmailError`的`__init__`方法接受什么参数？",
+      "options": [
+        "只接受一个`message`参数",
+        "只接受一个`email`参数",
+        "不接受任何参数",
+        "接受`email`和`message`两个参数，其中`message`有默认值"
+      ],
+      "user_answer": "接受`email`和`message`两个参数，其中`message`有默认值",
+      "correct_answer": "接受`email`和`message`两个参数，其中`message`有默认值",
+      "is_correct": true
+    },
+    {
+      "question": "使用自定义异常的主要好处是什么？",
+      "options": [
+        "减少代码行数",
+        "提高程序的运行速度",
+        "使异常处理逻辑更笼统和简单",
+        "使异常处理器能区分不同类型的错误并采取针对性措施"
+      ],
+      "user_answer": "使异常处理器能区分不同类型的错误并采取针对性措施",
+      "correct_answer": "使异常处理器能区分不同类型的错误并采取针对性措施",
+      "is_correct": true
+    },
+    {
+      "question": "在材料提供的场景中，'老师（程序）就可以‘抛出’对应的具体异常'，这里的'抛出'在Python中对应哪个关键字？",
+      "options": [
+        "catch",
+        "try",
+        "raise",
+        "except"
+      ],
+      "user_answer": "raise",
+      "correct_answer": "raise",
+      "is_correct": true
+    },
+    {
+      "question": "在自定义异常类中，调用 `super().__init__(message)` 的主要目的是什么？",
+      "options": [
+        "为了调用父类Exception的初始化方法，正确设置异常的基本信息",
+        "为了打印异常信息到控制台",
+        "为了将异常信息存储到文件中",
+        "为了终止当前程序的运行"
+      ],
+      "user_answer": "为了调用父类Exception的初始化方法，正确设置异常的基本信息",
+      "correct_answer": "为了调用父类Exception的初始化方法，正确设置异常的基本信息",
+      "is_correct": true
+    },
+    {
+      "question": "在提供的代码片段中，自定义异常类的 `__str__` 方法返回了什么格式的字符串？",
+      "options": [
+        "返回一个包含邮箱和错误信息的格式化字符串，如 `'`邮箱`' -> 错误信息`",
+        "仅返回 `self.message` 的内容",
+        "返回 `self.email` 的内容",
+        "返回父类Exception的默认字符串表示"
+      ],
+      "user_answer": "返回一个包含邮箱和错误信息的格式化字符串，如 `'`邮箱`' -> 错误信息`",
+      "correct_answer": "返回一个包含邮箱和错误信息的格式化字符串，如 `'`邮箱`' -> 错误信息`",
+      "is_correct": true
+    },
+    {
+      "question": "根据代码，自定义异常类中除了从父类继承的属性，还额外存储了什么信息？",
+      "options": [
+        "只存储了错误信息 `message`",
+        "存储了出错的邮箱地址 `email` 和错误信息 `message`",
+        "存储了发生错误的时间戳",
+        "存储了引发异常的代码行号"
+      ],
+      "user_answer": "存储了出错的邮箱地址 `email` 和错误信息 `message`",
+      "correct_answer": "存储了出错的邮箱地址 `email` 和错误信息 `message`",
+      "is_correct": true
+    },
+    {
+      "question": "`validate_email` 函数的主要验证逻辑是什么？",
+      "options": [
+        "检查邮箱地址中是否包含 '@' 符号",
+        "检查邮箱地址是否以 '.com' 结尾",
+        "检查邮箱地址的长度是否超过20个字符",
+        "检查邮箱地址是否为空字符串"
+      ],
+      "user_answer": "检查邮箱地址中是否包含 '@' 符号",
+      "correct_answer": "检查邮箱地址中是否包含 '@' 符号",
+      "is_correct": true
+    },
+    {
+      "question": "在自定义异常类的 `__init__` 方法中，`self.message = message` 这行代码是必须的吗？",
+      "options": [
+        "是必须的，否则 `self.message` 将不存在，导致 `__str__` 方法出错",
+        "不是必须的，因为父类 `Exception` 已经通过 `super().__init__(message)` 存储了消息",
+        "是必须的，这是给异常对象赋值的唯一方式",
+        "不是必须的，`__str__` 方法可以直接访问参数 `message`"
+      ],
+      "user_answer": "是必须的，否则 `self.message` 将不存在，导致 `__str__` 方法出错",
+      "correct_answer": "是必须的，否则 `self.message` 将不存在，导致 `__str__` 方法出错",
+      "is_correct": true
+    },
+    {
+      "question": "在提供的代码中，当邮箱格式不正确时，程序会执行什么操作？",
+      "options": [
+        "抛出`InvalidEmailError`自定义异常，并传递邮箱参数",
+        "打印验证通过信息并返回True",
+        "直接打印注册失败信息",
+        "忽略错误并继续执行注册流程"
+      ],
+      "user_answer": "抛出`InvalidEmailError`自定义异常，并传递邮箱参数",
+      "correct_answer": "抛出`InvalidEmailError`自定义异常，并传递邮箱参数",
+      "is_correct": true
+    },
+    {
+      "question": "在`register_user`函数中，`except InvalidEmailError as e:`这一行代码的作用是什么？",
+      "options": [
+        "定义一个名为`e`的新异常",
+        "验证邮箱格式是否正确",
+        "抛出`InvalidEmailError`异常",
+        "精准地捕获`InvalidEmailError`类型的异常，并将异常对象赋值给变量`e`"
+      ],
+      "user_answer": "精准地捕获`InvalidEmailError`类型的异常，并将异常对象赋值给变量`e`",
+      "correct_answer": "精准地捕获`InvalidEmailError`类型的异常，并将异常对象赋值给变量`e`",
+      "is_correct": true
+    },
+    {
+      "question": "当捕获到`InvalidEmailError`异常后，代码`print(f'【注册失败】原因：{e}')`中的`{e}`会输出什么？",
+      "options": [
+        "输出字符串`'InvalidEmailError'`",
+        "输出引发异常时传递给异常构造函数的邮箱地址",
+        "输出异常的类型和追踪信息",
+        "输出自定义异常类中`__str__`方法返回的字符串"
+      ],
+      "user_answer": "输出自定义异常类中`__str__`方法返回的字符串",
+      "correct_answer": "输出自定义异常类中`__str__`方法返回的字符串",
+      "is_correct": true
+    },
+    {
+      "question": "在`validate_email`函数中，如果邮箱格式验证通过，程序会执行哪条语句？",
+      "options": [
+        "raise InvalidEmailError(email)",
+        "print(f'邮箱 `{email}` 格式验证通过。')",
+        "print('用户注册流程继续...')",
+        "print(f'【注册失败】原因：{e}')"
+      ],
+      "user_answer": "print(f'邮箱 `{email}` 格式验证通过。')",
+      "correct_answer": "print(f'邮箱 `{email}` 格式验证通过。')",
+      "is_correct": true
+    },
+    {
+      "question": "关于`register_user`函数中的try-except块，以下描述正确的是？",
+      "options": [
+        "它用于主动抛出`InvalidEmailError`异常。",
+        "它包裹了所有注册逻辑，确保任何错误都会导致注册失败。",
+        "它尝试执行`validate_email(email)`，如果该函数抛出了`InvalidEmailError`，则会被捕获并处理。",
+        "它主要用来验证邮箱格式，替代了`validate_email`函数的功能。"
+      ],
+      "user_answer": "它尝试执行`validate_email(email)`，如果该函数抛出了`InvalidEmailError`，则会被捕获并处理。",
+      "correct_answer": "它尝试执行`validate_email(email)`，如果该函数抛出了`InvalidEmailError`，则会被捕获并处理。",
+      "is_correct": true
+    },
+    {
+      "question": "在给定的代码片段中，`except Exception as e:` 这一行代码的主要作用是什么？",
+      "options": [
+        "专门处理自定义的 InvalidEmailError 异常",
+        "在测试代码中用于打印分隔线",
+        "用于记录用户输入的日志",
+        "作为捕获所有其他未知异常的兜底处理"
+      ],
+      "user_answer": "作为捕获所有其他未知异常的兜底处理",
+      "correct_answer": "作为捕获所有其他未知异常的兜底处理",
+      "is_correct": true
+    },
+    {
+      "question": "根据代码结构，当调用 `register_user('alice.example.com')` 时，最可能发生的直接后续操作是什么？",
+      "options": [
+        "触发自定义异常，并执行对应的 except 块中的代码",
+        "程序正常通过，打印成功信息",
+        "直接执行 `except Exception as e:` 块中的代码",
+        "程序崩溃，没有任何异常处理"
+      ],
+      "user_answer": "触发自定义异常，并执行对应的 except 块中的代码",
+      "correct_answer": "触发自定义异常，并执行对应的 except 块中的代码",
+      "is_correct": true
+    },
+    {
+      "question": "在异常处理中，将 `except Exception as e:` 放在一系列特定异常处理之后，这种做法的目的是什么？",
+      "options": [
+        "优先处理最常见的异常",
+        "确保所有异常都能被捕获，避免程序意外终止",
+        "为了提高代码的执行速度",
+        "这是一种语法要求，没有实际作用"
+      ],
+      "user_answer": "确保所有异常都能被捕获，避免程序意外终止",
+      "correct_answer": "确保所有异常都能被捕获，避免程序意外终止",
+      "is_correct": true
+    },
+    {
+      "question": "代码片段中 `print(f'发生未知错误: {e}')` 这行语句，会在哪种情况下被执行？",
+      "options": [
+        "当用户输入有效的邮箱时",
+        "当触发 InvalidEmailError 异常时",
+        "当发生除 InvalidEmailError 以外的其他异常时",
+        "在每次函数调用结束后都会执行"
+      ],
+      "user_answer": "当发生除 InvalidEmailError 以外的其他异常时",
+      "correct_answer": "当发生除 InvalidEmailError 以外的其他异常时",
+      "is_correct": true
+    },
+    {
+      "question": "根据给出的测试代码部分，`print('--- 测试2：无效邮箱 ---')` 这行语句的主要作用是什么？",
+      "options": [
+        "它是一个异常处理语句",
+        "它用于在控制台输出分隔信息，使测试结果更清晰可读",
+        "它会触发一个无效邮箱的异常",
+        "它是注册用户函数的一部分"
+      ],
+      "user_answer": "它用于在控制台输出分隔信息，使测试结果更清晰可读",
+      "correct_answer": "它用于在控制台输出分隔信息，使测试结果更清晰可读",
+      "is_correct": true
+    },
+    {
+      "question": "根据代码注释，当前简单的邮箱验证逻辑存在什么问题？",
+      "options": [
+        "无法处理包含@符号的邮箱地址",
+        "验证逻辑过于复杂，难以维护",
+        "完全无法验证任何邮箱地址",
+        "可能通过了格式不完整或无效的邮箱地址"
+      ],
+      "user_answer": "可能通过了格式不完整或无效的邮箱地址",
+      "correct_answer": "可能通过了格式不完整或无效的邮箱地址",
+      "is_correct": true
+    },
+    {
+      "question": "在提供的示例运行结果中，邮箱`alice.example.com`的验证结果是什么？",
+      "options": [
+        "格式验证通过，用户注册成功",
+        "格式验证通过，但后续流程失败",
+        "格式验证失败，注册流程被终止",
+        "未进行验证，直接进入注册流程"
+      ],
+      "user_answer": "格式验证失败，注册流程被终止",
+      "correct_answer": "格式验证失败，注册流程被终止",
+      "is_correct": true
+    },
+    {
+      "question": "代码注释中建议如何改进当前的邮箱验证？",
+      "options": [
+        "完全移除邮箱验证步骤",
+        "使用更复杂的第三方验证库",
+        "进一步完善validate_email函数和InvalidEmailError",
+        "只验证邮箱是否包含'@'符号"
+      ],
+      "user_answer": "进一步完善validate_email函数和InvalidEmailError",
+      "correct_answer": "进一步完善validate_email函数和InvalidEmailError",
+      "is_correct": true
+    },
+    {
+      "question": "对于邮箱`bob@`，当前的简单验证逻辑会如何判断？",
+      "options": [
+        "判定为有效邮箱",
+        "判定为无效邮箱",
+        "抛出运行时异常",
+        "跳过验证直接注册"
+      ],
+      "user_answer": "判定为有效邮箱",
+      "correct_answer": "判定为有效邮箱",
+      "is_correct": true
+    },
+    {
+      "question": "根据内容，自定义异常`InvalidEmailError`的主要作用是什么？",
+      "options": [
+        "用于记录所有用户注册日志",
+        "用于在邮箱格式无效时，提供更清晰的错误处理",
+        "用于替代Python所有的内置异常",
+        "用于加密用户的邮箱地址"
+      ],
+      "user_answer": "用于在邮箱格式无效时，提供更清晰的错误处理",
+      "correct_answer": "用于在邮箱格式无效时，提供更清晰的错误处理",
+      "is_correct": true
+    },
+    {
+      "question": "根据自定义异常的最佳实践，以下关于自定义异常设计的描述中，哪一项是正确的？",
+      "options": [
+        "自定义异常应尽可能设计得复杂，以包含所有可能的上下文信息。",
+        "自定义异常应始终保持简单，永远不要添加任何额外属性。",
+        "自定义异常应遵循‘按需设计，保持简单’的原则，仅在需要时添加属性。",
+        "自定义异常应完全避免使用，优先使用内置的`Exception`以保持一致性。"
+      ],
+      "user_answer": "自定义异常应遵循‘按需设计，保持简单’的原则，仅在需要时添加属性。",
+      "correct_answer": "自定义异常应遵循‘按需设计，保持简单’的原则，仅在需要时添加属性。",
+      "is_correct": true
+    }
+  ]
+}

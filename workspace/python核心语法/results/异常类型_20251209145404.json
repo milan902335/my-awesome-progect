@@ -1,0 +1,299 @@
+{
+  "concept": "异常类型",
+  "concept_slug": "异常类型",
+  "topic": "python核心语法",
+  "quiz_time": "2025-12-09T14:54:04.985487",
+  "total_questions": 24,
+  "correct_count": 24,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "在编程中，'异常类型'最核心的作用是什么？",
+      "options": [
+        "用于终止程序的运行",
+        "用于对程序运行时发生的不同错误或意外情况进行分类",
+        "用于提高程序的执行速度",
+        "用于定义程序的正常业务流程"
+      ],
+      "user_answer": "用于对程序运行时发生的不同错误或意外情况进行分类",
+      "correct_answer": "用于对程序运行时发生的不同错误或意外情况进行分类",
+      "is_correct": true
+    },
+    {
+      "question": "关于异常类型的层次结构（继承），以下哪项描述是正确的？",
+      "options": [
+        "所有异常类型都是独立的，没有层次关系。",
+        "自定义异常类型不能参与继承层次结构。",
+        "层次结构使得程序只能捕获最具体的错误类型。",
+        "存在一个通用的基类（如`Exception`），更具体的异常类型继承自它。"
+      ],
+      "user_answer": "存在一个通用的基类（如`Exception`），更具体的异常类型继承自它。",
+      "correct_answer": "存在一个通用的基类（如`Exception`），更具体的异常类型继承自它。",
+      "is_correct": true
+    },
+    {
+      "question": "在'图书馆借书'的类比中，'你要借的书在系统里查无此书'这一情况，对应了异常处理中的哪个概念？",
+      "options": [
+        "异常处理的语法",
+        "一个具体的异常类型（如`BookNotFoundError`）",
+        "异常的基类",
+        "自定义异常的必要性"
+      ],
+      "user_answer": "一个具体的异常类型（如`BookNotFoundError`）",
+      "correct_answer": "一个具体的异常类型（如`BookNotFoundError`）",
+      "is_correct": true
+    },
+    {
+      "question": "开发者创建`InsufficientBalanceError`（余额不足错误）这类异常，主要体现了异常类型的哪个特征？",
+      "options": [
+        "分类清晰",
+        "携带信息",
+        "可自定义",
+        "层次结构"
+      ],
+      "user_answer": "可自定义",
+      "correct_answer": "可自定义",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪一项是异常类型对象（实例）通常具备的功能？",
+      "options": [
+        "自动修复程序错误",
+        "包含描述错误详情的属性（如错误信息字符串）",
+        "阻止任何错误的发生",
+        "替代函数的返回值"
+      ],
+      "user_answer": "包含描述错误详情的属性（如错误信息字符串）",
+      "correct_answer": "包含描述错误详情的属性（如错误信息字符串）",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，当尝试打开一个不存在的文件进行读取时，通常会触发以下哪种异常类型？",
+      "options": [
+        "ZeroDivisionError",
+        "FileNotFoundError",
+        "PaymentFailedError",
+        "OutOfStockError"
+      ],
+      "user_answer": "FileNotFoundError",
+      "correct_answer": "FileNotFoundError",
+      "is_correct": true
+    },
+    {
+      "question": "根据内容描述，`PaymentFailedError`（支付失败）和`OutOfStockError`（商品缺货）都属于一个更通用的基类异常。这个基类是什么？",
+      "options": [
+        "DeliveryException",
+        "Exception",
+        "BaseException",
+        "RuntimeError"
+      ],
+      "user_answer": "DeliveryException",
+      "correct_answer": "DeliveryException",
+      "is_correct": true
+    },
+    {
+      "question": "在Python异常处理中，如果程序执行了除以零的操作，会引发以下哪种内置异常？",
+      "options": [
+        "ValueError",
+        "TypeError",
+        "ZeroDivisionError",
+        "ArithmeticError"
+      ],
+      "user_answer": "ZeroDivisionError",
+      "correct_answer": "ZeroDivisionError",
+      "is_correct": true
+    },
+    {
+      "question": "以下关于Python异常类型的描述，哪一项是正确的？",
+      "options": [
+        "所有异常都必须由程序员自定义。",
+        "Python只提供了内置异常，不允许自定义异常。",
+        "Python提供了丰富的内置异常类型，并且允许自定义异常。",
+        "`DeliveryException`是Python的内置异常类型。"
+      ],
+      "user_answer": "Python提供了丰富的内置异常类型，并且允许自定义异常。",
+      "correct_answer": "Python提供了丰富的内置异常类型，并且允许自定义异常。",
+      "is_correct": true
+    },
+    {
+      "question": "根据内容中的代码示例，注释‘# result = 10 / 0’如果取消注释，将主要用于演示哪种异常？",
+      "options": [
+        "演示`ZeroDivisionError`异常",
+        "演示`FileNotFoundError`异常",
+        "演示如何自定义异常",
+        "演示`DeliveryException`异常"
+      ],
+      "user_answer": "演示`ZeroDivisionError`异常",
+      "correct_answer": "演示`ZeroDivisionError`异常",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，当尝试将字符串'abc'转换为整数时，会触发哪种异常？",
+      "options": [
+        "TypeError",
+        "ValueError",
+        "IndexError",
+        "SyntaxError"
+      ],
+      "user_answer": "ValueError",
+      "correct_answer": "ValueError",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个代码片段最有可能引发IndexError？",
+      "options": [
+        "my_list = [1, 2, 3]; element = my_list[2]",
+        "result = 10 / 0",
+        "num = int('123')",
+        "my_list = [1, 2, 3]; element = my_list[10]"
+      ],
+      "user_answer": "my_list = [1, 2, 3]; element = my_list[10]",
+      "correct_answer": "my_list = [1, 2, 3]; element = my_list[10]",
+      "is_correct": true
+    },
+    {
+      "question": "在一个try-except结构中，`except (ValueError, IndexError) as e:` 这行代码的作用是什么？",
+      "options": [
+        "只能捕获ValueError一种异常",
+        "只能捕获IndexError一种异常",
+        "必须同时发生ValueError和IndexError才会被捕获",
+        "可以捕获ValueError或IndexError中的任意一种异常"
+      ],
+      "user_answer": "可以捕获ValueError或IndexError中的任意一种异常",
+      "correct_answer": "可以捕获ValueError或IndexError中的任意一种异常",
+      "is_correct": true
+    },
+    {
+      "question": "在异常处理中，`except Exception as e:` 通常被放在什么位置？",
+      "options": [
+        "作为第一个except块，用于捕获所有异常",
+        "作为最后一个except块，用于捕获所有未被前面特定except捕获的、继承自Exception的异常",
+        "只能单独使用，不能与其他except块共存",
+        "用于捕获语法错误（SyntaxError）"
+      ],
+      "user_answer": "作为最后一个except块，用于捕获所有未被前面特定except捕获的、继承自Exception的异常",
+      "correct_answer": "作为最后一个except块，用于捕获所有未被前面特定except捕获的、继承自Exception的异常",
+      "is_correct": true
+    },
+    {
+      "question": "根据内容，以下关于自定义异常的说法，哪一项是正确的？",
+      "options": [
+        "自定义异常必须继承自BaseException类",
+        "示例中创建的自定义异常`InsufficientBalanceError`继承自ValueError",
+        "示例中创建的自定义异常`InsufficientBalanceError`继承自Exception类",
+        "Python不允许创建自定义异常"
+      ],
+      "user_answer": "示例中创建的自定义异常`InsufficientBalanceError`继承自Exception类",
+      "correct_answer": "示例中创建的自定义异常`InsufficientBalanceError`继承自Exception类",
+      "is_correct": true
+    },
+    {
+      "question": "在提供的代码中，自定义异常类 'InsufficientBalanceError' 的 `__init__` 方法中，`super().__init__(message)` 这行代码的主要作用是什么？",
+      "options": [
+        "初始化自定义异常类自身的额外属性（balance和amount）",
+        "检查余额是否真的不足",
+        "打印出异常信息到控制台",
+        "调用基类（Exception）的构造函数，并传入错误信息message"
+      ],
+      "user_answer": "调用基类（Exception）的构造函数，并传入错误信息message",
+      "correct_answer": "调用基类（Exception）的构造函数，并传入错误信息message",
+      "is_correct": true
+    },
+    {
+      "question": "在 `withdraw_money` 函数中，当取款金额大于余额时，正确的做法是什么？",
+      "options": [
+        "返回一个负的余额值",
+        "打印一条错误信息并返回原余额",
+        "自动从其他账户转账补足差额",
+        "使用 `raise` 关键字抛出自定义的 `InsufficientBalanceError` 异常"
+      ],
+      "user_answer": "使用 `raise` 关键字抛出自定义的 `InsufficientBalanceError` 异常",
+      "correct_answer": "使用 `raise` 关键字抛出自定义的 `InsufficientBalanceError` 异常",
+      "is_correct": true
+    },
+    {
+      "question": "在 `demonstrate_custom_exception` 函数中，`except InsufficientBalanceError as e:` 这行代码的目的是什么？",
+      "options": [
+        "精确地捕获并处理 `InsufficientBalanceError` 类型的异常",
+        "定义一个名为 `e` 的新异常类型",
+        "触发一个自定义异常",
+        "忽略所有可能发生的异常"
+      ],
+      "user_answer": "精确地捕获并处理 `InsufficientBalanceError` 类型的异常",
+      "correct_answer": "精确地捕获并处理 `InsufficientBalanceError` 类型的异常",
+      "is_correct": true
+    },
+    {
+      "question": "自定义异常 `InsufficientBalanceError` 的构造函数接收 `balance` 和 `amount` 两个参数，其主要好处是什么？",
+      "options": [
+        "使异常信息字符串的格式化更简单",
+        "强制调用者必须提供这两个参数",
+        "将关键的上下文信息（余额和尝试支取额）存储为异常对象的属性，便于捕获后详细分析",
+        "这两个参数对于基类 `Exception` 的初始化是必需的"
+      ],
+      "user_answer": "将关键的上下文信息（余额和尝试支取额）存储为异常对象的属性，便于捕获后详细分析",
+      "correct_answer": "将关键的上下文信息（余额和尝试支取额）存储为异常对象的属性，便于捕获后详细分析",
+      "is_correct": true
+    },
+    {
+      "question": "观察整个代码流程，当 `withdraw_money(100, 150)` 被调用时，最终控制台的输出最可能是什么？",
+      "options": [
+        "取款成功，新余额：-50",
+        "业务操作失败：余额不足。当前余额：100， 尝试支取：150",
+        "程序因未处理异常而崩溃，并打印Traceback",
+        "没有任何输出"
+      ],
+      "user_answer": "业务操作失败：余额不足。当前余额：100， 尝试支取：150",
+      "correct_answer": "业务操作失败：余额不足。当前余额：100， 尝试支取：150",
+      "is_correct": true
+    },
+    {
+      "question": "根据内容，异常类型（如ZeroDivisionError）和异常处理器（except块）的主要区别是什么？",
+      "options": [
+        "异常类型是错误本身，异常处理器是处理错误的代码",
+        "异常类型是处理错误的代码，异常处理器是错误本身",
+        "两者都是错误本身，只是名称不同",
+        "两者都是处理错误的代码，只是作用范围不同"
+      ],
+      "user_answer": "异常类型是错误本身，异常处理器是处理错误的代码",
+      "correct_answer": "异常类型是错误本身，异常处理器是处理错误的代码",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪一项不是创建自定义异常类型（如InsufficientBalanceError）的主要优势？",
+      "options": [
+        "语义更清晰，能直观表达业务逻辑错误",
+        "可以精准捕获特定业务错误，避免意外捕获其他无关异常",
+        "能够携带与业务相关的额外属性，提供更丰富的错误上下文",
+        "可以完全替代所有Python内置的异常类型，简化代码"
+      ],
+      "user_answer": "可以完全替代所有Python内置的异常类型，简化代码",
+      "correct_answer": "可以完全替代所有Python内置的异常类型，简化代码",
+      "is_correct": true
+    },
+    {
+      "question": "根据内容，在什么情况下应该考虑为程序设计自定义异常类型？",
+      "options": [
+        "当程序中存在标准异常类型无法准确描述的错误状态，或需要特殊处理时",
+        "当程序中发生任何错误时，都应优先使用自定义异常",
+        "只有当程序需要处理系统级错误（如内存不足）时",
+        "只有当程序代码行数超过1000行时"
+      ],
+      "user_answer": "当程序中存在标准异常类型无法准确描述的错误状态，或需要特殊处理时",
+      "correct_answer": "当程序中存在标准异常类型无法准确描述的错误状态，或需要特殊处理时",
+      "is_correct": true
+    },
+    {
+      "question": "内容中提到，自定义异常（如InsufficientBalanceError）可以携带专属信息（如balance, amount）。这主要带来了什么好处？",
+      "options": [
+        "为错误处理提供更丰富的上下文信息",
+        "可以自动修复错误",
+        "能够阻止所有其他类型的异常发生",
+        "使得代码运行速度更快"
+      ],
+      "user_answer": "为错误处理提供更丰富的上下文信息",
+      "correct_answer": "为错误处理提供更丰富的上下文信息",
+      "is_correct": true
+    }
+  ]
+}

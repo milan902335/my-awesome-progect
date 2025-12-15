@@ -1,0 +1,167 @@
+{
+  "concept": "集合",
+  "concept_slug": "集合",
+  "topic": "python核心语法",
+  "quiz_time": "2025-12-09T14:43:24.056599",
+  "total_questions": 13,
+  "correct_count": 13,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "根据集合的核心定义，以下哪一项描述最准确地概括了集合的本质？",
+      "options": [
+        "一个无序的、用于存放唯一元素的容器。",
+        "一个有序的、可以包含重复项的列表。",
+        "一个键值对的映射结构。",
+        "一个只能存储数字元素的序列。"
+      ],
+      "user_answer": "一个无序的、用于存放唯一元素的容器。",
+      "correct_answer": "一个无序的、用于存放唯一元素的容器。",
+      "is_correct": true
+    },
+    {
+      "question": "在数学集合论中，集合的三个关键特征不包括以下哪一项？",
+      "options": [
+        "有序性",
+        "互异性",
+        "确定性",
+        "无序性"
+      ],
+      "user_answer": "有序性",
+      "correct_answer": "有序性",
+      "is_correct": true
+    },
+    {
+      "question": "在编程中，使用集合数据结构的一个主要优势是什么？",
+      "options": [
+        "保证元素按照插入顺序存储。",
+        "高效地进行成员检查（判断元素是否存在）。",
+        "方便地通过索引访问元素。",
+        "自动对元素进行排序。"
+      ],
+      "user_answer": "高效地进行成员检查（判断元素是否存在）。",
+      "correct_answer": "高效地进行成员检查（判断元素是否存在）。",
+      "is_correct": true
+    },
+    {
+      "question": "小明有一个Python集合 `s = {2, 5, 5, 1, 3}`，打印这个集合时，最不可能出现的结果是？",
+      "options": [
+        "{1, 2, 3, 5}",
+        "{2, 5, 1, 3}",
+        "{2, 5, 5, 1, 3}",
+        "{5, 3, 2, 1}"
+      ],
+      "user_answer": "{2, 5, 5, 1, 3}",
+      "correct_answer": "{2, 5, 5, 1, 3}",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个现实生活中的例子最能类比‘集合’的‘确定性’和‘互异性’特征？",
+      "options": [
+        "一个记录了所有不重复学生姓名的花名册。",
+        "一本按章节顺序排列的小说。",
+        "一份按时间顺序排列的会议日程表。",
+        "一个可以存放多份相同文件的文件夹。"
+      ],
+      "user_answer": "一个记录了所有不重复学生姓名的花名册。",
+      "correct_answer": "一个记录了所有不重复学生姓名的花名册。",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，如何创建一个空集合？",
+      "options": [
+        "使用 {}",
+        "使用 set()",
+        "使用 []",
+        "使用 ()"
+      ],
+      "user_answer": "使用 set()",
+      "correct_answer": "使用 set()",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个方法用于向集合中添加多个元素？",
+      "options": [
+        "add()",
+        "append()",
+        "update()",
+        "insert()"
+      ],
+      "user_answer": "update()",
+      "correct_answer": "update()",
+      "is_correct": true
+    },
+    {
+      "question": "对于集合 fruits = {'apple', 'orange'}，执行 fruits.remove('banana') 会发生什么？",
+      "options": [
+        "抛出 KeyError 异常",
+        "添加 'banana' 到集合",
+        "正常执行，无任何效果",
+        "安全地忽略此操作"
+      ],
+      "user_answer": "抛出 KeyError 异常",
+      "correct_answer": "抛出 KeyError 异常",
+      "is_correct": true
+    },
+    {
+      "question": "已知集合 set_a = {1, 2, 3, 4} 和 set_b = {3, 4, 5, 6}，表达式 set_a | set_b 的结果是什么？",
+      "options": [
+        "{3, 4}",
+        "{1, 2, 5, 6}",
+        "{1, 2}",
+        "{1, 2, 3, 4, 5, 6}"
+      ],
+      "user_answer": "{1, 2, 3, 4, 5, 6}",
+      "correct_answer": "{1, 2, 3, 4, 5, 6}",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个表达式用于检查元素 'apple' 是否存在于集合 fruits 中？",
+      "options": [
+        "fruits.find('apple')",
+        "fruits.has('apple')",
+        "'apple' in fruits",
+        "'apple' == fruits"
+      ],
+      "user_answer": "'apple' in fruits",
+      "correct_answer": "'apple' in fruits",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，集合（Set）和列表（List）最主要的区别是什么？",
+      "options": [
+        "集合元素有索引顺序，列表元素没有顺序。",
+        "集合允许元素重复，列表不允许。",
+        "集合主要用于存储键值对，列表用于存储单一元素序列。",
+        "集合自动确保元素唯一且无序，列表有序且允许重复。"
+      ],
+      "user_answer": "集合自动确保元素唯一且无序，列表有序且允许重复。",
+      "correct_answer": "集合自动确保元素唯一且无序，列表有序且允许重复。",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，执行 `set_a = {1, 2, 3, 4}` 和 `set_b = {3, 4, 5, 6}` 后，表达式 `set_a ^ set_b` 的结果是什么？",
+      "options": [
+        "{1, 2, 3, 4, 5, 6}",
+        "{1, 2}",
+        "{3, 4}",
+        "{1, 2, 5, 6}"
+      ],
+      "user_answer": "{1, 2, 5, 6}",
+      "correct_answer": "{1, 2, 5, 6}",
+      "is_correct": true
+    },
+    {
+      "question": "以下关于Python集合中元素要求的说法，哪一项是正确的？",
+      "options": [
+        "任何Python对象都可以直接作为集合的元素。",
+        "集合的元素必须是不可变的（可哈希的），例如数字、字符串或元组。",
+        "列表和字典可以直接作为集合的元素，因为它们也是对象。",
+        "集合本身可以作为另一个集合的元素。"
+      ],
+      "user_answer": "集合的元素必须是不可变的（可哈希的），例如数字、字符串或元组。",
+      "correct_answer": "集合的元素必须是不可变的（可哈希的），例如数字、字符串或元组。",
+      "is_correct": true
+    }
+  ]
+}

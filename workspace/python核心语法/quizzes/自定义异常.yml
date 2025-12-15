@@ -1,0 +1,258 @@
+- question: 自定义异常最核心的定义是什么？
+  options:
+    A: 由操作系统自动生成的运行时错误
+    B: 程序员为满足特定需求而自行创建的异常类
+    C: 编程语言内置的、用于处理所有错误的通用类
+    D: 一种用于记录日志但不中断程序运行的工具
+  answer: B
+  explanation: 根据文档，自定义异常的核心定义是程序员为了满足自身程序或项目的特定需求，而自行创建的异常类。它继承自内置异常基类，用于描述标准异常无法准确描述的错误。
+- question: 在面向对象编程中，创建自定义异常类通常需要遵循什么关键原则？
+  options:
+    A: 必须实现特定的接口
+    B: 必须声明为静态类
+    C: 必须继承自语言内置的异常基类
+    D: 必须包含至少五个自定义方法
+  answer: C
+  explanation: 文档明确指出，自定义异常的关键特征之一是‘继承性’，即必须继承自语言内置的异常类（如Python的`Exception`，Java的`Exception`）。这是其能被通用异常捕获机制处理的基础。
+- question: 以下哪一项不属于自定义异常‘可定制性’的体现？
+  options:
+    A: 为异常起一个有业务含义的名称
+    B: 自定义异常被抛出时携带的错误信息
+    C: 为异常类添加额外的属性以携带错误上下文
+    D: 强制要求所有使用该异常的模块必须重启
+  answer: D
+  explanation: 文档中‘可定制性’包括：自定义名称、自定义错误信息、添加额外属性。‘强制要求模块重启’与异常的可定制性无关，也不是异常处理的常规做法。
+- question: 相比于使用通用的`ValueError`，抛出`AgeBelowZeroError`这样的自定义异常主要优势是什么？
+  options:
+    A: 使代码的意图和错误语义更清晰明确
+    B: 能完全防止程序崩溃
+    C: 可以显著提升程序的运行速度
+    D: 能够自动修复引发错误的逻辑
+  answer: A
+  explanation: 文档在‘语义清晰’部分说明，使用自定义异常（如`AgeBelowZeroError`）可以让代码的意图更明确，比看到通用的`ValueError`更能让阅读者快速理解问题所在。
+- question: 通过创建不同的自定义异常类，可以对程序错误实现什么？
+  options:
+    A: 完全消除所有潜在错误
+    B: 进行精细化的分类和管理，便于不同级别的处理
+    C: 确保错误信息自动翻译成多国语言
+    D: 强制用户立即更新软件版本
+  answer: B
+  explanation: 文档在‘分类管理’部分指出，创建不同的自定义异常类，可以对程序中可能出现的各种错误进行精细化的分类和管理，便于进行不同级别的处理。
+- question: 在Python中，自定义异常类通常继承自哪个基类？
+  options:
+    A: BaseException
+    B: Exception
+    C: Error
+    D: Object
+  answer: B
+  explanation: 自定义异常类通常继承自内置的`Exception`类或其子类。`Exception`是所有内置、非系统退出异常的基类，继承它可以确保自定义异常能被标准的`try...except`结构捕获。
+- question: 根据材料中的比喻，'迟到异常'、'未交作业异常'等自定义异常，相当于程序中的什么角色？
+  options:
+    A: 异常处理器
+    B: 抛出异常的对象
+    C: 更具体、有针对性的异常类型
+    D: 笼统的通用错误分类
+  answer: C
+  explanation: 材料中将'违反校规'比作内置通用异常，而'迟到异常'、'未交作业异常'等则是更具体的违规条目。在程序中，自定义异常的作用正是定义更具体、更有针对性的异常类型，以便进行精确的捕获和处理。
+- question: 在Python代码示例中，自定义异常类`InvalidEmailError`的`__init__`方法接受什么参数？
+  options:
+    A: 只接受一个`message`参数
+    B: 只接受一个`email`参数
+    C: 不接受任何参数
+    D: 接受`email`和`message`两个参数，其中`message`有默认值
+  answer: D
+  explanation: 根据代码片段`def __init__(self, email, message="邮箱格式无效"):`可知，`__init__`方法接受`self`、`email`和`message`三个参数，其中`message`参数拥有默认值`"邮箱格式无效"`。
+- question: 使用自定义异常的主要好处是什么？
+  options:
+    A: 减少代码行数
+    B: 提高程序的运行速度
+    C: 使异常处理逻辑更笼统和简单
+    D: 使异常处理器能区分不同类型的错误并采取针对性措施
+  answer: D
+  explanation: 如材料所述，使用自定义异常（如`迟到异常`）后，异常处理器（教务处）能立即知道是哪一类具体问题，从而采取更有针对性的处理措施（罚站、补交等），而不是进行笼统的处理。这提高了错误处理的精确性和可维护性。
+- question: 在材料提供的场景中，'老师（程序）就可以‘抛出’对应的具体异常'，这里的'抛出'在Python中对应哪个关键字？
+  options:
+    A: catch
+    B: try
+    C: raise
+    D: except
+  answer: C
+  explanation: 在Python中，使用`raise`关键字来主动引发（抛出）一个异常。`try`、`except`和`catch`（注意Python中是`except`而非`catch`）用于捕获和处理异常。
+- question: 在自定义异常类中，调用 `super().__init__(message)` 的主要目的是什么？
+  options:
+    A: 为了调用父类Exception的初始化方法，正确设置异常的基本信息
+    B: 为了打印异常信息到控制台
+    C: 为了将异常信息存储到文件中
+    D: 为了终止当前程序的运行
+  answer: A
+  explanation: 调用 `super().__init__(message)` 是为了正确初始化从父类 `Exception` 继承来的部分，确保异常对象拥有标准的异常属性（如
+    `args`），这是自定义异常类的标准做法。
+- question: 在提供的代码片段中，自定义异常类的 `__str__` 方法返回了什么格式的字符串？
+  options:
+    A: 返回一个包含邮箱和错误信息的格式化字符串，如 `'`邮箱`' -> 错误信息`
+    B: 仅返回 `self.message` 的内容
+    C: 返回 `self.email` 的内容
+    D: 返回父类Exception的默认字符串表示
+  answer: A
+  explanation: 根据代码 `return f'`{self.email}` -> {self.message}'`，`__str__` 方法返回了一个格式化的字符串，其中包含了异常对象存储的邮箱地址
+    (`self.email`) 和消息 (`self.message`)。
+- question: 根据代码，自定义异常类中除了从父类继承的属性，还额外存储了什么信息？
+  options:
+    A: 只存储了错误信息 `message`
+    B: 存储了出错的邮箱地址 `email` 和错误信息 `message`
+    C: 存储了发生错误的时间戳
+    D: 存储了引发异常的代码行号
+  answer: B
+  explanation: 在 `__init__` 方法中，除了调用父类初始化，还执行了 `self.email = email` 和 `self.message
+    = message`，因此该异常类额外存储了 `email` 和 `message` 这两个属性。
+- question: '`validate_email` 函数的主要验证逻辑是什么？'
+  options:
+    A: 检查邮箱地址中是否包含 '@' 符号
+    B: 检查邮箱地址是否以 '.com' 结尾
+    C: 检查邮箱地址的长度是否超过20个字符
+    D: 检查邮箱地址是否为空字符串
+  answer: A
+  explanation: 根据函数文档字符串 `"""验证邮箱是否包含 '@' 符号"""` 和代码 `if '@' not in email:`，可以明确该函数的核心逻辑是验证邮箱地址中是否包含
+    '@' 符号。
+- question: 在自定义异常类的 `__init__` 方法中，`self.message = message` 这行代码是必须的吗？
+  options:
+    A: 是必须的，否则 `self.message` 将不存在，导致 `__str__` 方法出错
+    B: 不是必须的，因为父类 `Exception` 已经通过 `super().__init__(message)` 存储了消息
+    C: 是必须的，这是给异常对象赋值的唯一方式
+    D: 不是必须的，`__str__` 方法可以直接访问参数 `message`
+  answer: A
+  explanation: 虽然父类 `Exception` 会存储消息（可通过 `args` 属性访问），但这里自定义的 `__str__` 方法直接使用了 `self.message`
+    属性。如果不执行 `self.message = message`，`self.message` 这个实例属性就不存在，在调用 `__str__` 时会导致
+    AttributeError。因此，为了与自定义的 `__str__` 方法配合，这行代码是必须的。
+- question: 在提供的代码中，当邮箱格式不正确时，程序会执行什么操作？
+  options:
+    A: 抛出`InvalidEmailError`自定义异常，并传递邮箱参数
+    B: 打印验证通过信息并返回True
+    C: 直接打印注册失败信息
+    D: 忽略错误并继续执行注册流程
+  answer: A
+  explanation: 根据代码`raise InvalidEmailError(email)`，当格式不正确时，会抛出自定义的`InvalidEmailError`异常，并将出错的邮箱`email`作为参数传递给异常对象。
+- question: 在`register_user`函数中，`except InvalidEmailError as e:`这一行代码的作用是什么？
+  options:
+    A: 定义一个名为`e`的新异常
+    B: 验证邮箱格式是否正确
+    C: 抛出`InvalidEmailError`异常
+    D: 精准地捕获`InvalidEmailError`类型的异常，并将异常对象赋值给变量`e`
+  answer: D
+  explanation: '`except InvalidEmailError as e:`是异常处理结构的一部分，用于专门捕获`InvalidEmailError`这个自定义异常。捕获后，异常实例会被赋值给变量`e`，以便在后续处理中访问。'
+- question: 当捕获到`InvalidEmailError`异常后，代码`print(f'【注册失败】原因：{e}')`中的`{e}`会输出什么？
+  options:
+    A: 输出字符串`'InvalidEmailError'`
+    B: 输出引发异常时传递给异常构造函数的邮箱地址
+    C: 输出异常的类型和追踪信息
+    D: 输出自定义异常类中`__str__`方法返回的字符串
+  answer: D
+  explanation: 打印异常对象`e`时，会自动调用该异常类的`__str__`方法。根据内容提示`# 这里会调用自定义的 __str__ 方法`，说明`InvalidEmailError`类自定义了此方法，因此输出的是该方法返回的字符串，通常包含更友好的错误信息。
+- question: 在`validate_email`函数中，如果邮箱格式验证通过，程序会执行哪条语句？
+  options:
+    A: raise InvalidEmailError(email)
+    B: print(f'邮箱 `{email}` 格式验证通过。')
+    C: print('用户注册流程继续...')
+    D: print(f'【注册失败】原因：{e}')
+  answer: B
+  explanation: 根据代码逻辑，在`validate_email`函数中，如果格式验证通过，会执行`print(f'邮箱 `{email}` 格式验证通过。')`并返回`True`。抛出异常和打印失败信息的代码都在验证不通过或捕获异常的分支中。
+- question: 关于`register_user`函数中的try-except块，以下描述正确的是？
+  options:
+    A: 它用于主动抛出`InvalidEmailError`异常。
+    B: 它包裹了所有注册逻辑，确保任何错误都会导致注册失败。
+    C: 它尝试执行`validate_email(email)`，如果该函数抛出了`InvalidEmailError`，则会被捕获并处理。
+    D: 它主要用来验证邮箱格式，替代了`validate_email`函数的功能。
+  answer: C
+  explanation: '`try`块中调用了`validate_email(email)`，该函数在格式不正确时会抛出`InvalidEmailError`。`except`块专门捕获这个特定异常并进行处理（打印失败信息）。这是try-except用于处理潜在异常的典型用法。'
+- question: 在给定的代码片段中，`except Exception as e:` 这一行代码的主要作用是什么？
+  options:
+    A: 专门处理自定义的 InvalidEmailError 异常
+    B: 在测试代码中用于打印分隔线
+    C: 用于记录用户输入的日志
+    D: 作为捕获所有其他未知异常的兜底处理
+  answer: D
+  explanation: '`except Exception as e:` 是一个通用的异常捕获语句，`Exception` 是所有内置、非系统退出异常的基类。在给定的上下文中，它位于处理特定自定义异常的
+    `except` 块之后，因此其主要作用是作为兜底，捕获和处理前面未捕获的其他未知异常。'
+- question: 根据代码结构，当调用 `register_user('alice.example.com')` 时，最可能发生的直接后续操作是什么？
+  options:
+    A: 触发自定义异常，并执行对应的 except 块中的代码
+    B: 程序正常通过，打印成功信息
+    C: 直接执行 `except Exception as e:` 块中的代码
+    D: 程序崩溃，没有任何异常处理
+  answer: A
+  explanation: 因为 `'alice.example.com'` 是一个无效的邮箱地址（缺少'@'符号），在 `register_user` 函数中，这很可能会触发一个自定义的
+    `InvalidEmailError` 异常。根据异常处理流程，程序将跳转到对应的 `except InvalidEmailError as e:` 块中执行处理代码，例如记录日志或提示用户重新输入。
+- question: 在异常处理中，将 `except Exception as e:` 放在一系列特定异常处理之后，这种做法的目的是什么？
+  options:
+    A: 优先处理最常见的异常
+    B: 确保所有异常都能被捕获，避免程序意外终止
+    C: 为了提高代码的执行速度
+    D: 这是一种语法要求，没有实际作用
+  answer: B
+  explanation: 将通用的 `except Exception:`（或基类异常）放在最后，是一种常见的异常处理模式。它的目的是作为最后的保障，捕获前面所有特定
+    `except` 块都未处理的异常，从而提供一个统一的处理入口（如记录错误、给出友好提示），防止程序因未捕获的异常而崩溃。
+- question: '代码片段中 `print(f''发生未知错误: {e}'')` 这行语句，会在哪种情况下被执行？'
+  options:
+    A: 当用户输入有效的邮箱时
+    B: 当触发 InvalidEmailError 异常时
+    C: 当发生除 InvalidEmailError 以外的其他异常时
+    D: 在每次函数调用结束后都会执行
+  answer: C
+  explanation: 这行打印语句位于 `except Exception as e:` 代码块内。因此，只有当程序抛出的异常不是之前列出的特定异常（如 `InvalidEmailError`），而是被这个通用的
+    `Exception` 捕获到的其他未知异常时，这行代码才会执行。
+- question: 根据给出的测试代码部分，`print('--- 测试2：无效邮箱 ---')` 这行语句的主要作用是什么？
+  options:
+    A: 它是一个异常处理语句
+    B: 它用于在控制台输出分隔信息，使测试结果更清晰可读
+    C: 它会触发一个无效邮箱的异常
+    D: 它是注册用户函数的一部分
+  answer: B
+  explanation: 在测试代码中，使用 `print` 输出诸如 `'--- 测试2：无效邮箱 ---'` 这样的信息，是一种常见的做法。其目的是在程序运行时，在控制台清晰地区分和标识不同测试用例的开始，使测试过程的输出结果更有条理，便于开发者观察和验证每个测试场景的行为。
+- question: 根据代码注释，当前简单的邮箱验证逻辑存在什么问题？
+  options:
+    A: 无法处理包含@符号的邮箱地址
+    B: 验证逻辑过于复杂，难以维护
+    C: 完全无法验证任何邮箱地址
+    D: 可能通过了格式不完整或无效的邮箱地址
+  answer: D
+  explanation: 注释中提到，像'bob@'这样的邮箱虽然包含@但可能不完整，而当前的简单验证仍会通过。这说明验证逻辑不够完善，可能漏掉一些无效情况。
+- question: 在提供的示例运行结果中，邮箱`alice.example.com`的验证结果是什么？
+  options:
+    A: 格式验证通过，用户注册成功
+    B: 格式验证通过，但后续流程失败
+    C: 格式验证失败，注册流程被终止
+    D: 未进行验证，直接进入注册流程
+  answer: C
+  explanation: 运行结果明确显示，对于无效邮箱`alice.example.com`，输出是'【注册失败】原因：... -> 邮箱格式无效'，说明验证失败并终止了注册。
+- question: 代码注释中建议如何改进当前的邮箱验证？
+  options:
+    A: 完全移除邮箱验证步骤
+    B: 使用更复杂的第三方验证库
+    C: 进一步完善validate_email函数和InvalidEmailError
+    D: 只验证邮箱是否包含'@'符号
+  answer: C
+  explanation: 注释中明确提示：'你可以进一步完善 validate_email 函数和 InvalidEmailError 来覆盖更多情况。' 这是对改进方向的直接建议。
+- question: 对于邮箱`bob@`，当前的简单验证逻辑会如何判断？
+  options:
+    A: 判定为有效邮箱
+    B: 判定为无效邮箱
+    C: 抛出运行时异常
+    D: 跳过验证直接注册
+  answer: A
+  explanation: 注释明确指出：'虽然包含@但可能不完整，我们当前的简单验证仍会通过。' 这意味着像'bob@'这样的输入在当前逻辑下会被认为是有效的。
+- question: 根据内容，自定义异常`InvalidEmailError`的主要作用是什么？
+  options:
+    A: 用于记录所有用户注册日志
+    B: 用于在邮箱格式无效时，提供更清晰的错误处理
+    C: 用于替代Python所有的内置异常
+    D: 用于加密用户的邮箱地址
+  answer: B
+  explanation: 在验证上下文中，自定义异常如`InvalidEmailError`通常用于更精确地表示特定的错误情况（如邮箱无效），从而使错误处理更清晰、更有针对性，这也是注释中提及它的原因。
+- question: 根据自定义异常的最佳实践，以下关于自定义异常设计的描述中，哪一项是正确的？
+  options:
+    A: 自定义异常应尽可能设计得复杂，以包含所有可能的上下文信息。
+    B: 自定义异常应始终保持简单，永远不要添加任何额外属性。
+    C: 自定义异常应遵循‘按需设计，保持简单’的原则，仅在需要时添加属性。
+    D: 自定义异常应完全避免使用，优先使用内置的`Exception`以保持一致性。
+  answer: C
+  explanation: 根据内容中‘常见问题’的Q2部分，最佳实践是‘按需设计，保持简单’。一个只有类名和简单信息的自定义异常通常已足够有用，只有当错误处理逻辑需要额外的上下文信息时，才考虑添加属性。选项A和B过于绝对，选项D则与自定义异常的优势（如精确性和可维护性）相悖。

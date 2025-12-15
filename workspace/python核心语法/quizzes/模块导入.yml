@@ -1,0 +1,179 @@
+- question: 模块导入的主要目的是什么？
+  options:
+    A: 减慢程序的运行速度
+    B: 增加代码的复杂度
+    C: 重用代码，避免重复劳动
+    D: 限制代码的功能
+  answer: C
+  explanation: 根据核心定义，模块导入是一种重用代码的机制，允许将一个文件中定义的函数、变量或类在另一个文件中使用，从而避免重复编写相同的功能，节省时间和精力。
+- question: 以下哪一项是模块导入的关键特征？
+  options:
+    A: 管理命名空间，避免变量名冲突
+    B: 使代码结构更混乱
+    C: 增加代码重复
+    D: 减少程序的可扩展性
+  answer: A
+  explanation: 关键特征中提到，模块导入会创建独立的命名空间，避免变量或函数名冲突，例如不同模块可以有同名的函数但不会相互干扰。
+- question: 在模块导入的类比中，'从工具箱里拿出刀和锅'相当于什么？
+  options:
+    A: 编写所有代码
+    B: 创建模块文件
+    C: 删除模块
+    D: 导入模块中的功能
+  answer: D
+  explanation: 简单类比部分将模块导入比作从工具箱中取出工具来使用，这对应于在编程中导入模块中定义的函数或变量，以便在主程序中使用。
+- question: 模块导入如何帮助大型程序？
+  options:
+    A: 合并所有代码到一个文件中
+    B: 将程序拆分成多个小模块，使代码结构更清晰
+    C: 增加代码的依赖性
+    D: 避免使用外部库
+  answer: B
+  explanation: 关键特征中指出，模块导入支持模块化组织，将大型程序拆分成多个小模块，每个模块负责特定功能，从而使代码结构更清晰和易于维护。
+- question: 根据依赖管理的特点，模块导入可以：
+  options:
+    A: 隐藏程序的依赖关系
+    B: 明确程序依赖哪些外部代码
+    C: 减少团队协作的效率
+    D: 使版本控制更困难
+  answer: B
+  explanation: 关键特征中提到，通过导入，程序可以明确依赖哪些外部代码，这便于团队协作和版本控制，确保代码的正确集成和管理。
+- question: 在Python中，如果要导入名为math_utils的整个模块，正确的语法是什么？
+  options:
+    A: import math_utils
+    B: from math_utils import *
+    C: include math_utils
+    D: using math_utils
+  answer: A
+  explanation: 根据内容示例，导入整个模块的正确语法是使用import关键字后跟模块名，如import math_utils。
+- question: 在main.py中，如何正确调用math_utils模块中的add函数？
+  options:
+    A: add(5, 3)
+    B: math_utils.add(5, 3)
+    C: math_utils::add(5, 3)
+    D: import add(5, 3)
+  answer: B
+  explanation: 当导入整个模块时，需要通过模块名加点号来访问其中的函数，如math_utils.add(5, 3)。
+- question: 在给定的main.py示例中，执行result_add = math_utils.add(5, 3)后，result_add的值是多少？
+  options:
+    A: '2'
+    B: '15'
+    C: '53'
+    D: '8'
+  answer: D
+  explanation: add函数的功能是计算两个数的和，5 + 3 的结果是8。
+- question: 如果模块math_utils中定义了变量PI=3.14159，在main.py中导入整个模块后，如何访问这个变量？
+  options:
+    A: math_utils.PI
+    B: PI
+    C: import PI
+    D: PI.math_utils
+  answer: A
+  explanation: 与访问函数类似，导入整个模块后，需要通过模块名加点号来访问其中定义的变量，即math_utils.PI。
+- question: 关于Python模块导入，以下哪种说法是正确的？
+  options:
+    A: 导入模块后，可以直接使用模块内的所有名称而无需模块名前缀
+    B: 模块只能包含函数，不能包含变量
+    C: 使用`import math_utils`方式导入后，必须通过`math_utils.`前缀来使用模块内的名称
+    D: 导入模块时，模块名必须用引号括起来
+  answer: C
+  explanation: 使用`import module_name`语法导入整个模块时，必须使用模块名作为前缀来访问其内部的函数和变量，这是保持命名空间清晰的好习惯。
+- question: 在Python中，如果使用语句 `from math_utils import add` 导入了 add 函数，那么如何调用该函数？
+  options:
+    A: math_utils.add(10, 20)
+    B: math_utils::add(10, 20)
+    C: import add(10, 20)
+    D: add(10, 20)
+  answer: D
+  explanation: 使用 `from module_name import function_name` 语法导入特定函数后，可以直接使用函数名调用，无需模块名前缀。
+- question: 以下哪行代码可以正确输出模块 math_utils 中定义的变量 PI 的值？
+  options:
+    A: print(PI)
+    B: print(math_utils->PI)
+    C: print("圆周率近似值:", math_utils.PI)
+    D: print("圆周率近似值:", PI)
+  answer: C
+  explanation: 当使用 `import math_utils` 导入整个模块后，需要通过模块名加点号来访问其中定义的变量，例如 `math_utils.PI`。
+- question: 观察代码 `result_multiply = math_utils.multiply(4, 2)`，这表示什么？
+  options:
+    A: 从 math_utils 模块中导入了 multiply 变量
+    B: 从 math_utils 模块中导入了 multiply 函数
+    C: 定义了一个名为 math_utils.multiply 的新函数
+    D: 调用了 math_utils 模块中的 multiply 函数，并将结果赋给变量 result_multiply
+  answer: D
+  explanation: 这行代码是调用已导入的 math_utils 模块中的 multiply 函数，并传递参数 4 和 2，将函数的返回值赋给变量 result_multiply。
+- question: 使用 `from math_utils import add` 这种方式导入函数的主要优点是什么？
+  options:
+    A: 可以提高程序的运行速度
+    B: 代码更简洁，调用时无需模块名前缀
+    C: 可以导入模块中的所有私有函数
+    D: 允许修改被导入模块的源代码
+  answer: B
+  explanation: 使用 `from ... import ...` 语句导入特定函数后，在代码中可以直接使用函数名，而不需要写上模块名，使代码更加简洁。
+- question: 在代码 `print("只使用 add 函数:", add(10, 20))` 成功执行之前，必须确保？
+  options:
+    A: 只使用了 `from math_utils import add` 语句
+    B: 只使用了 `import math_utils` 语句
+    C: 必须同时使用 `import math_utils` 和 `from math_utils import add`
+    D: 必须使用 `import add from math_utils` 语句
+  answer: A
+  explanation: 代码中直接使用 `add(10, 20)` 调用函数，说明 add 函数是通过 `from math_utils import add`
+    这种方式导入的，从而可以直接使用函数名。
+- question: 使用 `import math_utils` 导入模块后，如何调用其中的 `add` 函数？
+  options:
+    A: 直接使用 add(10, 20)
+    B: 使用 math_utils.add(10, 20)
+    C: 使用 math_utils::add(10, 20)
+    D: 使用 add.math_utils(10, 20)
+  answer: B
+  explanation: 使用 `import module_name` 导入整个模块后，需要通过 `module_name.function_name` 的方式调用函数，因此正确写法是
+    `math_utils.add(10, 20)`。
+- question: 关于模块文件（如 math_utils.py）和主程序文件（如 main.py）的位置要求，以下哪项是正确的？
+  options:
+    A: 必须放在不同的文件夹中
+    B: 必须放在同一个文件夹中，或者确保Python能找到模块路径
+    C: 必须使用绝对路径指定模块位置
+    D: 只能放在Python安装目录下
+  answer: B
+  explanation: 模块文件和主程序文件需要放在同一个文件夹中，或者通过配置Python路径确保解释器能够找到模块文件，这是Python模块导入的基本要求。
+- question: 与直接复制代码相比，模块导入的主要优势不包括以下哪项？
+  options:
+    A: 增加代码行数以提高可读性
+    B: 减少命名冲突风险
+    C: 使代码更易于维护
+    D: 避免代码重复
+  answer: A
+  explanation: 模块导入通过代码复用减少了代码重复，降低了命名冲突风险，提高了可维护性，但不会通过增加代码行数来提高可读性，相反它通过组织代码使程序更简洁。
+- question: 在命令行中如何运行包含模块导入的主程序 main.py？
+  options:
+    A: run main.py
+    B: start main.py
+    C: execute main.py
+    D: python main.py
+  answer: D
+  explanation: 在命令行中运行Python程序的正确命令是 `python filename.py`，因此运行 main.py 应该使用 `python
+    main.py` 命令。
+- question: 当使用 `import` 语句导入一个Python模块时，会发生什么？
+  options:
+    A: 只执行模块中的函数定义，忽略其他代码
+    B: 仅执行模块中位于 `if __name__ == '__main__':` 块内的代码
+    C: 执行模块中的所有顶层代码，包括函数定义和直接写的语句
+    D: 不执行任何代码，仅将模块名称添加到当前命名空间
+  answer: C
+  explanation: 根据内容，当使用 `import` 语句时，Python会执行被导入模块中的所有顶层代码，例如函数定义和直接写的语句。这是模块导入的基本行为。
+- question: 如何避免在导入模块时执行模块中不需要立即运行的代码？
+  options:
+    A: 使用 `if __name__ == '__main__':` 条件来保护这些代码
+    B: 将所有代码放入函数中，并手动调用这些函数
+    C: 在导入语句前添加 `#` 注释掉这些代码
+    D: 将模块文件重命名为以 `_test` 结尾
+  answer: A
+  explanation: 内容中明确指出，可以使用 `if __name__ == '__main__':` 条件来保护代码。这样，被保护的代码只有在直接运行模块时才会执行，而在被导入时不会运行。
+- question: 如果遇到 'ModuleNotFoundError' 错误，以下哪项不是可能的原因？
+  options:
+    A: 模块文件不存在于Python的搜索路径中
+    B: 导入语句中的模块名与文件名大小写不一致
+    C: 模块文件所在的目录被正确添加到了 `sys.path` 中
+    D: 模块文件的扩展名不是 `.py`
+  answer: C
+  explanation: 内容提到 'ModuleNotFoundError' 的常见原因包括模块文件不存在、拼写错误（包括大小写）以及路径问题。选项C描述的是路径已被正确添加，这恰恰是解决导入错误的方法，而不是导致错误的原因。

@@ -1,0 +1,167 @@
+{
+  "concept": "变量",
+  "concept_slug": "变量",
+  "topic": "python核心语法",
+  "quiz_time": "2025-11-25T16:46:18.577809",
+  "total_questions": 13,
+  "correct_count": 13,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "在编程中，变量的核心定义是什么？",
+      "options": [
+        "用于执行数学运算的代码块",
+        "用于输出信息的函数",
+        "用于存储和表示数据的命名容器",
+        "用于定义程序流程的关键字"
+      ],
+      "user_answer": "用于存储和表示数据的命名容器",
+      "correct_answer": "用于存储和表示数据的命名容器",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪项是变量的关键特征之一，允许同一个变量在不同时刻保存不同的数据？",
+      "options": [
+        "名称（标识符）",
+        "数据类型",
+        "可变性",
+        "内存地址"
+      ],
+      "user_answer": "可变性",
+      "correct_answer": "可变性",
+      "is_correct": true
+    },
+    {
+      "question": "在变量的简单类比中，'贴有标签的储物盒'中的'标签'相当于变量的什么？",
+      "options": [
+        "值",
+        "数据类型",
+        "名称（标识符）",
+        "内存地址"
+      ],
+      "user_answer": "名称（标识符）",
+      "correct_answer": "名称（标识符）",
+      "is_correct": true
+    },
+    {
+      "question": "关于变量名称（标识符）的规则，以下哪项描述是正确的？",
+      "options": [
+        "名称必须唯一，且通常不能以数字开头",
+        "可以使用任何特殊符号",
+        "必须以数字开头",
+        "名称可以重复使用"
+      ],
+      "user_answer": "名称必须唯一，且通常不能以数字开头",
+      "correct_answer": "名称必须唯一，且通常不能以数字开头",
+      "is_correct": true
+    },
+    {
+      "question": "在Python代码示例中，执行`name = '小明'`后，`print(name)`输出什么？",
+      "options": [
+        "name",
+        "小明",
+        "变量",
+        "无输出"
+      ],
+      "user_answer": "小明",
+      "correct_answer": "小明",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，执行以下代码后，变量age的值是多少？\nage = 18\nage = 20\nprint(age)",
+      "options": [
+        "18",
+        "20",
+        "38",
+        "程序报错"
+      ],
+      "user_answer": "20",
+      "correct_answer": "20",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪段代码正确地声明了一个变量并赋值为数字175？",
+      "options": [
+        "height = 175",
+        "height: 175",
+        "var height = 175",
+        "let height == 175"
+      ],
+      "user_answer": "height = 175",
+      "correct_answer": "height = 175",
+      "is_correct": true
+    },
+    {
+      "question": "根据代码 `bmi = weight / (height / 100) ** 2`，这个计算是为了得到什么？",
+      "options": [
+        "身高体重比",
+        "身高平方",
+        "体重增长率",
+        "身体质量指数（BMI）"
+      ],
+      "user_answer": "身体质量指数（BMI）",
+      "correct_answer": "身体质量指数（BMI）",
+      "is_correct": true
+    },
+    {
+      "question": "执行 `height = 175` 和 `weight = 70` 后，表达式 `(height / 100) ** 2` 的结果大约是多少？",
+      "options": [
+        "1.75",
+        "3.0625",
+        "306.25",
+        "3.0625"
+      ],
+      "user_answer": "3.0625",
+      "correct_answer": "3.0625",
+      "is_correct": true
+    },
+    {
+      "question": "关于Python中的变量，以下哪个说法是正确的？",
+      "options": [
+        "一个变量只能被赋值一次",
+        "变量的值可以在程序运行过程中被改变",
+        "变量一旦声明，其类型就不能改变",
+        "变量名可以以数字开头"
+      ],
+      "user_answer": "变量的值可以在程序运行过程中被改变",
+      "correct_answer": "变量的值可以在程序运行过程中被改变",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，以下哪个变量名是合法的？",
+      "options": [
+        "1st_place",
+        "student-age",
+        "for",
+        "_name"
+      ],
+      "user_answer": "_name",
+      "correct_answer": "_name",
+      "is_correct": true
+    },
+    {
+      "question": "关于变量存储的数据类型，以下哪项描述是正确的？",
+      "options": [
+        "布尔值True和False可以存储在变量中",
+        "所有编程语言在声明变量时都需要显式指定类型",
+        "变量只能存储数字和字符串",
+        "变量在程序结束后会永久保存数据"
+      ],
+      "user_answer": "布尔值True和False可以存储在变量中",
+      "correct_answer": "布尔值True和False可以存储在变量中",
+      "is_correct": true
+    },
+    {
+      "question": "以下关于变量命名规则的描述，哪一项是错误的？",
+      "options": [
+        "变量名可以包含空格以提高可读性",
+        "变量名可以使用下划线",
+        "变量名最好使用有意义的名称",
+        "变量名应避免使用特殊符号"
+      ],
+      "user_answer": "变量名可以包含空格以提高可读性",
+      "correct_answer": "变量名可以包含空格以提高可读性",
+      "is_correct": true
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "concept": "条件语句",
+  "concept_slug": "条件语句",
+  "topic": "python核心语法",
+  "quiz_time": "2025-11-25T20:27:51.352983",
+  "total_questions": 12,
+  "correct_count": 12,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "条件语句在编程中的主要作用是什么？",
+      "options": [
+        "重复执行代码块",
+        "根据特定条件决定执行哪些代码",
+        "定义变量和函数",
+        "存储和检索数据"
+      ],
+      "user_answer": "根据特定条件决定执行哪些代码",
+      "correct_answer": "根据特定条件决定执行哪些代码",
+      "is_correct": true
+    },
+    {
+      "question": "在条件语句中，用于判断的条件表达式通常必须得出什么类型的结果？",
+      "options": [
+        "整数",
+        "字符串",
+        "浮点数",
+        "布尔值"
+      ],
+      "user_answer": "布尔值",
+      "correct_answer": "布尔值",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个生活场景最能类比条件语句中的if-else结构？",
+      "options": [
+        "按照食谱步骤做菜",
+        "数数从1到10",
+        "根据天气决定是否带伞",
+        "整理书架上的书籍"
+      ],
+      "user_answer": "根据天气决定是否带伞",
+      "correct_answer": "根据天气决定是否带伞",
+      "is_correct": true
+    },
+    {
+      "question": "在Python条件语句中，如果number的值为5，执行`if number > 0:`后的代码块会发生什么？",
+      "options": [
+        "执行else部分的代码",
+        "不执行任何代码",
+        "同时执行if和else的代码",
+        "执行if部分的代码"
+      ],
+      "user_answer": "执行if部分的代码",
+      "correct_answer": "执行if部分的代码",
+      "is_correct": true
+    },
+    {
+      "question": "条件语句的一个重要特征是什么，使得程序能够处理多种可能情况？",
+      "options": [
+        "分支结构",
+        "循环结构",
+        "顺序结构",
+        "函数结构"
+      ],
+      "user_answer": "分支结构",
+      "correct_answer": "分支结构",
+      "is_correct": true
+    },
+    {
+      "question": "关于条件语句的可嵌套性，以下哪项描述是正确的？",
+      "options": [
+        "条件语句不能嵌套使用",
+        "只能嵌套一层条件语句",
+        "嵌套会提高代码执行速度",
+        "可以嵌套在其他条件语句中实现复杂逻辑"
+      ],
+      "user_answer": "可以嵌套在其他条件语句中实现复杂逻辑",
+      "correct_answer": "可以嵌套在其他条件语句中实现复杂逻辑",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，以下哪个关键字用于添加多个条件分支？",
+      "options": [
+        "else",
+        "if",
+        "elif",
+        "switch"
+      ],
+      "user_answer": "elif",
+      "correct_answer": "elif",
+      "is_correct": true
+    },
+    {
+      "question": "关于条件语句的分支数量，以下哪项描述是正确的？",
+      "options": [
+        "只能有两个分支",
+        "最多只能有三个分支",
+        "可以有多个分支",
+        "分支数量由编程语言决定，不能改变"
+      ],
+      "user_answer": "可以有多个分支",
+      "correct_answer": "可以有多个分支",
+      "is_correct": true
+    },
+    {
+      "question": "在大多数编程语言中，条件语句的条件通常需要是什么类型？",
+      "options": [
+        "布尔值",
+        "字符串",
+        "整数",
+        "浮点数"
+      ],
+      "user_answer": "布尔值",
+      "correct_answer": "布尔值",
+      "is_correct": true
+    },
+    {
+      "question": "以下关于条件语句嵌套的说法，哪项是正确的？",
+      "options": [
+        "条件语句不能嵌套",
+        "嵌套过多会使代码难以阅读和维护",
+        "嵌套层数没有限制",
+        "嵌套只能用于if语句，不能用于else语句"
+      ],
+      "user_answer": "嵌套过多会使代码难以阅读和维护",
+      "correct_answer": "嵌套过多会使代码难以阅读和维护",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，如果number=0，执行以下代码会输出什么？if number > 0: print('正数') elif number == 0: print('零') else: print('负数')",
+      "options": [
+        "正数",
+        "零",
+        "负数",
+        "没有输出"
+      ],
+      "user_answer": "零",
+      "correct_answer": "零",
+      "is_correct": true
+    },
+    {
+      "question": "为了简化复杂的条件语句结构，以下哪种做法是不推荐的？",
+      "options": [
+        "尽可能多地使用嵌套条件语句",
+        "将深层嵌套的条件提取为独立函数",
+        "保持较少的嵌套层级",
+        "使用逻辑运算符（如and、or）组合条件"
+      ],
+      "user_answer": "尽可能多地使用嵌套条件语句",
+      "correct_answer": "尽可能多地使用嵌套条件语句",
+      "is_correct": true
+    }
+  ]
+}

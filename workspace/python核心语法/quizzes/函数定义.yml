@@ -1,0 +1,120 @@
+- question: 在编程中，函数定义的主要目的是什么？
+  options:
+    A: 用于创建变量并存储数据
+    B: 用于创建函数的过程，定义函数的名称、参数、函数体和返回值
+    C: 用于在屏幕上显示文本信息
+    D: 用于处理程序中的错误和异常
+  answer: B
+  explanation: 根据核心定义，函数定义是编程中用于创建函数的过程，它定义了函数的名称、参数（输入）、函数体（执行的操作）以及返回值（输出）。
+- question: 在函数定义中，以下哪项是用于唯一标识函数，以便在其他地方调用的？
+  options:
+    A: 参数
+    B: 函数名
+    C: 返回值
+    D: 函数体
+  answer: B
+  explanation: 根据关键特征，函数名是一个唯一的标识符，用于在其他地方调用这个函数。
+- question: 根据函数定义的类比，将函数比作自动咖啡机，那么'参数'相当于什么？
+  options:
+    A: 咖啡机的按钮
+    B: 咖啡机内部的处理过程
+    C: 投入的咖啡豆和牛奶
+    D: 最终产出的那杯咖啡
+  answer: C
+  explanation: 在简单类比中，参数相当于你投入的咖啡豆和牛奶（输入原料）。
+- question: 关于函数定义的'返回值'，以下哪项描述是正确的？
+  options:
+    A: 返回值是函数必须包含的部分，每个函数都必须有返回值
+    B: 返回值是函数执行后返回的结果，但它是可选的
+    C: 返回值是函数接收的输入值
+    D: 返回值是函数体中包含的所有代码
+  answer: B
+  explanation: 根据关键特征，返回值是函数执行后返回的结果，并且它是可选的。如果没有指定返回值，函数可能只是执行操作而不输出任何内容。
+- question: 在Python中，定义一个名为'add_numbers'的函数，它接收两个参数a和b。以下哪项最准确地描述了'函数体'？
+  options:
+    A: 函数名add_numbers
+    B: 参数a和b
+    C: 函数调用时传入的具体数值
+    D: 包含实际执行代码的部分，例如计算a + b
+  answer: D
+  explanation: 根据关键特征，函数体包含函数实际执行的代码块，定义了函数的具体行为。在add_numbers函数中，函数体就是执行加法操作的代码部分。
+- question: 在Python中，哪个关键字用于定义函数？
+  options:
+    A: function
+    B: define
+    C: def
+    D: func
+  answer: C
+  explanation: 在Python中，使用关键字'def'来定义函数，后面跟着函数名和参数列表。
+- question: 在函数add_numbers(a, b)中，a和b被称为什么？
+  options:
+    A: 参数
+    B: 函数名
+    C: 返回值
+    D: 关键字
+  answer: A
+  explanation: 在函数定义中，括号内的a和b是函数的参数，用于接收调用函数时传递的值。
+- question: 在给出的代码中，'return result'语句的作用是什么？
+  options:
+    A: 结束函数执行并返回一个值
+    B: 定义函数
+    C: 打印结果
+    D: 调用函数
+  answer: A
+  explanation: '''return''语句用于结束函数的执行，并将指定的值（这里是result）返回给函数的调用者。'
+- question: 在函数add_numbers中，语句'result = a + b'的作用是什么？
+  options:
+    A: 调用函数
+    B: 打印a和b的和
+    C: 返回计算结果
+    D: 计算a和b的和并将结果存储在变量result中
+  answer: D
+  explanation: 该语句执行加法运算，将参数a和b相加，并将计算结果赋值给变量result。
+- question: 当调用add_numbers(5, 3)时，函数返回的值是多少？
+  options:
+    A: result
+    B: '8'
+    C: a + b
+    D: '5和3的和是: 8'
+  answer: B
+  explanation: 函数计算5和3的和，即5 + 3 = 8，并通过return语句返回这个数值。
+- question: 在函数定义中，参数列表的作用是什么？
+  options:
+    A: 定义函数的返回值
+    B: 声明函数的名称
+    C: 确定函数体的代码逻辑
+    D: 指定函数执行时需要的数据输入
+  answer: D
+  explanation: 参数列表用于指定函数执行时需要接收的数据输入，它定义了函数可以接受哪些外部数据作为处理对象。
+- question: 关于函数定义和函数调用的区别，下列哪项描述是正确的？
+  options:
+    A: 函数定义是执行函数的过程，函数调用是创建函数的过程
+    B: 函数定义必须包含返回值，函数调用不需要参数
+    C: 函数定义指定函数'做什么'，函数调用是实际'使用'函数
+    D: 函数定义和函数调用是同一个概念的不同说法
+  answer: C
+  explanation: 函数定义是创建函数的过程，指定了函数的名称、参数和函数体；而函数调用是实际使用这个函数，传递具体参数并执行函数体。
+- question: 在Python中，如果一个函数没有明确指定返回值，它会返回什么？
+  options:
+    A: '0'
+    B: 空字符串
+    C: None
+    D: 'False'
+  answer: C
+  explanation: 在Python中，如果没有指定返回值，函数默认返回None，这是Python的约定。
+- question: 下列哪个函数示例既没有参数也没有返回值？
+  options:
+    A: 'def greet(): print(''你好！'')'
+    B: 'def get_data(): return [1, 2, 3]'
+    C: 'def calculate(x): result = x * 2; return result'
+    D: 'def add(a, b): return a + b'
+  answer: A
+  explanation: 函数greet()没有参数列表（空括号），函数体中只有print语句而没有return语句，因此既没有参数也没有返回值。
+- question: 函数定义的主要目的不包括以下哪一项？
+  options:
+    A: 增加代码的复杂度
+    B: 增强代码的可维护性
+    C: 避免重复编写相同代码
+    D: 提高代码的可重用性
+  answer: A
+  explanation: 函数定义的主要目的是提高代码的可重用性、可维护性，避免代码重复，使程序更简洁易懂，而不是增加代码的复杂度。

@@ -1,0 +1,106 @@
+- question: 循环控制的主要作用是什么？
+  options:
+    A: 创建新的循环结构
+    B: 控制循环执行流程
+    C: 定义循环变量
+    D: 优化内存使用
+  answer: B
+  explanation: 根据核心定义，循环控制是用于控制循环执行流程的机制，允许程序在循环过程中根据特定条件调整循环行为。
+- question: 在编程中，使用哪个语句可以立即终止整个循环？
+  options:
+    A: continue
+    B: stop
+    C: break
+    D: exit
+  answer: C
+  explanation: 根据关键特征部分，使用break语句可以在满足某个条件时立即终止整个循环，不再执行后续迭代。
+- question: 当你遇到一个不需要处理的循环迭代时，应该使用什么语句跳过当前迭代？
+  options:
+    A: skip
+    B: break
+    C: next
+    D: continue
+  answer: D
+  explanation: 根据关键特征部分，使用continue语句可以在满足某个条件时跳过当前迭代的剩余代码，直接进入下一次循环。
+- question: 在洗衣的类比中，发现某件衣服坏了就停止整个洗衣过程，这对应循环控制中的什么概念？
+  options:
+    A: break
+    B: continue
+    C: if语句
+    D: 循环条件
+  answer: A
+  explanation: 根据简单类比部分，如果发现某件衣服已经坏了而停止整个洗衣过程，这对应break语句提前退出循环的概念。
+- question: 循环控制通常与什么语句结合使用来检查条件？
+  options:
+    A: for语句
+    B: if语句
+    C: def语句
+    D: while语句
+  answer: B
+  explanation: 根据关键特征部分，循环控制依赖于条件判断，通常通过if语句检查条件，决定是否执行break或continue。
+- question: 在给定的代码中，当变量 i 的值等于5时，会发生什么？
+  options:
+    A: 打印 '处理数字：5' 并继续循环
+    B: 打印 '遇到数字 5，提前退出循环！' 并立即退出整个循环
+    C: 打印 '遇到数字 5，提前退出循环！' 并继续下一次循环
+    D: 打印 '数字 5 是偶数，跳过处理。' 并跳过本次循环
+  answer: B
+  explanation: 根据代码，当 i == 5 时，会执行 break 语句，break 会立即退出整个循环，而不是仅跳过当前迭代或继续循环。
+- question: 在代码中，当 i 是偶数但不是5时，以下哪个描述是正确的？
+  options:
+    A: 会打印 '处理数字：i' 并继续循环
+    B: 会打印 '数字 i 是偶数，跳过处理。' 并退出整个循环
+    C: 不会执行任何打印，直接进入下一次循环
+    D: 会打印 '数字 i 是偶数，跳过处理。' 并跳过本次循环的剩余代码
+  answer: D
+  explanation: 根据代码，当 i % 2 == 0 且 i 不等于5时，会执行 continue 语句，continue 会跳过当前迭代的剩余代码（即不执行
+    else 块），直接进入下一次循环迭代。
+- question: 循环结束后，会输出什么内容？
+  options:
+    A: 循环结束！
+    B: 处理数字：10
+    C: 遇到数字 5，提前退出循环！
+    D: 数字 10 是偶数，跳过处理。
+  answer: A
+  explanation: 代码中在 for 循环结构之后有一行 print('循环结束！')，无论循环是正常结束还是被 break 中断，这行代码都会执行。
+- question: 在给定的循环中，哪些数字会被打印为 '处理数字：X'（其中 X 是数字）？
+  options:
+    A: 所有从1到10的奇数
+    B: 只有数字1和3
+    C: 所有从1到10的数字
+    D: 所有从1到10的奇数，但数字5除外
+  answer: D
+  explanation: 只有不满足 break 条件 (i == 5) 且不满足 continue 条件 (i % 2 == 0) 的数字才会执行 else
+    块中的 print(f'处理数字：{i}')。这些数字是奇数（因为偶数被 continue 跳过），但数字5会因为触发 break 而提前退出循环，不会被处理。
+- question: 关于 break 和 continue 语句的区别，以下哪项是正确的？
+  options:
+    A: break 用于退出整个循环，continue 用于跳过当前迭代的剩余代码并进入下一次迭代
+    B: break 和 continue 都用于立即退出整个循环
+    C: break 用于跳过当前迭代，continue 用于退出整个循环
+    D: break 和 continue 都用于跳过当前迭代的剩余代码
+  answer: A
+  explanation: break 语句会立即终止所在的整个循环结构，而 continue 语句则会跳过当前迭代中剩余的代码，并直接进入循环的下一次迭代（如果条件允许）。
+- question: '在Python中，使用range(1, 11)进行循环，当遇到条件`if i == 5: break`时，会发生什么？'
+  options:
+    A: 跳过数字5，继续处理后续数字
+    B: 暂停循环，等待用户输入
+    C: 立即终止整个循环，不再处理任何数字
+    D: 仅跳过当前迭代的剩余代码，然后继续下一次迭代
+  answer: C
+  explanation: '`break`语句用于完全退出整个循环，循环会立即终止。在示例中，当i等于5时执行break，循环结束，不会处理6到10的数字。'
+- question: '在循环中，当条件`elif i % 2 == 0: continue`满足时，程序会如何执行？'
+  options:
+    A: 终止整个循环
+    B: 暂停循环并输出错误信息
+    C: 跳过当前迭代的剩余代码，直接进入下一次迭代
+    D: 重新开始当前迭代
+  answer: C
+  explanation: '`continue`语句只跳过当前迭代中剩余的代码，然后循环继续执行下一次迭代。在示例中，当i是偶数时执行continue，会跳过该偶数的处理，直接进入下一个数字。'
+- question: 关于循环控制语句break和continue的区别，以下哪项描述是正确的？
+  options:
+    A: break用于终止整个循环，continue用于跳过当前迭代
+    B: break和continue都可以用于终止整个循环
+    C: break用于跳过当前迭代，continue用于终止循环
+    D: break和continue都只影响当前迭代，不影响循环继续
+  answer: A
+  explanation: break用于完全退出整个循环，循环立即终止；而continue只跳过当前迭代的剩余代码，循环会继续执行下一次迭代。这是两者最核心的区别。

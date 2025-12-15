@@ -1,0 +1,186 @@
+- question: 在编程中，字典这种数据结构主要用于存储什么？
+  options:
+    A: 单一值的列表
+    B: 只有值的数组
+    C: 只有键的集合
+    D: 键值对
+  answer: D
+  explanation: 根据核心定义，字典是一种用于存储键值对的数据结构。每个元素由一个键和一个对应的值组成。
+- question: 关于字典中键的特性，以下哪项描述是正确的？
+  options:
+    A: 键必须是唯一的
+    B: 键必须是数字类型
+    C: 键可以重复，值必须唯一
+    D: 键和值都必须是相同的数据类型
+  answer: A
+  explanation: 根据关键特征，字典中的键必须是唯一的。如果添加重复的键，新值会覆盖旧值。
+- question: 字典通常基于什么实现，使得通过键查找值的操作非常高效？
+  options:
+    A: 链表
+    B: 数组
+    C: 哈希表
+    D: 栈
+  answer: C
+  explanation: 关键特征中提到，字典通常基于哈希表实现，这使得通过键访问值的时间复杂度接近O(1)，非常高效。
+- question: 使用电话簿来类比字典时，'电话号码'对应于字典中的哪个部分？
+  options:
+    A: 值
+    B: 索引
+    C: 键
+    D: 哈希
+  answer: A
+  explanation: 在简单类比中，电话簿的例子说明：每个人的名字是键，而对应的电话号码是值。
+- question: 关于字典的可变性，以下说法正确的是？
+  options:
+    A: 字典创建后不能修改
+    B: 只能修改值，不能添加或删除元素
+    C: 只能添加新元素，不能修改已有元素
+    D: 字典是可变的，可以添加、删除或修改元素
+  answer: D
+  explanation: 根据关键特征，字典是可变的，这意味着在创建后可以添加、删除或修改其中的元素。
+- question: 在Python中，字典使用什么符号来定义？
+  options:
+    A: 花括号 {}
+    B: 方括号 []
+    C: 圆括号 ()
+    D: 尖括号 <>
+  answer: A
+  explanation: 根据内容，Python中的字典是用花括号 `{}` 定义的。
+- question: 在Python字典中，键和值之间使用什么符号分隔？
+  options:
+    A: 逗号 ,
+    B: '冒号 :'
+    C: 等号 =
+    D: 分号 ;
+  answer: B
+  explanation: 内容明确指出，字典中的键和值用冒号 `:` 分隔。
+- question: '给定字典 `student = {''name'': ''李华'', ''age'': 20}`，如何访问并打印学生的年龄？'
+  options:
+    A: print(student.age)
+    B: print(student['age'])
+    C: print(student('age'))
+    D: print(student{'age'})
+  answer: B
+  explanation: 在Python字典中，通过键访问值应使用方括号 `[]`，如 `student['age']`。
+- question: 如何修改字典 `student` 中键 `'age'` 对应的值为21？
+  options:
+    A: student['age'] = 21
+    B: student['age'] == 21
+    C: student('age') = 21
+    D: student{'age'} = 21
+  answer: A
+  explanation: 修改字典中某个键的值，语法为 `字典名[键] = 新值`，因此 `student['age'] = 21` 是正确的。
+- question: 以下哪个选项正确地创建了一个包含学生姓名和专业的字典？
+  options:
+    A: 'student = [''name'': ''李华'', ''major'': ''计算机科学'']'
+    B: 'student = <''name'': ''李华'', ''major'': ''计算机科学''>'
+    C: 'student = (''name'': ''李华'', ''major'': ''计算机科学'')'
+    D: 'student = {''name'': ''李华'', ''major'': ''计算机科学''}'
+  answer: D
+  explanation: 字典使用花括号 `{}` 定义，内部键值对用冒号 `:` 分隔，多个键值对用逗号 `,` 分隔。选项B符合此语法。
+- question: 在Python中，使用什么语句可以删除字典中的键值对？
+  options:
+    A: pop
+    B: delete
+    C: remove
+    D: del
+  answer: D
+  explanation: 在Python中，使用del语句可以删除字典中的键值对，例如：del student['major']。
+- question: 以下哪个方法可以获取字典中所有的键值对，以便进行遍历？
+  options:
+    A: keys()
+    B: items()
+    C: get()
+    D: values()
+  answer: B
+  explanation: items()方法返回一个包含所有键值对的视图对象，适合用于遍历字典，例如：for key, value in student.items()。
+- question: 执行student['age'] = 21后，字典student会发生什么变化？
+  options:
+    A: 添加一个新的键值对
+    B: 删除'age'键
+    C: 更新'age'对应的值
+    D: 清空整个字典
+  answer: C
+  explanation: 如果键'age'已存在，赋值操作会更新其对应的值；如果键不存在，则会添加新键值对。这里'age'已存在，所以是更新操作。
+- question: 如何向字典student中添加一个键为'grade'，值为'A'的键值对？
+  options:
+    A: student['grade'] = 'A'
+    B: student.insert('grade', 'A')
+    C: student.add('grade', 'A')
+    D: student.update('grade':'A')
+  answer: A
+  explanation: 直接通过赋值语句student['grade'] = 'A'可以添加新的键值对，这是最常用的方法。
+- question: 使用del student['major']后，打印student字典的输出可能是什么？
+  options:
+    A: '{''name'': ''李华'', ''age'': 21, ''grade'': ''A''}'
+    B: '{''name'': ''李华'', ''age'': 21, ''major'': ''计算机科学''}'
+    C: '{''name'': ''李华'', ''age'': 21, ''major'': None}'
+    D: '{''name'': ''李华'', ''major'': ''计算机科学''}'
+  answer: A
+  explanation: del语句会彻底删除键'major'及其对应的值，因此输出中不再包含'major'键，但其他键值对保持不变。
+- question: 在Python中，使用什么方法可以获取字典中所有的键值对并以可遍历的形式返回？
+  options:
+    A: keys()
+    B: items()
+    C: values()
+    D: pairs()
+  answer: B
+  explanation: 根据内容，student.items() 用于获取字典中所有的键值对，返回一个可遍历的视图对象。
+- question: "以下代码片段的输出结果是什么？\nfor key, value in student.items():\n    print(f\"键:\
+    \ {key}, 值: {value}\")\n假设 student = {'name': '李华', 'age': 21}"
+  options:
+    A: '[''name'', ''李华'']
+
+      [''age'', 21]'
+    B: 'name: 李华
+
+      age: 21'
+    C: '键: name, 值: 李华
+
+      键: age, 值: 21'
+    D: '键: 李华, 值: name
+
+      键: 21, 值: age'
+  answer: C
+  explanation: 'items() 方法返回键值对，在循环中 key 和 value 分别对应键和值，因此输出格式为 ''键: {key}, 值: {value}''。'
+- question: 在Python中，如何检查字典中是否存在某个特定的键？
+  options:
+    A: 使用 check() 方法
+    B: 使用 exists 关键字
+    C: 使用 in 关键字
+    D: 使用 has_key() 方法
+  answer: C
+  explanation: 内容中明确提到使用 in 关键字来检查键是否存在，例如 if "name" in student。
+- question: '假设 student = {''name'': ''李华'', ''age'': 21}，执行 if ''grade'' in student:
+    print(''存在'') 会输出什么？'
+  options:
+    A: 存在
+    B: 键 'grade' 存在
+    C: 无输出
+    D: 报错
+  answer: C
+  explanation: 因为 student 字典中没有 'grade' 键，所以条件不成立，不会执行 print 语句，因此无输出。
+- question: 在字典遍历中，for key, value in student.items() 中的 key 和 value 分别代表什么？
+  options:
+    A: key 是值，value 是键
+    B: key 是索引，value 是元素
+    C: key 和 value 都是键
+    D: key 是键，value 是值
+  answer: D
+  explanation: 在 items() 返回的键值对中，第一个变量是键，第二个变量是值，如内容输出示例所示。
+- question: 关于字典的键，以下哪种说法是正确的？
+  options:
+    A: 字典的键可以是任何数据类型，包括列表和字典
+    B: 字典的键必须是不可变类型，如字符串、数字或元组
+    C: 字典的键必须是可变类型，以便更新其值
+    D: 字典的键只能是字符串类型
+  answer: B
+  explanation: 字典的键必须是不可变类型（如字符串、数字或元组），因为字典基于哈希表实现，键需要是可哈希的。值可以是任何类型，包括可变对象。
+- question: 在Python中，如果访问字典中不存在的键，以下哪种方法可以避免抛出KeyError异常？
+  options:
+    A: 直接使用dict[key]访问
+    B: 使用get()方法并提供默认值
+    C: 使用items()方法遍历字典
+    D: 使用del关键字删除该键
+  answer: B
+  explanation: 直接通过键访问（dict[key]）在键不存在时会抛出KeyError异常。使用get()方法（如dict.get(key, default)）可以在键不存在时返回None或指定的默认值，从而避免错误。

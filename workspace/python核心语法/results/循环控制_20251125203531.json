@@ -1,0 +1,167 @@
+{
+  "concept": "循环控制",
+  "concept_slug": "循环控制",
+  "topic": "python核心语法",
+  "quiz_time": "2025-11-25T20:35:31.699453",
+  "total_questions": 13,
+  "correct_count": 13,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "循环控制的主要作用是什么？",
+      "options": [
+        "创建新的循环结构",
+        "控制循环执行流程",
+        "定义循环变量",
+        "优化内存使用"
+      ],
+      "user_answer": "控制循环执行流程",
+      "correct_answer": "控制循环执行流程",
+      "is_correct": true
+    },
+    {
+      "question": "在编程中，使用哪个语句可以立即终止整个循环？",
+      "options": [
+        "continue",
+        "stop",
+        "break",
+        "exit"
+      ],
+      "user_answer": "break",
+      "correct_answer": "break",
+      "is_correct": true
+    },
+    {
+      "question": "当你遇到一个不需要处理的循环迭代时，应该使用什么语句跳过当前迭代？",
+      "options": [
+        "skip",
+        "break",
+        "next",
+        "continue"
+      ],
+      "user_answer": "continue",
+      "correct_answer": "continue",
+      "is_correct": true
+    },
+    {
+      "question": "在洗衣的类比中，发现某件衣服坏了就停止整个洗衣过程，这对应循环控制中的什么概念？",
+      "options": [
+        "break",
+        "continue",
+        "if语句",
+        "循环条件"
+      ],
+      "user_answer": "break",
+      "correct_answer": "break",
+      "is_correct": true
+    },
+    {
+      "question": "循环控制通常与什么语句结合使用来检查条件？",
+      "options": [
+        "for语句",
+        "if语句",
+        "def语句",
+        "while语句"
+      ],
+      "user_answer": "if语句",
+      "correct_answer": "if语句",
+      "is_correct": true
+    },
+    {
+      "question": "在给定的代码中，当变量 i 的值等于5时，会发生什么？",
+      "options": [
+        "打印 '处理数字：5' 并继续循环",
+        "打印 '遇到数字 5，提前退出循环！' 并立即退出整个循环",
+        "打印 '遇到数字 5，提前退出循环！' 并继续下一次循环",
+        "打印 '数字 5 是偶数，跳过处理。' 并跳过本次循环"
+      ],
+      "user_answer": "打印 '遇到数字 5，提前退出循环！' 并立即退出整个循环",
+      "correct_answer": "打印 '遇到数字 5，提前退出循环！' 并立即退出整个循环",
+      "is_correct": true
+    },
+    {
+      "question": "在代码中，当 i 是偶数但不是5时，以下哪个描述是正确的？",
+      "options": [
+        "会打印 '处理数字：i' 并继续循环",
+        "会打印 '数字 i 是偶数，跳过处理。' 并退出整个循环",
+        "不会执行任何打印，直接进入下一次循环",
+        "会打印 '数字 i 是偶数，跳过处理。' 并跳过本次循环的剩余代码"
+      ],
+      "user_answer": "会打印 '数字 i 是偶数，跳过处理。' 并跳过本次循环的剩余代码",
+      "correct_answer": "会打印 '数字 i 是偶数，跳过处理。' 并跳过本次循环的剩余代码",
+      "is_correct": true
+    },
+    {
+      "question": "循环结束后，会输出什么内容？",
+      "options": [
+        "循环结束！",
+        "处理数字：10",
+        "遇到数字 5，提前退出循环！",
+        "数字 10 是偶数，跳过处理。"
+      ],
+      "user_answer": "循环结束！",
+      "correct_answer": "循环结束！",
+      "is_correct": true
+    },
+    {
+      "question": "在给定的循环中，哪些数字会被打印为 '处理数字：X'（其中 X 是数字）？",
+      "options": [
+        "所有从1到10的奇数",
+        "只有数字1和3",
+        "所有从1到10的数字",
+        "所有从1到10的奇数，但数字5除外"
+      ],
+      "user_answer": "所有从1到10的奇数，但数字5除外",
+      "correct_answer": "所有从1到10的奇数，但数字5除外",
+      "is_correct": true
+    },
+    {
+      "question": "关于 break 和 continue 语句的区别，以下哪项是正确的？",
+      "options": [
+        "break 用于退出整个循环，continue 用于跳过当前迭代的剩余代码并进入下一次迭代",
+        "break 和 continue 都用于立即退出整个循环",
+        "break 用于跳过当前迭代，continue 用于退出整个循环",
+        "break 和 continue 都用于跳过当前迭代的剩余代码"
+      ],
+      "user_answer": "break 用于退出整个循环，continue 用于跳过当前迭代的剩余代码并进入下一次迭代",
+      "correct_answer": "break 用于退出整个循环，continue 用于跳过当前迭代的剩余代码并进入下一次迭代",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，使用range(1, 11)进行循环，当遇到条件`if i == 5: break`时，会发生什么？",
+      "options": [
+        "跳过数字5，继续处理后续数字",
+        "暂停循环，等待用户输入",
+        "立即终止整个循环，不再处理任何数字",
+        "仅跳过当前迭代的剩余代码，然后继续下一次迭代"
+      ],
+      "user_answer": "立即终止整个循环，不再处理任何数字",
+      "correct_answer": "立即终止整个循环，不再处理任何数字",
+      "is_correct": true
+    },
+    {
+      "question": "在循环中，当条件`elif i % 2 == 0: continue`满足时，程序会如何执行？",
+      "options": [
+        "终止整个循环",
+        "暂停循环并输出错误信息",
+        "跳过当前迭代的剩余代码，直接进入下一次迭代",
+        "重新开始当前迭代"
+      ],
+      "user_answer": "跳过当前迭代的剩余代码，直接进入下一次迭代",
+      "correct_answer": "跳过当前迭代的剩余代码，直接进入下一次迭代",
+      "is_correct": true
+    },
+    {
+      "question": "关于循环控制语句break和continue的区别，以下哪项描述是正确的？",
+      "options": [
+        "break用于终止整个循环，continue用于跳过当前迭代",
+        "break和continue都可以用于终止整个循环",
+        "break用于跳过当前迭代，continue用于终止循环",
+        "break和continue都只影响当前迭代，不影响循环继续"
+      ],
+      "user_answer": "break用于终止整个循环，continue用于跳过当前迭代",
+      "correct_answer": "break用于终止整个循环，continue用于跳过当前迭代",
+      "is_correct": true
+    }
+  ]
+}

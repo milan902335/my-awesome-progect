@@ -1,0 +1,323 @@
+{
+  "concept": "字符串操作",
+  "concept_slug": "字符串操作",
+  "topic": "python核心语法",
+  "quiz_time": "2025-12-09T14:49:53.793860",
+  "total_questions": 26,
+  "correct_count": 26,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "在计算机编程中，'字符串操作'最核心的定义是什么？",
+      "options": [
+        "对一串数字进行数学运算的过程。",
+        "管理计算机内存分配的系统调用。",
+        "用于存储图像数据的特殊格式。",
+        "对一串字符（字符串）进行处理和变换的一系列方法和过程。"
+      ],
+      "user_answer": "对一串字符（字符串）进行处理和变换的一系列方法和过程。",
+      "correct_answer": "对一串字符（字符串）进行处理和变换的一系列方法和过程。",
+      "is_correct": true
+    },
+    {
+      "question": "下列哪一项不属于字符串操作中的'基本操作'？",
+      "options": [
+        "连接（拼接）字符串",
+        "计算字符串的长度",
+        "将字符串全部转为大写",
+        "通过索引访问特定字符"
+      ],
+      "user_answer": "将字符串全部转为大写",
+      "correct_answer": "将字符串全部转为大写",
+      "is_correct": true
+    },
+    {
+      "question": "在字符串操作中，'检查一个字符串是否以特定的子串开始'属于哪种类型的操作？",
+      "options": [
+        "基本操作",
+        "查询与检查",
+        "变换与修改",
+        "分割与组合"
+      ],
+      "user_answer": "查询与检查",
+      "correct_answer": "查询与检查",
+      "is_correct": true
+    },
+    {
+      "question": "根据'简单类比'，将字符串比作一本活页书，那么书中的'一个字母'对应的是什么？",
+      "options": [
+        "一个单词",
+        "一个字符",
+        "一个句子",
+        "一本书"
+      ],
+      "user_answer": "一个字符",
+      "correct_answer": "一个字符",
+      "is_correct": true
+    },
+    {
+      "question": "编程中，想要根据逗号将一个长字符串切分成多个部分，应该使用哪类字符串操作？",
+      "options": [
+        "连接",
+        "替换",
+        "分割",
+        "索引"
+      ],
+      "user_answer": "分割",
+      "correct_answer": "分割",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，使用 `len()` 函数获取字符串 `' Hello, World! '` 的长度时，以下哪个说法是正确的？",
+      "options": [
+        "只计算字母和标点符号，忽略空格。",
+        "字符串开头和结尾的空格字符也会被计算在内。",
+        "只计算从第一个非空格字符到最后一个非空格字符之间的字符。",
+        "该函数无法处理包含空格的字符串。"
+      ],
+      "user_answer": "字符串开头和结尾的空格字符也会被计算在内。",
+      "correct_answer": "字符串开头和结尾的空格字符也会被计算在内。",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，字符串索引从哪个数字开始？",
+      "options": [
+        "0",
+        "1",
+        "可以是0或1，取决于字符串的定义方式",
+        "由字符串的第一个字符类型决定"
+      ],
+      "user_answer": "0",
+      "correct_answer": "0",
+      "is_correct": true
+    },
+    {
+      "question": "类比中，将‘书中每一章的内容拆下来，分别放进不同的文件夹’对应的是哪种字符串操作？",
+      "options": [
+        "连接操作",
+        "查找操作",
+        "替换操作",
+        "分割操作"
+      ],
+      "user_answer": "分割操作",
+      "correct_answer": "分割操作",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，要获取字符串 `my_string` 的第一个字符，正确的索引写法是？",
+      "options": [
+        "my_string(1)",
+        "my_string[1]",
+        "my_string[0]",
+        "my_string.first"
+      ],
+      "user_answer": "my_string[0]",
+      "correct_answer": "my_string[0]",
+      "is_correct": true
+    },
+    {
+      "question": "内容中将‘使用书的目录或索引，找到“某个角色第一次出现”的页码’类比为字符串的哪种操作？",
+      "options": [
+        "连接操作",
+        "查找操作",
+        "替换操作",
+        "分割操作"
+      ],
+      "user_answer": "查找操作",
+      "correct_answer": "查找操作",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，如果字符串变量my_string的值为' Hello World '，执行my_string.strip()后，返回的结果是什么？",
+      "options": [
+        "'Hello World'",
+        "' Hello World '",
+        "'Hello World '",
+        "' Hello World'"
+      ],
+      "user_answer": "'Hello World'",
+      "correct_answer": "'Hello World'",
+      "is_correct": true
+    },
+    {
+      "question": "对于字符串s = 'Hello World'，执行s.upper()后，s的值会变成什么？",
+      "options": [
+        "'HELLO WORLD'",
+        "'hello world'",
+        "'Hello World'",
+        "代码会报错"
+      ],
+      "user_answer": "'Hello World'",
+      "correct_answer": "'Hello World'",
+      "is_correct": true
+    },
+    {
+      "question": "已知字符串text = 'Hello World'，执行text.replace('World', 'Python')后，text的值是什么？",
+      "options": [
+        "'Hello Python'",
+        "'Hello World'",
+        "'HELLO PYTHON'",
+        "一个错误信息"
+      ],
+      "user_answer": "'Hello World'",
+      "correct_answer": "'Hello World'",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，对于字符串my_string = 'Hello World'，表达式my_string[7]的值是什么？",
+      "options": [
+        "'W'",
+        "'o'",
+        "'r'",
+        "索引越界错误"
+      ],
+      "user_answer": "'W'",
+      "correct_answer": "'W'",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪段Python代码可以正确地将字符串' hello '两端的空格去除，并转换为大写？",
+      "options": [
+        "' hello '.strip().upper()",
+        "' hello '.upper().strip()",
+        "' hello '.trim().upper()",
+        "' hello '.remove_space().upper()"
+      ],
+      "user_answer": "' hello '.strip().upper()",
+      "correct_answer": "' hello '.strip().upper()",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，`trimmed_string.find(',')` 方法的作用是什么？",
+      "options": [
+        "删除字符串中的所有逗号",
+        "判断字符串是否以逗号开头",
+        "将字符串在逗号处分割成列表",
+        "查找逗号在字符串中首次出现的索引位置"
+      ],
+      "user_answer": "查找逗号在字符串中首次出现的索引位置",
+      "correct_answer": "查找逗号在字符串中首次出现的索引位置",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪段代码可以正确检查字符串 `trimmed_string` 是否以 'Hello' 开头？",
+      "options": [
+        "trimmed_string.find('Hello') == 0",
+        "trimmed_string.startswith('Hello')",
+        "'Hello' in trimmed_string",
+        "trimmed_string.index('Hello')"
+      ],
+      "user_answer": "trimmed_string.startswith('Hello')",
+      "correct_answer": "trimmed_string.startswith('Hello')",
+      "is_correct": true
+    },
+    {
+      "question": "对于字符串 `data = \"苹果,香蕉,橙子,葡萄\"`，执行 `fruits_list = data.split(\",\")` 后，`fruits_list` 的结果是什么？",
+      "options": [
+        "['苹果', '香蕉', '橙子', '葡萄']",
+        "['苹果,香蕉,橙子,葡萄']",
+        "['苹果', ',', '香蕉', ',', '橙子', ',', '葡萄']",
+        "['苹果,香蕉,橙子,葡萄', '']"
+      ],
+      "user_answer": "['苹果', '香蕉', '橙子', '葡萄']",
+      "correct_answer": "['苹果', '香蕉', '橙子', '葡萄']",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，如何将列表 `['苹果', '香蕉', '橙子', '葡萄']` 中的元素用 ' - ' 连接成一个新的字符串？",
+      "options": [
+        "`combined_string = join(' - ', fruits_list)`",
+        "`combined_string = fruits_list.join(' - ')`",
+        "`combined_string = ' - '.join(fruits_list)`",
+        "`combined_string = fruits_list.connect(' - ')`"
+      ],
+      "user_answer": "`combined_string = ' - '.join(fruits_list)`",
+      "correct_answer": "`combined_string = ' - '.join(fruits_list)`",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪段代码可以正确判断字符串 `trimmed_string` 中是否包含子串 'World'？",
+      "options": [
+        "`trimmed_string.contains('World')`",
+        "`trimmed_string.has('World')`",
+        "`'World' in trimmed_string`",
+        "`trimmed_string.find('World')`"
+      ],
+      "user_answer": "`'World' in trimmed_string`",
+      "correct_answer": "`'World' in trimmed_string`",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，对于一个字符串变量 `s = ' Hello, World! '`，执行 `s.strip()` 操作后，返回的结果是什么？",
+      "options": [
+        "' Hello, World! '",
+        "'Hello, World! '",
+        "' Hello, World!'",
+        "'Hello, World!'"
+      ],
+      "user_answer": "'Hello, World!'",
+      "correct_answer": "'Hello, World!'",
+      "is_correct": true
+    },
+    {
+      "question": "对于字符串 `s = 'Hello, World!'`，执行 `s.upper()` 方法后，得到的结果是？",
+      "options": [
+        "hello, world!",
+        "HELLO, WORLD!",
+        "Hello, World!",
+        "HELLO, world!"
+      ],
+      "user_answer": "HELLO, WORLD!",
+      "correct_answer": "HELLO, WORLD!",
+      "is_correct": true
+    },
+    {
+      "question": "已知字符串 `s = 'Hello, World!'`，请问 `s.find(',')` 的返回值是多少？",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "一个错误"
+      ],
+      "user_answer": "5",
+      "correct_answer": "5",
+      "is_correct": true
+    },
+    {
+      "question": "对于字符串 `s = 'Hello, World!'`，表达式 `s.startswith('Hello')` 的返回值是什么？",
+      "options": [
+        "False",
+        "5",
+        "0",
+        "True"
+      ],
+      "user_answer": "True",
+      "correct_answer": "True",
+      "is_correct": true
+    },
+    {
+      "question": "执行代码 `fruits = '苹果,香蕉,橙子,葡萄'; print('-'.join(fruits.split(',')))`，输出结果是什么？",
+      "options": [
+        "苹果-香蕉-橙子-葡萄",
+        "苹果,香蕉,橙子,葡萄",
+        "苹果 - 香蕉 - 橙子 - 葡萄",
+        "苹果- 香蕉- 橙子- 葡萄"
+      ],
+      "user_answer": "苹果-香蕉-橙子-葡萄",
+      "correct_answer": "苹果-香蕉-橙子-葡萄",
+      "is_correct": true
+    },
+    {
+      "question": "在大多数现代编程语言中，关于字符串索引的说法，以下哪一项是正确的？",
+      "options": [
+        "字符串索引从1开始，最后一个字符的索引等于字符串长度。",
+        "字符串索引从0开始，最后一个字符的索引等于字符串长度。",
+        "字符串索引从0开始，最后一个字符的索引是字符串长度减1。",
+        "字符串索引可以从0或1开始，取决于具体的编程语言。"
+      ],
+      "user_answer": "字符串索引从0开始，最后一个字符的索引是字符串长度减1。",
+      "correct_answer": "字符串索引从0开始，最后一个字符的索引是字符串长度减1。",
+      "is_correct": true
+    }
+  ]
+}

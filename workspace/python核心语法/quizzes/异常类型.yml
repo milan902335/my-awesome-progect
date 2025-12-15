@@ -1,0 +1,202 @@
+- question: 在编程中，'异常类型'最核心的作用是什么？
+  options:
+    A: 用于终止程序的运行
+    B: 用于对程序运行时发生的不同错误或意外情况进行分类
+    C: 用于提高程序的执行速度
+    D: 用于定义程序的正常业务流程
+  answer: B
+  explanation: 根据核心定义，异常类型是用于对程序运行时发生的不同错误或意外情况进行分类的机制，它像一个'错误分类标签'，使得错误处理更有针对性。
+- question: 关于异常类型的层次结构（继承），以下哪项描述是正确的？
+  options:
+    A: 所有异常类型都是独立的，没有层次关系。
+    B: 自定义异常类型不能参与继承层次结构。
+    C: 层次结构使得程序只能捕获最具体的错误类型。
+    D: 存在一个通用的基类（如`Exception`），更具体的异常类型继承自它。
+  answer: D
+  explanation: 根据关键特征，大多数编程语言的异常类型都有一个层次化的结构。存在一个顶层的、通用的基类，其他更具体的异常类型都继承自它，这允许程序灵活地捕获特定或一大类错误。
+- question: 在'图书馆借书'的类比中，'你要借的书在系统里查无此书'这一情况，对应了异常处理中的哪个概念？
+  options:
+    A: 异常处理的语法
+    B: 一个具体的异常类型（如`BookNotFoundError`）
+    C: 异常的基类
+    D: 自定义异常的必要性
+  answer: B
+  explanation: 在简单类比中，'书找不到'被明确类比为一个具体的异常类型`BookNotFoundError`。它说明了异常类型定义了'发生了什么错误'，使得管理员（程序）能针对性地处理。
+- question: 开发者创建`InsufficientBalanceError`（余额不足错误）这类异常，主要体现了异常类型的哪个特征？
+  options:
+    A: 分类清晰
+    B: 携带信息
+    C: 可自定义
+    D: 层次结构
+  answer: C
+  explanation: 关键特征中指出，开发者可以根据程序自身的业务逻辑，创建自定义的异常类型，以表示标准库未涵盖的特定错误情况。`InsufficientBalanceError`正是这样一个例子。
+- question: 以下哪一项是异常类型对象（实例）通常具备的功能？
+  options:
+    A: 自动修复程序错误
+    B: 包含描述错误详情的属性（如错误信息字符串）
+    C: 阻止任何错误的发生
+    D: 替代函数的返回值
+  answer: B
+  explanation: 根据关键特征，异常类型的对象（实例）通常包含描述错误详情的属性，例如错误信息字符串、错误发生的行号等，这些信息有助于开发者调试程序。
+- question: 在Python中，当尝试打开一个不存在的文件进行读取时，通常会触发以下哪种异常类型？
+  options:
+    A: ZeroDivisionError
+    B: FileNotFoundError
+    C: PaymentFailedError
+    D: OutOfStockError
+  answer: B
+  explanation: 根据内容，`FileNotFoundError`是Python内置的异常类型，用于处理文件未找到的情况。示例代码中注释也提到了这一点。
+- question: 根据内容描述，`PaymentFailedError`（支付失败）和`OutOfStockError`（商品缺货）都属于一个更通用的基类异常。这个基类是什么？
+  options:
+    A: DeliveryException
+    B: Exception
+    C: BaseException
+    D: RuntimeError
+  answer: A
+  explanation: 内容明确指出，`PaymentFailedError`和`OutOfStockError`这类具体问题都是一种‘送餐失败’，其通用的基类是`DeliveryException`。
+- question: 在Python异常处理中，如果程序执行了除以零的操作，会引发以下哪种内置异常？
+  options:
+    A: ValueError
+    B: TypeError
+    C: ZeroDivisionError
+    D: ArithmeticError
+  answer: C
+  explanation: 内容中的示例代码明确注释了‘ZeroDivisionError：除零错误’，这是Python中处理除数为零情况的内置异常类型。
+- question: 以下关于Python异常类型的描述，哪一项是正确的？
+  options:
+    A: 所有异常都必须由程序员自定义。
+    B: Python只提供了内置异常，不允许自定义异常。
+    C: Python提供了丰富的内置异常类型，并且允许自定义异常。
+    D: '`DeliveryException`是Python的内置异常类型。'
+  answer: C
+  explanation: 内容开篇即说明‘Python提供了丰富的内置异常类型，并且允许我们自定义。’`DeliveryException`是内容中举例的自定义异常，并非内置。
+- question: 根据内容中的代码示例，注释‘# result = 10 / 0’如果取消注释，将主要用于演示哪种异常？
+  options:
+    A: 演示`ZeroDivisionError`异常
+    B: 演示`FileNotFoundError`异常
+    C: 演示如何自定义异常
+    D: 演示`DeliveryException`异常
+  answer: A
+  explanation: 在示例代码的注释中，明确写着‘# 1. ZeroDivisionError：除零错误’，其对应的演示代码就是‘# result = 10
+    / 0’。
+- question: 在Python中，当尝试将字符串'abc'转换为整数时，会触发哪种异常？
+  options:
+    A: TypeError
+    B: ValueError
+    C: IndexError
+    D: SyntaxError
+  answer: B
+  explanation: 根据内容，`int('abc')`会触发ValueError，因为字符串'abc'无法被解析为一个有效的整数。
+- question: 以下哪个代码片段最有可能引发IndexError？
+  options:
+    A: my_list = [1, 2, 3]; element = my_list[2]
+    B: result = 10 / 0
+    C: num = int('123')
+    D: my_list = [1, 2, 3]; element = my_list[10]
+  answer: D
+  explanation: IndexError是索引错误，当访问列表不存在的索引时触发。选项B中，列表只有3个元素，索引10超出了范围。
+- question: 在一个try-except结构中，`except (ValueError, IndexError) as e:` 这行代码的作用是什么？
+  options:
+    A: 只能捕获ValueError一种异常
+    B: 只能捕获IndexError一种异常
+    C: 必须同时发生ValueError和IndexError才会被捕获
+    D: 可以捕获ValueError或IndexError中的任意一种异常
+  answer: D
+  explanation: 根据内容，一个except子句可以将多个异常类型放在一个元组中，用于捕获其中任意一种类型的异常。
+- question: 在异常处理中，`except Exception as e:` 通常被放在什么位置？
+  options:
+    A: 作为第一个except块，用于捕获所有异常
+    B: 作为最后一个except块，用于捕获所有未被前面特定except捕获的、继承自Exception的异常
+    C: 只能单独使用，不能与其他except块共存
+    D: 用于捕获语法错误（SyntaxError）
+  answer: B
+  explanation: '`Exception`是所有内置、非系统退出异常的基类。`except Exception:`通常作为最后一个except块，用于宽泛地处理未被前面更具体异常类型捕获的异常。'
+- question: 根据内容，以下关于自定义异常的说法，哪一项是正确的？
+  options:
+    A: 自定义异常必须继承自BaseException类
+    B: 示例中创建的自定义异常`InsufficientBalanceError`继承自ValueError
+    C: 示例中创建的自定义异常`InsufficientBalanceError`继承自Exception类
+    D: Python不允许创建自定义异常
+  answer: C
+  explanation: 根据内容`class InsufficientBalanceError(Exception):`可知，自定义异常`InsufficientBalanceError`是通过继承内置的`Exception`类来创建的。
+- question: 在提供的代码中，自定义异常类 'InsufficientBalanceError' 的 `__init__` 方法中，`super().__init__(message)`
+    这行代码的主要作用是什么？
+  options:
+    A: 初始化自定义异常类自身的额外属性（balance和amount）
+    B: 检查余额是否真的不足
+    C: 打印出异常信息到控制台
+    D: 调用基类（Exception）的构造函数，并传入错误信息message
+  answer: D
+  explanation: '`super().__init__(message)` 调用的是自定义异常类所继承的基类（通常是Exception或其子类）的构造函数。其目的是将错误信息
+    `message` 传递给基类，以便像标准异常一样被处理和显示。自定义属性的初始化（A）发生在这行代码之前。打印信息（C）通常由捕获异常的代码处理，而非在构造函数中直接完成。'
+- question: 在 `withdraw_money` 函数中，当取款金额大于余额时，正确的做法是什么？
+  options:
+    A: 返回一个负的余额值
+    B: 打印一条错误信息并返回原余额
+    C: 自动从其他账户转账补足差额
+    D: 使用 `raise` 关键字抛出自定义的 `InsufficientBalanceError` 异常
+  answer: D
+  explanation: 根据代码，当业务规则（`amount > balance`）被违反时，函数使用 `raise InsufficientBalanceError(balance,
+    amount)` 主动抛出一个自定义的异常对象。这符合Python异常处理机制，将错误通知给上层调用者，而不是在函数内部简单处理（如A、B、D选项所示）。
+- question: 在 `demonstrate_custom_exception` 函数中，`except InsufficientBalanceError
+    as e:` 这行代码的目的是什么？
+  options:
+    A: 精确地捕获并处理 `InsufficientBalanceError` 类型的异常
+    B: 定义一个名为 `e` 的新异常类型
+    C: 触发一个自定义异常
+    D: 忽略所有可能发生的异常
+  answer: A
+  explanation: '`except InsufficientBalanceError as e:` 是一个异常捕获子句，它指定只捕获 `InsufficientBalanceError`
+    这个特定类型的异常（或其子类），并将异常对象赋值给变量 `e`，以便在后续代码中访问其属性（如 `e.balance`, `e.amount`）或信息（`str(e)`）。它不会定义新类型（A），也不是用来触发（C）或忽略异常（D）。'
+- question: 自定义异常 `InsufficientBalanceError` 的构造函数接收 `balance` 和 `amount` 两个参数，其主要好处是什么？
+  options:
+    A: 使异常信息字符串的格式化更简单
+    B: 强制调用者必须提供这两个参数
+    C: 将关键的上下文信息（余额和尝试支取额）存储为异常对象的属性，便于捕获后详细分析
+    D: 这两个参数对于基类 `Exception` 的初始化是必需的
+  answer: C
+  explanation: 将业务相关的上下文信息（如 `balance` 和 `amount`）作为属性存储在异常对象中，是自定义异常的核心优势之一。这样，在
+    `except` 块中捕获到异常后，除了可以获取基本的错误信息（message），还可以通过 `e.balance` 和 `e.amount` 访问这些具体数据，进行更灵活的错误处理或日志记录。A选项是附带的好处，但不是主要目的。B选项是参数定义的副作用，而非核心好处。D选项错误，基类
+    `Exception` 的初始化只需要一个消息参数。
+- question: 观察整个代码流程，当 `withdraw_money(100, 150)` 被调用时，最终控制台的输出最可能是什么？
+  options:
+    A: 取款成功，新余额：-50
+    B: 业务操作失败：余额不足。当前余额：100， 尝试支取：150
+    C: 程序因未处理异常而崩溃，并打印Traceback
+    D: 没有任何输出
+  answer: B
+  explanation: 调用 `withdraw_money(100, 150)` 时，由于150>100，函数会抛出 `InsufficientBalanceError`
+    异常。该异常在 `demonstrate_custom_exception` 函数中被 `except InsufficientBalanceError as
+    e:` 精确捕获，并执行 `print(f"业务操作失败：{e}")`。异常对象 `e` 被转换为字符串时，会使用其初始化时生成的消息，因此输出如B所示。由于异常被捕获并处理，程序不会崩溃（C）。A和D与代码逻辑不符。
+- question: 根据内容，异常类型（如ZeroDivisionError）和异常处理器（except块）的主要区别是什么？
+  options:
+    A: 异常类型是错误本身，异常处理器是处理错误的代码
+    B: 异常类型是处理错误的代码，异常处理器是错误本身
+    C: 两者都是错误本身，只是名称不同
+    D: 两者都是处理错误的代码，只是作用范围不同
+  answer: A
+  explanation: 内容明确指出：异常类型是‘错误本身’的身份标识，说明了错误的性质；异常处理器是‘处理错误的代码块’。比喻为‘异常类型是“什么病”，except块是“治这个病的药方”’。因此A正确。
+- question: 以下哪一项不是创建自定义异常类型（如InsufficientBalanceError）的主要优势？
+  options:
+    A: 语义更清晰，能直观表达业务逻辑错误
+    B: 可以精准捕获特定业务错误，避免意外捕获其他无关异常
+    C: 能够携带与业务相关的额外属性，提供更丰富的错误上下文
+    D: 可以完全替代所有Python内置的异常类型，简化代码
+  answer: D
+  explanation: 内容中提到的优势包括：语义清晰、精准捕获、携带专属信息。自定义异常是为了补充和细化标准异常，并非要完全替代所有内置异常，因此D的说法是错误的。
+- question: 根据内容，在什么情况下应该考虑为程序设计自定义异常类型？
+  options:
+    A: 当程序中存在标准异常类型无法准确描述的错误状态，或需要特殊处理时
+    B: 当程序中发生任何错误时，都应优先使用自定义异常
+    C: 只有当程序需要处理系统级错误（如内存不足）时
+    D: 只有当程序代码行数超过1000行时
+  answer: A
+  explanation: 内容给出的指导原则是：‘当程序中存在一种错误状态，而标准异常类型无法准确描述它，或者你需要对其进行特殊处理时，就应该考虑自定义异常类型。’因此A是准确的描述。
+- question: 内容中提到，自定义异常（如InsufficientBalanceError）可以携带专属信息（如balance, amount）。这主要带来了什么好处？
+  options:
+    A: 为错误处理提供更丰富的上下文信息
+    B: 可以自动修复错误
+    C: 能够阻止所有其他类型的异常发生
+    D: 使得代码运行速度更快
+  answer: A
+  explanation: 内容明确指出，携带专属信息（如余额和请求金额）可以‘为错误处理提供更丰富的上下文信息’。这有助于在处理异常时获取更多细节，但并不能自动修复错误、阻止其他异常或提升运行速度。

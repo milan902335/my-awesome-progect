@@ -1,0 +1,167 @@
+{
+  "concept": "特殊方法",
+  "concept_slug": "特殊方法",
+  "topic": "python核心语法",
+  "quiz_time": "2025-12-09T15:41:31.990774",
+  "total_questions": 13,
+  "correct_count": 13,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "在Python中，特殊方法最显著的外部命名特征是什么？",
+      "options": [
+        "以单下划线开头和结尾",
+        "以大写字母开头",
+        "以双下划线开头和结尾",
+        "以'特殊'前缀命名"
+      ],
+      "user_answer": "以双下划线开头和结尾",
+      "correct_answer": "以双下划线开头和结尾",
+      "is_correct": true
+    },
+    {
+      "question": "Python解释器在什么情况下会调用特殊方法？",
+      "options": [
+        "只有在调试程序时才会被调用",
+        "只有在导入模块时自动调用",
+        "需要由开发者手动显式调用",
+        "在执行某些特定操作（如使用运算符）时自动调用"
+      ],
+      "user_answer": "在执行某些特定操作（如使用运算符）时自动调用",
+      "correct_answer": "在执行某些特定操作（如使用运算符）时自动调用",
+      "is_correct": true
+    },
+    {
+      "question": "实现哪个特殊方法，可以让自定义类的对象能够使用内置的`len()`函数？",
+      "options": [
+        "__len__",
+        "__str__",
+        "__add__",
+        "__init__"
+      ],
+      "user_answer": "__len__",
+      "correct_answer": "__len__",
+      "is_correct": true
+    },
+    {
+      "question": "根据文中的类比，`__init__`方法最像遥控器的哪个部分或流程？",
+      "options": [
+        "遥控器外壳上的标签",
+        "遥控器的“宏功能”按键",
+        "遥控器的“装配出厂”流程",
+        "遥控器的电池"
+      ],
+      "user_answer": "遥控器的“装配出厂”流程",
+      "correct_answer": "遥控器的“装配出厂”流程",
+      "is_correct": true
+    },
+    {
+      "question": "特殊方法的主要作用是什么？",
+      "options": [
+        "用于隐藏类的私有属性，提高安全性",
+        "让自定义类能够接入Python的内置操作，使对象行为像内置类型一样自然",
+        "替代普通的实例方法，提高代码执行速度",
+        "主要用于模块级别的初始化和清理工作"
+      ],
+      "user_answer": "让自定义类能够接入Python的内置操作，使对象行为像内置类型一样自然",
+      "correct_answer": "让自定义类能够接入Python的内置操作，使对象行为像内置类型一样自然",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，当使用print()函数打印一个自定义类的对象时，会自动调用哪个特殊方法？",
+      "options": [
+        "__str__",
+        "__add__",
+        "__init__",
+        "__len__"
+      ],
+      "user_answer": "__str__",
+      "correct_answer": "__str__",
+      "is_correct": true
+    },
+    {
+      "question": "对于给定的Book类，执行`len(book1)`会返回什么？",
+      "options": [
+        "书名《Python 编程入门》的长度",
+        "书的页数，即300",
+        "作者‘张三’的长度",
+        "会引发错误，因为Book对象没有长度"
+      ],
+      "user_answer": "书的页数，即300",
+      "correct_answer": "书的页数，即300",
+      "is_correct": true
+    },
+    {
+      "question": "对于代码`book3 = book1 + book2`，以下哪个描述是正确的？",
+      "options": [
+        "会调用__add__方法，返回一个合并了书名、作者和页数的新Book对象。",
+        "会调用__init__方法来创建一个新对象。",
+        "这是不合法的，因为Book类不支持加法操作。",
+        "会将两个Book对象的内容打印出来。"
+      ],
+      "user_answer": "会调用__add__方法，返回一个合并了书名、作者和页数的新Book对象。",
+      "correct_answer": "会调用__add__方法，返回一个合并了书名、作者和页数的新Book对象。",
+      "is_correct": true
+    },
+    {
+      "question": "在Book类的__add__方法中，新书的作者是如何生成的？",
+      "options": [
+        "将两本书的作者用‘和’字连接起来。",
+        "直接复制第一个书的作者。",
+        "将两本书的作者用‘&’符号连接起来。",
+        "新书的作者字段被设置为空。"
+      ],
+      "user_answer": "将两本书的作者用‘和’字连接起来。",
+      "correct_answer": "将两本书的作者用‘和’字连接起来。",
+      "is_correct": true
+    },
+    {
+      "question": "观察代码，当创建Book对象`book1 = Book(\"Python 编程入门\", \"张三\", 300)`时，控制台会输出什么？",
+      "options": [
+        "《Python 编程入门》 - 作者：张三",
+        "『Python 编程入门』对象被创建了！",
+        "300",
+        "什么也不会输出"
+      ],
+      "user_answer": "『Python 编程入门』对象被创建了！",
+      "correct_answer": "『Python 编程入门』对象被创建了！",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，当使用内置函数len()获取一个自定义对象的“长度”时，解释器会自动调用哪个特殊方法？",
+      "options": [
+        "__init__",
+        "__str__",
+        "__add__",
+        "__len__"
+      ],
+      "user_answer": "__len__",
+      "correct_answer": "__len__",
+      "is_correct": true
+    },
+    {
+      "question": "关于特殊方法的调用方式，以下哪种做法是符合Python风格的推荐做法？",
+      "options": [
+        "直接调用特殊方法，如 `obj.__str__()`",
+        "只在子类中调用特殊方法",
+        "避免使用任何特殊方法",
+        "使用对应的内置函数或操作符，如 `str(obj)`"
+      ],
+      "user_answer": "使用对应的内置函数或操作符，如 `str(obj)`",
+      "correct_answer": "使用对应的内置函数或操作符，如 `str(obj)`",
+      "is_correct": true
+    },
+    {
+      "question": "在对象创建过程中，负责分配内存并返回新实例的特殊方法是？",
+      "options": [
+        "__add__",
+        "__init__",
+        "__new__",
+        "__len__"
+      ],
+      "user_answer": "__new__",
+      "correct_answer": "__new__",
+      "is_correct": true
+    }
+  ]
+}

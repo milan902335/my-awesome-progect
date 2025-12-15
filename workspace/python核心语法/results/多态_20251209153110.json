@@ -1,0 +1,155 @@
+{
+  "concept": "多态",
+  "concept_slug": "多态",
+  "topic": "python核心语法",
+  "quiz_time": "2025-12-09T15:31:10.555063",
+  "total_questions": 12,
+  "correct_count": 12,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "面向对象编程的三大核心特性不包括以下哪一项？",
+      "options": [
+        "封装",
+        "继承",
+        "抽象",
+        "多态"
+      ],
+      "user_answer": "抽象",
+      "correct_answer": "抽象",
+      "is_correct": true
+    },
+    {
+      "question": "多态的核心定义是什么？",
+      "options": [
+        "同一个操作作用于不同的对象时，可以有不同的解释和结果",
+        "一个类可以继承另一个类的属性和方法",
+        "将数据和对数据的操作捆绑在一起",
+        "隐藏对象的内部状态和实现细节"
+      ],
+      "user_answer": "同一个操作作用于不同的对象时，可以有不同的解释和结果",
+      "correct_answer": "同一个操作作用于不同的对象时，可以有不同的解释和结果",
+      "is_correct": true
+    },
+    {
+      "question": "实现多态的关键机制之一是‘向上转型’，它指的是什么？",
+      "options": [
+        "将父类对象引用赋值给子类引用变量",
+        "将子类对象引用赋值给父类引用变量",
+        "在运行时创建新的子类对象",
+        "将一个对象转换为完全无关的另一个类的对象"
+      ],
+      "user_answer": "将子类对象引用赋值给父类引用变量",
+      "correct_answer": "将子类对象引用赋值给父类引用变量",
+      "is_correct": true
+    },
+    {
+      "question": "多态中实现‘多种形态’的关键技术是什么？",
+      "options": [
+        "方法重载",
+        "动态绑定",
+        "静态绑定",
+        "编译时优化"
+      ],
+      "user_answer": "动态绑定",
+      "correct_answer": "动态绑定",
+      "is_correct": true
+    },
+    {
+      "question": "根据文档中的‘交通工具’类比，以下哪一项最能体现多态的好处？",
+      "options": [
+        "必须先明确指定交通工具的具体类型，才能下达启动指令",
+        "每种交通工具都需要独立的启动装置",
+        "汽车、自行车和轮船的启动方式完全相同",
+        "调用者只需知道‘启动’这个通用指令，无需关心具体是哪种交通工具"
+      ],
+      "user_answer": "调用者只需知道‘启动’这个通用指令，无需关心具体是哪种交通工具",
+      "correct_answer": "调用者只需知道‘启动’这个通用指令，无需关心具体是哪种交通工具",
+      "is_correct": true
+    },
+    {
+      "question": "在文档的Java代码示例中，`Shape`类中的`calculateArea()`方法被声明为`abstract`，这主要是为了实现多态的哪个方面？",
+      "options": [
+        "提供所有形状共用的默认面积计算实现",
+        "强制其所有子类都必须提供各自具体的面积计算实现",
+        "防止创建`Shape`类的实例对象",
+        "提高`calculateArea()`方法的执行速度"
+      ],
+      "user_answer": "强制其所有子类都必须提供各自具体的面积计算实现",
+      "correct_answer": "强制其所有子类都必须提供各自具体的面积计算实现",
+      "is_correct": true
+    },
+    {
+      "question": "在Java中，以下关于多态和方法重载区别的描述，哪一项是正确的？",
+      "options": [
+        "多态和方法重载都要求方法签名完全相同。",
+        "多态发生在同一个类内部，而方法重载发生在继承关系的类之间。",
+        "多态在运行时确定调用哪个方法，方法重载在编译时确定。",
+        "实现多态必须使用抽象类或接口，而方法重载不需要。"
+      ],
+      "user_answer": "多态在运行时确定调用哪个方法，方法重载在编译时确定。",
+      "correct_answer": "多态在运行时确定调用哪个方法，方法重载在编译时确定。",
+      "is_correct": true
+    },
+    {
+      "question": "分析以下代码片段：`Shape shape = new Circle(5.0); System.out.println(shape.calculateArea());`。当程序运行时，实际被调用的calculateArea方法来自哪个类？",
+      "options": [
+        "Circle类",
+        "Shape类",
+        "编译时根据Shape类型决定",
+        "Object类"
+      ],
+      "user_answer": "Circle类",
+      "correct_answer": "Circle类",
+      "is_correct": true
+    },
+    {
+      "question": "根据内容，多态的主要好处不包括以下哪一项？",
+      "options": [
+        "提高代码的可扩展性，新增子类时主程序无需修改。",
+        "使代码更简洁、耦合度更低，调用者只需面向父类/接口编程。",
+        "提高代码的灵活性，可以在运行时动态决定使用哪个子类对象。",
+        "使代码在编译时就能获得更快的执行速度。"
+      ],
+      "user_answer": "使代码在编译时就能获得更快的执行速度。",
+      "correct_answer": "使代码在编译时就能获得更快的执行速度。",
+      "is_correct": true
+    },
+    {
+      "question": "在提供的PolymorphismDemo类中，能够将Circle和Rectangle对象放入同一个Shape数组中进行统一处理，这主要得益于什么特性？",
+      "options": [
+        "向上转型 (Upcasting) 和多态",
+        "封装 (Encapsulation)",
+        "方法重载 (Overloading)",
+        "向下转型 (Downcasting)"
+      ],
+      "user_answer": "向上转型 (Upcasting) 和多态",
+      "correct_answer": "向上转型 (Upcasting) 和多态",
+      "is_correct": true
+    },
+    {
+      "question": "关于实现多态是否必须使用抽象类或接口，以下说法正确的是？",
+      "options": [
+        "必须使用，否则无法实现多态。",
+        "完全不需要，使用普通父类即可。",
+        "只有使用接口才能实现多态，抽象类不行。",
+        "不一定必须，但使用抽象类或接口是更规范、清晰的做法。"
+      ],
+      "user_answer": "不一定必须，但使用抽象类或接口是更规范、清晰的做法。",
+      "correct_answer": "不一定必须，但使用抽象类或接口是更规范、清晰的做法。",
+      "is_correct": true
+    },
+    {
+      "question": "在遍历Shape数组计算总面积的循环中，无需使用if语句判断当前shape是圆形还是矩形，程序就能正确计算出各自的面积。这体现了多态的哪一优势？",
+      "options": [
+        "提高了代码的编译速度",
+        "增加了代码的执行步骤",
+        "降低了代码的耦合度",
+        "强制了代码的格式统一"
+      ],
+      "user_answer": "降低了代码的耦合度",
+      "correct_answer": "降低了代码的耦合度",
+      "is_correct": true
+    }
+  ]
+}

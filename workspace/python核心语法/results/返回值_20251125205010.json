@@ -1,0 +1,167 @@
+{
+  "concept": "返回值",
+  "concept_slug": "返回值",
+  "topic": "python核心语法",
+  "quiz_time": "2025-11-25T20:50:10.967183",
+  "total_questions": 13,
+  "correct_count": 13,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "在编程中，返回值的主要作用是什么？",
+      "options": [
+        "用于定义函数的名称",
+        "控制程序的循环结构",
+        "将函数内部的计算结果传递给调用者",
+        "声明变量的数据类型"
+      ],
+      "user_answer": "将函数内部的计算结果传递给调用者",
+      "correct_answer": "将函数内部的计算结果传递给调用者",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，如果函数没有使用return语句明确指定返回值，那么它会返回什么？",
+      "options": [
+        "None",
+        "数字0",
+        "一个空字符串",
+        "一个空列表"
+      ],
+      "user_answer": "None",
+      "correct_answer": "None",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个关键字用于在函数中明确指定要返回的值？",
+      "options": [
+        "yield",
+        "return",
+        "break",
+        "pass"
+      ],
+      "user_answer": "return",
+      "correct_answer": "return",
+      "is_correct": true
+    },
+    {
+      "question": "关于返回值的数据类型，以下哪项描述是正确的？",
+      "options": [
+        "只能是数字类型",
+        "只能是字符串或数字",
+        "只能是基本数据类型",
+        "可以是任何数据类型，如数字、字符串、列表等"
+      ],
+      "user_answer": "可以是任何数据类型，如数字、字符串、列表等",
+      "correct_answer": "可以是任何数据类型，如数字、字符串、列表等",
+      "is_correct": true
+    },
+    {
+      "question": "将函数比作自动售货机，以下哪个选项最准确地描述了'返回值'在这个类比中的角色？",
+      "options": [
+        "投入的钱币",
+        "选择饮料的按钮",
+        "机器内部的处理过程",
+        "机器输出的饮料"
+      ],
+      "user_answer": "机器输出的饮料",
+      "correct_answer": "机器输出的饮料",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，使用什么关键字来从函数中返回一个值？",
+      "options": [
+        "result",
+        "return",
+        "output",
+        "send"
+      ],
+      "user_answer": "return",
+      "correct_answer": "return",
+      "is_correct": true
+    },
+    {
+      "question": "在代码`sum_result = add_numbers(5, 3)`中，`sum_result`存储的是什么？",
+      "options": [
+        "函数名",
+        "参数值",
+        "一个布尔值",
+        "函数的返回值"
+      ],
+      "user_answer": "函数的返回值",
+      "correct_answer": "函数的返回值",
+      "is_correct": true
+    },
+    {
+      "question": "函数`check_even(4)`的返回值是什么类型？",
+      "options": [
+        "布尔值",
+        "字符串",
+        "整数",
+        "浮点数"
+      ],
+      "user_answer": "布尔值",
+      "correct_answer": "布尔值",
+      "is_correct": true
+    },
+    {
+      "question": "如果调用`check_even(3)`，函数会返回什么？",
+      "options": [
+        "True",
+        "3",
+        "False",
+        "None"
+      ],
+      "user_answer": "False",
+      "correct_answer": "False",
+      "is_correct": true
+    },
+    {
+      "question": "在代码`print('计算结果是:', sum_result)`中，输出结果是什么？",
+      "options": [
+        "计算结果是: 8",
+        "计算结果是: sum_result",
+        "计算结果是: add_numbers(5, 3)",
+        "计算结果是: 5和3"
+      ],
+      "user_answer": "计算结果是: 8",
+      "correct_answer": "计算结果是: 8",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，如果一个函数没有return语句，它的默认返回值是什么？",
+      "options": [
+        "None",
+        "空字符串",
+        "0",
+        "False"
+      ],
+      "user_answer": "None",
+      "correct_answer": "None",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，如何实现函数返回多个值？",
+      "options": [
+        "使用多个return语句",
+        "返回一个列表",
+        "返回一个元组",
+        "使用全局变量"
+      ],
+      "user_answer": "返回一个元组",
+      "correct_answer": "返回一个元组",
+      "is_correct": true
+    },
+    {
+      "question": "关于返回值的作用，以下哪项描述最准确？",
+      "options": [
+        "返回值主要用于在函数内部打印结果",
+        "返回值让函数更灵活可重用，允许将计算结果传递回调用者",
+        "返回值的主要目的是结束函数的执行",
+        "返回值用于定义函数的参数类型"
+      ],
+      "user_answer": "返回值让函数更灵活可重用，允许将计算结果传递回调用者",
+      "correct_answer": "返回值让函数更灵活可重用，允许将计算结果传递回调用者",
+      "is_correct": true
+    }
+  ]
+}

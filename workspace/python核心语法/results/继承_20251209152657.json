@@ -1,0 +1,227 @@
+{
+  "concept": "继承",
+  "concept_slug": "继承",
+  "topic": "python核心语法",
+  "quiz_time": "2025-12-09T15:26:57.819352",
+  "total_questions": 18,
+  "correct_count": 18,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "在面向对象编程中，继承的主要目的是什么？",
+      "options": [
+        "提高程序的运行速度",
+        "实现代码复用和建立类之间的层次关系",
+        "将程序的所有功能封装在一个类中",
+        "确保程序只能有一个入口点"
+      ],
+      "user_answer": "实现代码复用和建立类之间的层次关系",
+      "correct_answer": "实现代码复用和建立类之间的层次关系",
+      "is_correct": true
+    },
+    {
+      "question": "在继承关系中，允许子类根据自己的特殊需求，重新定义从父类继承的方法，这被称为？",
+      "options": [
+        "方法重写",
+        "方法扩展",
+        "方法重载",
+        "方法封装"
+      ],
+      "user_answer": "方法重写",
+      "correct_answer": "方法重写",
+      "is_correct": true
+    },
+    {
+      "question": "如果类C继承自类B，而类B又继承自类A，那么类C会拥有类A的属性和方法吗？",
+      "options": [
+        "不会，继承关系只限于直接父类",
+        "只有类B明确允许时才会",
+        "会，这体现了继承的传递性",
+        "只有类A是公开类时才会"
+      ],
+      "user_answer": "会，这体现了继承的传递性",
+      "correct_answer": "会，这体现了继承的传递性",
+      "is_correct": true
+    },
+    {
+      "question": "在‘交通工具模型’的类比中，子类`Bicycle`重写父类`Vehicle`的‘行驶’方法，这主要体现了继承的哪个方面？",
+      "options": [
+        "代码复用",
+        "方法重写",
+        "可扩展性",
+        "层次结构"
+      ],
+      "user_answer": "方法重写",
+      "correct_answer": "方法重写",
+      "is_correct": true
+    },
+    {
+      "question": "以下关于继承关系的描述中，哪一项是正确的？",
+      "options": [
+        "继承建立了类之间的‘是-一个’（is-a）关系",
+        "继承只能用于减少代码行数，不能用于建模",
+        "父类可以访问子类特有的属性和方法",
+        "子类不能添加父类中没有的新属性或方法"
+      ],
+      "user_answer": "继承建立了类之间的‘是-一个’（is-a）关系",
+      "correct_answer": "继承建立了类之间的‘是-一个’（is-a）关系",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，子类如何声明它继承自某个父类？",
+      "options": [
+        "在子类的__init__方法中，使用关键字 `inherit`",
+        "在子类定义时，使用冒号后跟父类名，如 class Dog: Animal",
+        "在子类定义时，在类名后的括号内写上父类名，如 class Dog(Animal)",
+        "在子类内部，使用语句 `self = ParentClass()`"
+      ],
+      "user_answer": "在子类定义时，在类名后的括号内写上父类名，如 class Dog(Animal)",
+      "correct_answer": "在子类定义时，在类名后的括号内写上父类名，如 class Dog(Animal)",
+      "is_correct": true
+    },
+    {
+      "question": "在Dog类的__init__方法中，`super().__init__(name, age)` 这行代码的作用是什么？",
+      "options": [
+        "创建一个新的父类Animal的实例",
+        "调用父类Animal的构造方法，初始化从父类继承的name和age属性",
+        "将Dog实例转换为Animal实例",
+        "检查name和age参数的类型是否正确"
+      ],
+      "user_answer": "调用父类Animal的构造方法，初始化从父类继承的name和age属性",
+      "correct_answer": "调用父类Animal的构造方法，初始化从父类继承的name和age属性",
+      "is_correct": true
+    },
+    {
+      "question": "在提供的代码示例中，Dog类中定义的make_sound方法与父类Animal中的同名方法是什么关系？",
+      "options": [
+        "方法重写",
+        "方法重载",
+        "方法隐藏",
+        "方法扩展"
+      ],
+      "user_answer": "方法重写",
+      "correct_answer": "方法重写",
+      "is_correct": true
+    },
+    {
+      "question": "根据代码示例，子类Dog的__init__方法比父类Animal的__init__方法多了一个什么参数？",
+      "options": [
+        "sound",
+        "color",
+        "breed",
+        "weight"
+      ],
+      "user_answer": "breed",
+      "correct_answer": "breed",
+      "is_correct": true
+    },
+    {
+      "question": "在继承体系中，子类对象可以如何访问父类中定义的方法？",
+      "options": [
+        "只能通过重写父类方法来访问",
+        "可以直接调用，如果子类没有重写该方法，则会调用父类的版本",
+        "只能通过super()函数来访问，如 `super().method_name()`",
+        "无法直接访问，必须将子类对象强制转换为父类类型"
+      ],
+      "user_answer": "可以直接调用，如果子类没有重写该方法，则会调用父类的版本",
+      "correct_answer": "可以直接调用，如果子类没有重写该方法，则会调用父类的版本",
+      "is_correct": true
+    },
+    {
+      "question": "在提供的代码中，`Dog` 类的 `__init__` 方法中，`super().__init__(name, age)` 这行代码的作用是什么？",
+      "options": [
+        "调用 `Dog` 类自身的构造方法",
+        "调用父类 `Animal` 的构造方法，以初始化从父类继承的属性",
+        "创建一个新的父类 `Animal` 的实例",
+        "检查 `name` 和 `age` 参数的类型是否正确"
+      ],
+      "user_answer": "调用父类 `Animal` 的构造方法，以初始化从父类继承的属性",
+      "correct_answer": "调用父类 `Animal` 的构造方法，以初始化从父类继承的属性",
+      "is_correct": true
+    },
+    {
+      "question": "根据代码，`my_dog.eat()` 这行语句执行的是哪个类中定义的方法？",
+      "options": [
+        "`Dog` 类",
+        "`Cat` 类",
+        "Python内置的类",
+        "`Animal` 类"
+      ],
+      "user_answer": "`Animal` 类",
+      "correct_answer": "`Animal` 类",
+      "is_correct": true
+    },
+    {
+      "question": "在 `Dog` 类中，`make_sound` 方法与父类 `Animal` 中的 `make_sound` 方法是什么关系？",
+      "options": [
+        "方法隐藏",
+        "方法继承",
+        "方法重载",
+        "方法重写"
+      ],
+      "user_answer": "方法重写",
+      "correct_answer": "方法重写",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个方法是 `Dog` 类特有的，而父类 `Animal` 中没有的？",
+      "options": [
+        "`wag_tail`",
+        "`eat`",
+        "`make_sound`",
+        "`__init__`"
+      ],
+      "user_answer": "`wag_tail`",
+      "correct_answer": "`wag_tail`",
+      "is_correct": true
+    },
+    {
+      "question": "在代码 `my_dog = Dog(\"阿黄\", 3, \"金毛\")` 执行后，对象 `my_dog` 拥有几个实例属性？",
+      "options": [
+        "2个：name, age",
+        "1个：name",
+        "4个：name, age, breed, color",
+        "3个：name, age, breed"
+      ],
+      "user_answer": "3个：name, age, breed",
+      "correct_answer": "3个：name, age, breed",
+      "is_correct": true
+    },
+    {
+      "question": "根据提供的代码和运行结果，以下关于继承的说法哪一项是正确的？",
+      "options": [
+        "子类可以直接调用父类的所有私有方法。",
+        "继承的主要目的是为了减少代码行数，与代码结构无关。",
+        "子类必须重写父类的所有方法，否则无法使用。",
+        "子类通过继承获得了父类的属性和方法，如`eat()`方法。"
+      ],
+      "user_answer": "子类通过继承获得了父类的属性和方法，如`eat()`方法。",
+      "correct_answer": "子类通过继承获得了父类的属性和方法，如`eat()`方法。",
+      "is_correct": true
+    },
+    {
+      "question": "关于方法重写（Override）和方法重载（Overload）的区别，以下哪一项描述符合文中观点？",
+      "options": [
+        "方法重写发生在同一个类中，而方法重载发生在继承关系中。",
+        "Python原生完美支持通过参数类型区分的方法重载。",
+        "方法重写是子类定义与父类同名同参数的方法，方法重载是同一个类中定义同名但参数不同的方法。",
+        "方法重载的主要目的是改变继承自父类方法的行为。"
+      ],
+      "user_answer": "方法重写是子类定义与父类同名同参数的方法，方法重载是同一个类中定义同名但参数不同的方法。",
+      "correct_answer": "方法重写是子类定义与父类同名同参数的方法，方法重载是同一个类中定义同名但参数不同的方法。",
+      "is_correct": true
+    },
+    {
+      "question": "文中提到直接复制代码（‘复制-粘贴’）是一种非常糟糕的做法，以下哪一项不是文中列出的主要原因？",
+      "options": [
+        "会降低程序的运行速度。",
+        "当需要修改通用功能时，维护困难，容易出错和遗漏。",
+        "会导致代码冗余，使代码变得臃肿。",
+        "无法在逻辑上表达类与类之间的层次关系。"
+      ],
+      "user_answer": "会降低程序的运行速度。",
+      "correct_answer": "会降低程序的运行速度。",
+      "is_correct": true
+    }
+  ]
+}

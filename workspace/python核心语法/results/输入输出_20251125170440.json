@@ -1,0 +1,191 @@
+{
+  "concept": "输入输出",
+  "concept_slug": "输入输出",
+  "topic": "python核心语法",
+  "quiz_time": "2025-11-25T17:04:40.215358",
+  "total_questions": 15,
+  "correct_count": 15,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "根据核心定义，以下关于输入输出的描述哪一项最准确？",
+      "options": [
+        "输入是数据从外部源进入计算机系统，输出是数据从计算机系统发送到外部目的地",
+        "输入输出是计算机内部不同组件之间的数据交换",
+        "输入是计算机向外部发送数据，输出是外部向计算机发送数据",
+        "输入输出仅指用户通过键盘和鼠标与计算机的交互"
+      ],
+      "user_answer": "输入是数据从外部源进入计算机系统，输出是数据从计算机系统发送到外部目的地",
+      "correct_answer": "输入是数据从外部源进入计算机系统，输出是数据从计算机系统发送到外部目的地",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪一项不是输入输出的关键特征？",
+      "options": [
+        "双向性",
+        "多样性",
+        "设备依赖性",
+        "数据加密性"
+      ],
+      "user_answer": "数据加密性",
+      "correct_answer": "数据加密性",
+      "is_correct": true
+    },
+    {
+      "question": "在'餐厅点餐'的类比中，'厨师烹饪后上菜'对应计算机系统中的哪个过程？",
+      "options": [
+        "输入",
+        "处理",
+        "输出",
+        "存储"
+      ],
+      "user_answer": "输出",
+      "correct_answer": "输出",
+      "is_correct": true
+    },
+    {
+      "question": "为了提高输入输出操作的效率，计算机系统常采用以下哪种机制？",
+      "options": [
+        "缓冲机制",
+        "加密机制",
+        "压缩机制",
+        "备份机制"
+      ],
+      "user_answer": "缓冲机制",
+      "correct_answer": "缓冲机制",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪种场景最能体现输入输出的'实时性'特征？",
+      "options": [
+        "将一份文档保存到硬盘",
+        "从U盘中拷贝照片到电脑",
+        "在游戏中通过键盘控制角色移动",
+        "打印一份长达100页的报告"
+      ],
+      "user_answer": "在游戏中通过键盘控制角色移动",
+      "correct_answer": "在游戏中通过键盘控制角色移动",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，input()函数返回的数据类型是什么？",
+      "options": [
+        "整数",
+        "浮点数",
+        "字符串",
+        "列表"
+      ],
+      "user_answer": "字符串",
+      "correct_answer": "字符串",
+      "is_correct": true
+    },
+    {
+      "question": "执行代码 age = input('请输入年龄：') 后，如果用户输入'20'，变量age中存储的值是什么类型？",
+      "options": [
+        "整数类型",
+        "字符串类型",
+        "浮点数类型",
+        "布尔类型"
+      ],
+      "user_answer": "字符串类型",
+      "correct_answer": "字符串类型",
+      "is_correct": true
+    },
+    {
+      "question": "如果希望将用户通过input()输入的年龄用于算术运算（如加10），需要先进行什么操作？",
+      "options": [
+        "使用str()函数",
+        "使用float()函数",
+        "使用int()函数",
+        "直接使用即可"
+      ],
+      "user_answer": "使用int()函数",
+      "correct_answer": "使用int()函数",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪段代码能正确输出'10年后，您将是30岁。'（假设当前年龄已转换为整数并存储在age_int中）？",
+      "options": [
+        "print('10年后，您将是' + future_age + '岁。')",
+        "print('10年后，您将是' + str(future_age) + '岁。')",
+        "print('10年后，您将是' + int(future_age) + '岁。')",
+        "print(10年后，您将是 future_age 岁。)"
+      ],
+      "user_answer": "print('10年后，您将是' + str(future_age) + '岁。')",
+      "correct_answer": "print('10年后，您将是' + str(future_age) + '岁。')",
+      "is_correct": true
+    },
+    {
+      "question": "关于print()函数，以下哪个说法是正确的？",
+      "options": [
+        "print()函数只能输出文本，不能输出变量",
+        "print()函数可以输出文本和变量的组合",
+        "print()函数会等待用户输入",
+        "print()函数用于将数据转换为整数"
+      ],
+      "user_answer": "print()函数可以输出文本和变量的组合",
+      "correct_answer": "print()函数可以输出文本和变量的组合",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，使用哪个函数可以获取用户的输入？",
+      "options": [
+        "input()",
+        "get_input()",
+        "read()",
+        "scan()"
+      ],
+      "user_answer": "input()",
+      "correct_answer": "input()",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪种设备属于输入设备？",
+      "options": [
+        "显示器",
+        "打印机",
+        "扬声器",
+        "键盘"
+      ],
+      "user_answer": "键盘",
+      "correct_answer": "键盘",
+      "is_correct": true
+    },
+    {
+      "question": "为什么输入输出在编程中很重要？",
+      "options": [
+        "因为它允许程序与外界交互",
+        "因为它使程序代码更短",
+        "因为它能自动修复错误",
+        "因为它提高程序运行速度"
+      ],
+      "user_answer": "因为它允许程序与外界交互",
+      "correct_answer": "因为它允许程序与外界交互",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，`input()`函数属于哪种类型的输入输出操作？",
+      "options": [
+        "同步I/O",
+        "随机I/O",
+        "异步I/O",
+        "批量I/O"
+      ],
+      "user_answer": "同步I/O",
+      "correct_answer": "同步I/O",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个选项不是输入输出在编程中的重要性体现？",
+      "options": [
+        "用户交互",
+        "数据处理",
+        "调试和监控",
+        "减少代码行数"
+      ],
+      "user_answer": "减少代码行数",
+      "correct_answer": "减少代码行数",
+      "is_correct": true
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "concept": "函数定义",
+  "concept_slug": "函数定义",
+  "topic": "python核心语法",
+  "quiz_time": "2025-11-25T20:38:24.592186",
+  "total_questions": 15,
+  "correct_count": 15,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "在编程中，函数定义的主要目的是什么？",
+      "options": [
+        "用于创建变量并存储数据",
+        "用于创建函数的过程，定义函数的名称、参数、函数体和返回值",
+        "用于在屏幕上显示文本信息",
+        "用于处理程序中的错误和异常"
+      ],
+      "user_answer": "用于创建函数的过程，定义函数的名称、参数、函数体和返回值",
+      "correct_answer": "用于创建函数的过程，定义函数的名称、参数、函数体和返回值",
+      "is_correct": true
+    },
+    {
+      "question": "在函数定义中，以下哪项是用于唯一标识函数，以便在其他地方调用的？",
+      "options": [
+        "参数",
+        "函数名",
+        "返回值",
+        "函数体"
+      ],
+      "user_answer": "函数名",
+      "correct_answer": "函数名",
+      "is_correct": true
+    },
+    {
+      "question": "根据函数定义的类比，将函数比作自动咖啡机，那么'参数'相当于什么？",
+      "options": [
+        "咖啡机的按钮",
+        "咖啡机内部的处理过程",
+        "投入的咖啡豆和牛奶",
+        "最终产出的那杯咖啡"
+      ],
+      "user_answer": "投入的咖啡豆和牛奶",
+      "correct_answer": "投入的咖啡豆和牛奶",
+      "is_correct": true
+    },
+    {
+      "question": "关于函数定义的'返回值'，以下哪项描述是正确的？",
+      "options": [
+        "返回值是函数必须包含的部分，每个函数都必须有返回值",
+        "返回值是函数执行后返回的结果，但它是可选的",
+        "返回值是函数接收的输入值",
+        "返回值是函数体中包含的所有代码"
+      ],
+      "user_answer": "返回值是函数执行后返回的结果，但它是可选的",
+      "correct_answer": "返回值是函数执行后返回的结果，但它是可选的",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，定义一个名为'add_numbers'的函数，它接收两个参数a和b。以下哪项最准确地描述了'函数体'？",
+      "options": [
+        "函数名add_numbers",
+        "参数a和b",
+        "函数调用时传入的具体数值",
+        "包含实际执行代码的部分，例如计算a + b"
+      ],
+      "user_answer": "包含实际执行代码的部分，例如计算a + b",
+      "correct_answer": "包含实际执行代码的部分，例如计算a + b",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，哪个关键字用于定义函数？",
+      "options": [
+        "function",
+        "define",
+        "def",
+        "func"
+      ],
+      "user_answer": "def",
+      "correct_answer": "def",
+      "is_correct": true
+    },
+    {
+      "question": "在函数add_numbers(a, b)中，a和b被称为什么？",
+      "options": [
+        "参数",
+        "函数名",
+        "返回值",
+        "关键字"
+      ],
+      "user_answer": "参数",
+      "correct_answer": "参数",
+      "is_correct": true
+    },
+    {
+      "question": "在给出的代码中，'return result'语句的作用是什么？",
+      "options": [
+        "结束函数执行并返回一个值",
+        "定义函数",
+        "打印结果",
+        "调用函数"
+      ],
+      "user_answer": "结束函数执行并返回一个值",
+      "correct_answer": "结束函数执行并返回一个值",
+      "is_correct": true
+    },
+    {
+      "question": "在函数add_numbers中，语句'result = a + b'的作用是什么？",
+      "options": [
+        "调用函数",
+        "打印a和b的和",
+        "返回计算结果",
+        "计算a和b的和并将结果存储在变量result中"
+      ],
+      "user_answer": "计算a和b的和并将结果存储在变量result中",
+      "correct_answer": "计算a和b的和并将结果存储在变量result中",
+      "is_correct": true
+    },
+    {
+      "question": "当调用add_numbers(5, 3)时，函数返回的值是多少？",
+      "options": [
+        "result",
+        "8",
+        "a + b",
+        "5和3的和是: 8"
+      ],
+      "user_answer": "8",
+      "correct_answer": "8",
+      "is_correct": true
+    },
+    {
+      "question": "在函数定义中，参数列表的作用是什么？",
+      "options": [
+        "定义函数的返回值",
+        "声明函数的名称",
+        "确定函数体的代码逻辑",
+        "指定函数执行时需要的数据输入"
+      ],
+      "user_answer": "指定函数执行时需要的数据输入",
+      "correct_answer": "指定函数执行时需要的数据输入",
+      "is_correct": true
+    },
+    {
+      "question": "关于函数定义和函数调用的区别，下列哪项描述是正确的？",
+      "options": [
+        "函数定义是执行函数的过程，函数调用是创建函数的过程",
+        "函数定义必须包含返回值，函数调用不需要参数",
+        "函数定义指定函数'做什么'，函数调用是实际'使用'函数",
+        "函数定义和函数调用是同一个概念的不同说法"
+      ],
+      "user_answer": "函数定义指定函数'做什么'，函数调用是实际'使用'函数",
+      "correct_answer": "函数定义指定函数'做什么'，函数调用是实际'使用'函数",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，如果一个函数没有明确指定返回值，它会返回什么？",
+      "options": [
+        "0",
+        "空字符串",
+        "None",
+        "False"
+      ],
+      "user_answer": "None",
+      "correct_answer": "None",
+      "is_correct": true
+    },
+    {
+      "question": "下列哪个函数示例既没有参数也没有返回值？",
+      "options": [
+        "def greet(): print('你好！')",
+        "def get_data(): return [1, 2, 3]",
+        "def calculate(x): result = x * 2; return result",
+        "def add(a, b): return a + b"
+      ],
+      "user_answer": "def greet(): print('你好！')",
+      "correct_answer": "def greet(): print('你好！')",
+      "is_correct": true
+    },
+    {
+      "question": "函数定义的主要目的不包括以下哪一项？",
+      "options": [
+        "增加代码的复杂度",
+        "增强代码的可维护性",
+        "避免重复编写相同代码",
+        "提高代码的可重用性"
+      ],
+      "user_answer": "增加代码的复杂度",
+      "correct_answer": "增加代码的复杂度",
+      "is_correct": true
+    }
+  ]
+}

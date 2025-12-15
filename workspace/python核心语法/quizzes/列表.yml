@@ -1,0 +1,122 @@
+- question: 在编程中，列表最核心的定义是什么？
+  options:
+    A: 一种只能存储数字的固定大小容器
+    B: 一种用于存储单个元素的数据结构
+    C: 一个有序序列，可以存储多个元素，并允许修改
+    D: 一个无序的集合，用于快速查找元素
+  answer: C
+  explanation: 根据核心定义，列表是一个有序序列，可以存储多个元素（如数字、字符串等），并且允许添加、删除或修改内容，这体现了它的可变性和有序性。
+- question: 关于列表的'有序性'特征，以下哪项描述是正确的？
+  options:
+    A: 列表中的元素没有固定顺序，每次访问顺序可能不同
+    B: 列表顺序只能由编程语言自动随机生成
+    C: 元素顺序是固定的，可以通过索引（如0、1、2）访问
+    D: 有序性意味着列表元素必须按字母顺序排列
+  answer: C
+  explanation: 有序性指列表元素有固定顺序，可以通过索引（例如第一个元素索引为0，第二个为1）来访问，这是列表的基本特征之一。
+- question: 以下哪项是列表'可修改性'的直接体现？
+  options:
+    A: 列表创建后大小固定，无法改变
+    B: 可以添加、删除或修改元素，而不必重新创建整个列表
+    C: 列表只能读取元素，不能进行任何更改
+    D: 修改列表需要先转换成其他数据结构
+  answer: B
+  explanation: 可修改性意味着列表是可变的，允许直接添加、删除或修改元素，而无需重建整个列表，这提高了数据处理的灵活性。
+- question: 在Python中，列表可以包含哪些类型的元素？
+  options:
+    A: 只能包含数字和字符串，不能混合其他类型
+    B: 可以混合不同类型，如整数、字符串、浮点数甚至其他列表
+    C: 只能包含相同类型的元素，例如全是整数
+    D: 只能包含基本数据类型，不能包含其他列表
+  answer: B
+  explanation: 列表可以包含不同类型的元素，例如整数、字符串、浮点数等，还支持嵌套列表（存储其他列表），这增强了其通用性。
+- question: 使用生活类比来理解列表时，以下哪个例子最贴切？
+  options:
+    A: 一个混乱的杂物堆，物品没有固定位置
+    B: 一张按顺序列有物品的购物清单，可以随时添加或删除项目
+    C: 一个加密的密码库，元素不可见
+    D: 一个固定的时间表，内容一旦设定就不能更改
+  answer: B
+  explanation: 购物清单类比很好地体现了列表的有序性（项目按顺序列出）和可修改性（可以添加、删除或调整项目），与列表的核心特征一致。
+- question: 在Python中，如果有一个列表 my_list = [1, 2, 3, 'hello', 5.5]，执行 my_list[1] = 'world'
+    后，列表会变成什么？
+  options:
+    A: '[1, ''world'', 3, ''hello'', 5.5]'
+    B: '[1, 2, ''world'', ''hello'', 5.5]'
+    C: '[''world'', 2, 3, ''hello'', 5.5]'
+    D: '[1, 2, 3, ''hello'', ''world'']'
+  answer: A
+  explanation: 通过索引赋值可以修改列表元素，索引1对应第二个元素，因此将2改为'world'，其他元素不变。
+- question: 在Python中，使用哪个方法可以在列表末尾添加一个新元素？
+  options:
+    A: insert()
+    B: append()
+    C: add()
+    D: extend()
+  answer: B
+  explanation: append() 方法用于在列表末尾添加新元素，例如 my_list.append('new item') 会将 'new item'
+    添加到列表末尾。
+- question: 如果列表 my_list = [1, 'world', 3, 'hello', 5.5]，执行 my_list.remove(3) 后，列表会变成什么？
+  options:
+    A: '[''world'', 3, ''hello'', 5.5]'
+    B: '[1, ''world'', 3, ''hello'']'
+    C: '[1, 3, ''hello'', 5.5]'
+    D: '[1, ''world'', ''hello'', 5.5]'
+  answer: D
+  explanation: remove() 方法删除列表中第一个匹配指定值的元素，因此值为3的元素被删除，其他元素顺序不变。
+- question: 在Python中，如何获取列表 my_list 的长度？
+  options:
+    A: len(my_list)
+    B: my_list.length()
+    C: size(my_list)
+    D: my_list.size()
+  answer: A
+  explanation: 使用 len() 函数可以返回列表中元素的数量，例如 list_length = len(my_list) 会得到列表长度。
+- question: 在Python中，遍历列表元素通常使用什么结构？
+  options:
+    A: while 循环
+    B: if 语句
+    C: for 循环
+    D: switch 语句
+  answer: C
+  explanation: '使用 for 循环可以逐个处理列表中的每个元素，例如 for item in my_list: 会遍历所有元素。'
+- question: 在Python中，列表和元组的主要区别是什么？
+  options:
+    A: 列表是可变的，元组是不可变的
+    B: 列表可以存储不同类型的数据，元组只能存储相同类型
+    C: 列表用方括号表示，元组用圆括号表示
+    D: 列表索引从0开始，元组索引从1开始
+  answer: A
+  explanation: 列表和元组的主要区别在于可变性。列表是可变的，创建后可以修改；而元组是不可变的，一旦创建就不能更改。虽然A选项描述了它们的表示方式，但这只是表面差异，核心区别在于可变性。
+- question: 关于Python列表存储数据类型的能力，以下哪项是正确的？
+  options:
+    A: 可以存储不同类型的数据
+    B: 只能存储相同类型的数据
+    C: 只能存储整数类型数据
+    D: 只能存储数字和字符串
+  answer: A
+  explanation: 在Python中，列表可以存储不同类型的数据，例如一个列表可以同时包含整数、字符串和浮点数，如[1, 'apple', 3.14]。这得益于Python的动态类型特性。
+- question: 当尝试访问一个不存在的列表索引时，会发生什么？
+  options:
+    A: 返回None值
+    B: 自动扩展列表长度
+    C: 抛出IndexError错误
+    D: 返回最后一个元素
+  answer: C
+  explanation: 如果尝试访问一个不存在的索引（例如列表只有3个元素，却访问索引5），程序会抛出'索引错误'（IndexError）。为了避免这种情况，应该使用len()函数检查列表长度。
+- question: 以下哪种方法可以避免列表索引超出范围的错误？
+  options:
+    A: 总是使用负索引
+    B: 使用try-except处理异常
+    C: 检查索引是否在0到len(list)-1范围内
+    D: 所有选项都正确
+  answer: D
+  explanation: 所有选项都是避免索引超出范围的有效方法：使用负索引可以从末尾开始计数；try-except可以捕获并处理IndexError；检查索引范围是最直接的预防方式。
+- question: 关于列表和元组的表示方式，以下哪项是正确的？
+  options:
+    A: 列表用圆括号()表示
+    B: 元组用方括号[]表示
+    C: 两者都用花括号{}表示
+    D: 列表用方括号[]表示，元组用圆括号()表示
+  answer: D
+  explanation: 在Python中，列表使用方括号[]表示，如[1, 2, 3]；而元组使用圆括号()表示，如(1, 2, 3)。这是它们语法上的明显区别。

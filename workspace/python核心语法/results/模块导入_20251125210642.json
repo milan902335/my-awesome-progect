@@ -1,0 +1,275 @@
+{
+  "concept": "模块导入",
+  "concept_slug": "模块导入",
+  "topic": "python核心语法",
+  "quiz_time": "2025-11-25T21:06:42.978907",
+  "total_questions": 22,
+  "correct_count": 22,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "模块导入的主要目的是什么？",
+      "options": [
+        "减慢程序的运行速度",
+        "增加代码的复杂度",
+        "重用代码，避免重复劳动",
+        "限制代码的功能"
+      ],
+      "user_answer": "重用代码，避免重复劳动",
+      "correct_answer": "重用代码，避免重复劳动",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪一项是模块导入的关键特征？",
+      "options": [
+        "管理命名空间，避免变量名冲突",
+        "使代码结构更混乱",
+        "增加代码重复",
+        "减少程序的可扩展性"
+      ],
+      "user_answer": "管理命名空间，避免变量名冲突",
+      "correct_answer": "管理命名空间，避免变量名冲突",
+      "is_correct": true
+    },
+    {
+      "question": "在模块导入的类比中，'从工具箱里拿出刀和锅'相当于什么？",
+      "options": [
+        "编写所有代码",
+        "创建模块文件",
+        "删除模块",
+        "导入模块中的功能"
+      ],
+      "user_answer": "导入模块中的功能",
+      "correct_answer": "导入模块中的功能",
+      "is_correct": true
+    },
+    {
+      "question": "模块导入如何帮助大型程序？",
+      "options": [
+        "合并所有代码到一个文件中",
+        "将程序拆分成多个小模块，使代码结构更清晰",
+        "增加代码的依赖性",
+        "避免使用外部库"
+      ],
+      "user_answer": "将程序拆分成多个小模块，使代码结构更清晰",
+      "correct_answer": "将程序拆分成多个小模块，使代码结构更清晰",
+      "is_correct": true
+    },
+    {
+      "question": "根据依赖管理的特点，模块导入可以：",
+      "options": [
+        "隐藏程序的依赖关系",
+        "明确程序依赖哪些外部代码",
+        "减少团队协作的效率",
+        "使版本控制更困难"
+      ],
+      "user_answer": "明确程序依赖哪些外部代码",
+      "correct_answer": "明确程序依赖哪些外部代码",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，如果要导入名为math_utils的整个模块，正确的语法是什么？",
+      "options": [
+        "import math_utils",
+        "from math_utils import *",
+        "include math_utils",
+        "using math_utils"
+      ],
+      "user_answer": "import math_utils",
+      "correct_answer": "import math_utils",
+      "is_correct": true
+    },
+    {
+      "question": "在main.py中，如何正确调用math_utils模块中的add函数？",
+      "options": [
+        "add(5, 3)",
+        "math_utils.add(5, 3)",
+        "math_utils::add(5, 3)",
+        "import add(5, 3)"
+      ],
+      "user_answer": "math_utils.add(5, 3)",
+      "correct_answer": "math_utils.add(5, 3)",
+      "is_correct": true
+    },
+    {
+      "question": "在给定的main.py示例中，执行result_add = math_utils.add(5, 3)后，result_add的值是多少？",
+      "options": [
+        "2",
+        "15",
+        "53",
+        "8"
+      ],
+      "user_answer": "8",
+      "correct_answer": "8",
+      "is_correct": true
+    },
+    {
+      "question": "如果模块math_utils中定义了变量PI=3.14159，在main.py中导入整个模块后，如何访问这个变量？",
+      "options": [
+        "math_utils.PI",
+        "PI",
+        "import PI",
+        "PI.math_utils"
+      ],
+      "user_answer": "math_utils.PI",
+      "correct_answer": "math_utils.PI",
+      "is_correct": true
+    },
+    {
+      "question": "关于Python模块导入，以下哪种说法是正确的？",
+      "options": [
+        "导入模块后，可以直接使用模块内的所有名称而无需模块名前缀",
+        "模块只能包含函数，不能包含变量",
+        "使用`import math_utils`方式导入后，必须通过`math_utils.`前缀来使用模块内的名称",
+        "导入模块时，模块名必须用引号括起来"
+      ],
+      "user_answer": "使用`import math_utils`方式导入后，必须通过`math_utils.`前缀来使用模块内的名称",
+      "correct_answer": "使用`import math_utils`方式导入后，必须通过`math_utils.`前缀来使用模块内的名称",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，如果使用语句 `from math_utils import add` 导入了 add 函数，那么如何调用该函数？",
+      "options": [
+        "math_utils.add(10, 20)",
+        "math_utils::add(10, 20)",
+        "import add(10, 20)",
+        "add(10, 20)"
+      ],
+      "user_answer": "add(10, 20)",
+      "correct_answer": "add(10, 20)",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪行代码可以正确输出模块 math_utils 中定义的变量 PI 的值？",
+      "options": [
+        "print(PI)",
+        "print(math_utils->PI)",
+        "print(\"圆周率近似值:\", math_utils.PI)",
+        "print(\"圆周率近似值:\", PI)"
+      ],
+      "user_answer": "print(\"圆周率近似值:\", math_utils.PI)",
+      "correct_answer": "print(\"圆周率近似值:\", math_utils.PI)",
+      "is_correct": true
+    },
+    {
+      "question": "观察代码 `result_multiply = math_utils.multiply(4, 2)`，这表示什么？",
+      "options": [
+        "从 math_utils 模块中导入了 multiply 变量",
+        "从 math_utils 模块中导入了 multiply 函数",
+        "定义了一个名为 math_utils.multiply 的新函数",
+        "调用了 math_utils 模块中的 multiply 函数，并将结果赋给变量 result_multiply"
+      ],
+      "user_answer": "调用了 math_utils 模块中的 multiply 函数，并将结果赋给变量 result_multiply",
+      "correct_answer": "调用了 math_utils 模块中的 multiply 函数，并将结果赋给变量 result_multiply",
+      "is_correct": true
+    },
+    {
+      "question": "使用 `from math_utils import add` 这种方式导入函数的主要优点是什么？",
+      "options": [
+        "可以提高程序的运行速度",
+        "代码更简洁，调用时无需模块名前缀",
+        "可以导入模块中的所有私有函数",
+        "允许修改被导入模块的源代码"
+      ],
+      "user_answer": "代码更简洁，调用时无需模块名前缀",
+      "correct_answer": "代码更简洁，调用时无需模块名前缀",
+      "is_correct": true
+    },
+    {
+      "question": "在代码 `print(\"只使用 add 函数:\", add(10, 20))` 成功执行之前，必须确保？",
+      "options": [
+        "只使用了 `from math_utils import add` 语句",
+        "只使用了 `import math_utils` 语句",
+        "必须同时使用 `import math_utils` 和 `from math_utils import add`",
+        "必须使用 `import add from math_utils` 语句"
+      ],
+      "user_answer": "只使用了 `from math_utils import add` 语句",
+      "correct_answer": "只使用了 `from math_utils import add` 语句",
+      "is_correct": true
+    },
+    {
+      "question": "使用 `import math_utils` 导入模块后，如何调用其中的 `add` 函数？",
+      "options": [
+        "直接使用 add(10, 20)",
+        "使用 math_utils.add(10, 20)",
+        "使用 math_utils::add(10, 20)",
+        "使用 add.math_utils(10, 20)"
+      ],
+      "user_answer": "使用 math_utils.add(10, 20)",
+      "correct_answer": "使用 math_utils.add(10, 20)",
+      "is_correct": true
+    },
+    {
+      "question": "关于模块文件（如 math_utils.py）和主程序文件（如 main.py）的位置要求，以下哪项是正确的？",
+      "options": [
+        "必须放在不同的文件夹中",
+        "必须放在同一个文件夹中，或者确保Python能找到模块路径",
+        "必须使用绝对路径指定模块位置",
+        "只能放在Python安装目录下"
+      ],
+      "user_answer": "必须放在同一个文件夹中，或者确保Python能找到模块路径",
+      "correct_answer": "必须放在同一个文件夹中，或者确保Python能找到模块路径",
+      "is_correct": true
+    },
+    {
+      "question": "与直接复制代码相比，模块导入的主要优势不包括以下哪项？",
+      "options": [
+        "增加代码行数以提高可读性",
+        "减少命名冲突风险",
+        "使代码更易于维护",
+        "避免代码重复"
+      ],
+      "user_answer": "增加代码行数以提高可读性",
+      "correct_answer": "增加代码行数以提高可读性",
+      "is_correct": true
+    },
+    {
+      "question": "在命令行中如何运行包含模块导入的主程序 main.py？",
+      "options": [
+        "run main.py",
+        "start main.py",
+        "execute main.py",
+        "python main.py"
+      ],
+      "user_answer": "python main.py",
+      "correct_answer": "python main.py",
+      "is_correct": true
+    },
+    {
+      "question": "当使用 `import` 语句导入一个Python模块时，会发生什么？",
+      "options": [
+        "只执行模块中的函数定义，忽略其他代码",
+        "仅执行模块中位于 `if __name__ == '__main__':` 块内的代码",
+        "执行模块中的所有顶层代码，包括函数定义和直接写的语句",
+        "不执行任何代码，仅将模块名称添加到当前命名空间"
+      ],
+      "user_answer": "执行模块中的所有顶层代码，包括函数定义和直接写的语句",
+      "correct_answer": "执行模块中的所有顶层代码，包括函数定义和直接写的语句",
+      "is_correct": true
+    },
+    {
+      "question": "如何避免在导入模块时执行模块中不需要立即运行的代码？",
+      "options": [
+        "使用 `if __name__ == '__main__':` 条件来保护这些代码",
+        "将所有代码放入函数中，并手动调用这些函数",
+        "在导入语句前添加 `#` 注释掉这些代码",
+        "将模块文件重命名为以 `_test` 结尾"
+      ],
+      "user_answer": "使用 `if __name__ == '__main__':` 条件来保护这些代码",
+      "correct_answer": "使用 `if __name__ == '__main__':` 条件来保护这些代码",
+      "is_correct": true
+    },
+    {
+      "question": "如果遇到 'ModuleNotFoundError' 错误，以下哪项不是可能的原因？",
+      "options": [
+        "模块文件不存在于Python的搜索路径中",
+        "导入语句中的模块名与文件名大小写不一致",
+        "模块文件所在的目录被正确添加到了 `sys.path` 中",
+        "模块文件的扩展名不是 `.py`"
+      ],
+      "user_answer": "模块文件所在的目录被正确添加到了 `sys.path` 中",
+      "correct_answer": "模块文件所在的目录被正确添加到了 `sys.path` 中",
+      "is_correct": true
+    }
+  ]
+}

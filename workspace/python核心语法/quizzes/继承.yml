@@ -1,0 +1,147 @@
+- question: 在面向对象编程中，继承的主要目的是什么？
+  options:
+    A: 提高程序的运行速度
+    B: 实现代码复用和建立类之间的层次关系
+    C: 将程序的所有功能封装在一个类中
+    D: 确保程序只能有一个入口点
+  answer: B
+  explanation: 根据核心定义，继承是一种代码复用和关系建模的工具，它允许子类自动获得父类的属性和方法，避免了重复代码，并建立了类之间的‘是-一个’（is-a）层次关系。
+- question: 在继承关系中，允许子类根据自己的特殊需求，重新定义从父类继承的方法，这被称为？
+  options:
+    A: 方法重写
+    B: 方法扩展
+    C: 方法重载
+    D: 方法封装
+  answer: A
+  explanation: 根据关键特征部分，子类可以根据自己的特殊需求，重新定义从父类继承的方法，提供不同的具体实现，这被称为‘方法重写’，它是多态性的基础。
+- question: 如果类C继承自类B，而类B又继承自类A，那么类C会拥有类A的属性和方法吗？
+  options:
+    A: 不会，继承关系只限于直接父类
+    B: 只有类B明确允许时才会
+    C: 会，这体现了继承的传递性
+    D: 只有类A是公开类时才会
+  answer: C
+  explanation: 根据关键特征中的‘传递性’，如果类C继承自类B，类B继承自类A，那么类C也拥有类A（间接父类）的属性和方法。
+- question: 在‘交通工具模型’的类比中，子类`Bicycle`重写父类`Vehicle`的‘行驶’方法，这主要体现了继承的哪个方面？
+  options:
+    A: 代码复用
+    B: 方法重写
+    C: 可扩展性
+    D: 层次结构
+  answer: B
+  explanation: 在简单类比中，`Bicycle`重写‘行驶’方法，使其变为‘人力踩踏行驶’，这直接对应了继承中‘方法重写’的特征，即子类改变继承方法的具体实现以满足自身需求。
+- question: 以下关于继承关系的描述中，哪一项是正确的？
+  options:
+    A: 继承建立了类之间的‘是-一个’（is-a）关系
+    B: 继承只能用于减少代码行数，不能用于建模
+    C: 父类可以访问子类特有的属性和方法
+    D: 子类不能添加父类中没有的新属性或方法
+  answer: A
+  explanation: 根据关键特征，继承可以建立类与类之间的‘是-一个’（is-a）关系，例如‘猫’是-一个‘动物’。其他选项均错误：子类可以扩展（添加新属性和方法）；继承既是代码复用工具也是关系建模工具；父类通常不知道子类的存在，因此不能直接访问子类特有的成员。
+- question: 在Python中，子类如何声明它继承自某个父类？
+  options:
+    A: 在子类的__init__方法中，使用关键字 `inherit`
+    B: '在子类定义时，使用冒号后跟父类名，如 class Dog: Animal'
+    C: 在子类定义时，在类名后的括号内写上父类名，如 class Dog(Animal)
+    D: 在子类内部，使用语句 `self = ParentClass()`
+  answer: C
+  explanation: 在Python中，通过在定义子类时，在类名后的括号内指定父类名来实现继承，语法为 `class SubClassName(ParentClassName):`。
+- question: 在Dog类的__init__方法中，`super().__init__(name, age)` 这行代码的作用是什么？
+  options:
+    A: 创建一个新的父类Animal的实例
+    B: 调用父类Animal的构造方法，初始化从父类继承的name和age属性
+    C: 将Dog实例转换为Animal实例
+    D: 检查name和age参数的类型是否正确
+  answer: B
+  explanation: '`super().__init__(name, age)` 用于调用父类（Animal）的构造方法（__init__），目的是初始化子类对象中从父类继承而来的属性（如name和age），这是复用父类代码的常见做法。'
+- question: 在提供的代码示例中，Dog类中定义的make_sound方法与父类Animal中的同名方法是什么关系？
+  options:
+    A: 方法重写
+    B: 方法重载
+    C: 方法隐藏
+    D: 方法扩展
+  answer: A
+  explanation: Dog类定义了一个与父类Animal同名、同参数的make_sound方法，这称为方法重写。子类通过重写父类的方法，可以提供特定于子类的实现，从而在调用时执行子类版本的方法。
+- question: 根据代码示例，子类Dog的__init__方法比父类Animal的__init__方法多了一个什么参数？
+  options:
+    A: sound
+    B: color
+    C: breed
+    D: weight
+  answer: C
+  explanation: 父类Animal的__init__方法接受name和age两个参数。子类Dog的__init__方法除了通过super()调用父类构造方法传入name和age外，还额外接受并处理了一个特有的参数breed（品种）。
+- question: 在继承体系中，子类对象可以如何访问父类中定义的方法？
+  options:
+    A: 只能通过重写父类方法来访问
+    B: 可以直接调用，如果子类没有重写该方法，则会调用父类的版本
+    C: 只能通过super()函数来访问，如 `super().method_name()`
+    D: 无法直接访问，必须将子类对象强制转换为父类类型
+  answer: B
+  explanation: 子类继承了父类的方法。如果子类没有重写某个父类方法（例如示例中的eat方法），那么子类对象可以直接调用该方法，此时执行的是父类中的实现。子类也可以通过super()显式调用父类方法，但这并非唯一方式。
+- question: 在提供的代码中，`Dog` 类的 `__init__` 方法中，`super().__init__(name, age)` 这行代码的作用是什么？
+  options:
+    A: 调用 `Dog` 类自身的构造方法
+    B: 调用父类 `Animal` 的构造方法，以初始化从父类继承的属性
+    C: 创建一个新的父类 `Animal` 的实例
+    D: 检查 `name` 和 `age` 参数的类型是否正确
+  answer: B
+  explanation: '`super().__init__(name, age)` 用于调用父类 `Animal` 的构造方法，从而初始化子类 `Dog`
+    对象中从父类继承来的 `name` 和 `age` 属性，这是继承中复用父类代码的关键步骤。'
+- question: 根据代码，`my_dog.eat()` 这行语句执行的是哪个类中定义的方法？
+  options:
+    A: '`Dog` 类'
+    B: '`Cat` 类'
+    C: Python内置的类
+    D: '`Animal` 类'
+  answer: D
+  explanation: '`eat` 方法是在父类 `Animal` 中定义的。`Dog` 类通过继承获得了这个方法，因此 `my_dog.eat()` 调用的是从父类继承而来的方法。'
+- question: 在 `Dog` 类中，`make_sound` 方法与父类 `Animal` 中的 `make_sound` 方法是什么关系？
+  options:
+    A: 方法隐藏
+    B: 方法继承
+    C: 方法重载
+    D: 方法重写
+  answer: D
+  explanation: 子类 `Dog` 定义了一个与父类 `Animal` 同名的方法 `make_sound`，并提供了不同的实现（打印“汪汪叫”），这称为方法重写，是多态性的一种体现。
+- question: 以下哪个方法是 `Dog` 类特有的，而父类 `Animal` 中没有的？
+  options:
+    A: '`wag_tail`'
+    B: '`eat`'
+    C: '`make_sound`'
+    D: '`__init__`'
+  answer: A
+  explanation: '`wag_tail` 方法只在 `Dog` 类中定义，用于扩展子类特有的行为。而 `__init__`、`eat` 和 `make_sound`
+    在父类 `Animal` 中都有定义（尽管后两个在子类中被重写）。'
+- question: 在代码 `my_dog = Dog("阿黄", 3, "金毛")` 执行后，对象 `my_dog` 拥有几个实例属性？
+  options:
+    A: 2个：name, age
+    B: 1个：name
+    C: 4个：name, age, breed, color
+    D: 3个：name, age, breed
+  answer: D
+  explanation: '`my_dog` 是 `Dog` 类的实例。它从父类 `Animal` 的构造方法中继承了 `name` 和 `age` 属性，并通过自身的
+    `__init__` 方法添加了 `breed` 属性。`color` 是 `Cat` 类的属性，与 `Dog` 无关。因此共有3个实例属性。'
+- question: 根据提供的代码和运行结果，以下关于继承的说法哪一项是正确的？
+  options:
+    A: 子类可以直接调用父类的所有私有方法。
+    B: 继承的主要目的是为了减少代码行数，与代码结构无关。
+    C: 子类必须重写父类的所有方法，否则无法使用。
+    D: 子类通过继承获得了父类的属性和方法，如`eat()`方法。
+  answer: D
+  explanation: 从代码`my_cat.eat()`和运行结果`小白 正在吃东西。`可以看出，`Cat`类通过继承`Animal`类，获得了`eat`方法，无需重新定义即可直接调用。选项A错误，私有方法通常不能直接被子类调用；选项C错误，子类并非必须重写父类方法；选项D错误，继承的主要目的包括减少代码冗余、便于维护和建立清晰的类层次关系，而不仅仅是减少代码行数。
+- question: 关于方法重写（Override）和方法重载（Overload）的区别，以下哪一项描述符合文中观点？
+  options:
+    A: 方法重写发生在同一个类中，而方法重载发生在继承关系中。
+    B: Python原生完美支持通过参数类型区分的方法重载。
+    C: 方法重写是子类定义与父类同名同参数的方法，方法重载是同一个类中定义同名但参数不同的方法。
+    D: 方法重载的主要目的是改变继承自父类方法的行为。
+  answer: C
+  explanation: 文中明确指出：方法重写发生在继承关系中，子类重新定义与父类同名、同参数的方法；方法重载通常指在同一个类中定义多个同名但参数不同的方法。选项A的描述正好相反；选项C错误，文中提到‘Python原生不支持严格意义上的方法重载’；选项D描述的是方法重写的目的。
+- question: 文中提到直接复制代码（‘复制-粘贴’）是一种非常糟糕的做法，以下哪一项不是文中列出的主要原因？
+  options:
+    A: 会降低程序的运行速度。
+    B: 当需要修改通用功能时，维护困难，容易出错和遗漏。
+    C: 会导致代码冗余，使代码变得臃肿。
+    D: 无法在逻辑上表达类与类之间的层次关系。
+  answer: A
+  explanation: 文中列出的三个主要原因是：1. 代码冗余；2. 维护困难；3. 破坏关系（无法表达类之间的层次关系）。文中并未提及‘降低程序运行速度’是反对复制代码的主要原因，因此选项C是正确答案。

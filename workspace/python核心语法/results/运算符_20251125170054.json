@@ -1,0 +1,155 @@
+{
+  "concept": "运算符",
+  "concept_slug": "运算符",
+  "topic": "python核心语法",
+  "quiz_time": "2025-11-25T17:00:54.655607",
+  "total_questions": 12,
+  "correct_count": 12,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "在编程中，运算符的主要作用是什么？",
+      "options": [
+        "定义变量名称",
+        "存储数据值",
+        "创建函数",
+        "对数据进行操作"
+      ],
+      "user_answer": "对数据进行操作",
+      "correct_answer": "对数据进行操作",
+      "is_correct": true
+    },
+    {
+      "question": "在表达式 `8 - 2` 中，哪个部分是操作数？",
+      "options": [
+        "`-` 符号",
+        "数字 8 和 2",
+        "整个表达式",
+        "等号"
+      ],
+      "user_answer": "数字 8 和 2",
+      "correct_answer": "数字 8 和 2",
+      "is_correct": true
+    },
+    {
+      "question": "如果一个运算符需要两个操作数，我们称它为什么？",
+      "options": [
+        "多目运算符",
+        "单目运算符",
+        "三目运算符",
+        "双目运算符"
+      ],
+      "user_answer": "双目运算符",
+      "correct_answer": "双目运算符",
+      "is_correct": true
+    },
+    {
+      "question": "在数学表达式 `3 + 5 * 2` 中，为什么先计算乘法后计算加法？",
+      "options": [
+        "因为乘法符号更复杂",
+        "因为计算机随机选择",
+        "因为加法是左结合的",
+        "因为运算符的优先级规则"
+      ],
+      "user_answer": "因为运算符的优先级规则",
+      "correct_answer": "因为运算符的优先级规则",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个运算符最常用于比较两个值是否相等？",
+      "options": [
+        "`=`",
+        "`+`",
+        "`==`",
+        "`!=`"
+      ],
+      "user_answer": "`==`",
+      "correct_answer": "`==`",
+      "is_correct": true
+    },
+    {
+      "question": "根据简单类比，逻辑运算符 `and` 最像以下哪种情况？",
+      "options": [
+        "只有当所有电路开关都打开时灯才亮",
+        "用秤比较两个物体的重量",
+        "用搅拌碗混合食材",
+        "绿灯表示可以前进"
+      ],
+      "user_answer": "只有当所有电路开关都打开时灯才亮",
+      "correct_answer": "只有当所有电路开关都打开时灯才亮",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，如果x为True，y为False，那么表达式 'x and y' 的结果是什么？",
+      "options": [
+        "True",
+        "False",
+        "None",
+        "报错"
+      ],
+      "user_answer": "False",
+      "correct_answer": "False",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，执行 'c = 5; c += 2' 后，变量c的值是多少？",
+      "options": [
+        "5",
+        "2",
+        "7",
+        "10"
+      ],
+      "user_answer": "7",
+      "correct_answer": "7",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，如果x为True，那么表达式 'not x' 的结果是什么？",
+      "options": [
+        "True",
+        "False",
+        "None",
+        "报错"
+      ],
+      "user_answer": "False",
+      "correct_answer": "False",
+      "is_correct": true
+    },
+    {
+      "question": "关于运算符和函数的区别，以下哪项描述是正确的？",
+      "options": [
+        "运算符比函数更灵活，可以处理自定义逻辑",
+        "函数是符号，运算符是命名的代码块",
+        "运算符通常更简洁，但功能有限；函数更灵活",
+        "所有编程语言的运算符和函数都完全相同"
+      ],
+      "user_answer": "运算符通常更简洁，但功能有限；函数更灵活",
+      "correct_answer": "运算符通常更简洁，但功能有限；函数更灵活",
+      "is_correct": true
+    },
+    {
+      "question": "在表达式 '2 + 3 * 4' 中，如果不考虑运算符优先级，错误地先计算加法，结果会是多少？",
+      "options": [
+        "20",
+        "14",
+        "11",
+        "24"
+      ],
+      "user_answer": "20",
+      "correct_answer": "20",
+      "is_correct": true
+    },
+    {
+      "question": "关于不同编程语言的运算符，以下说法正确的是？",
+      "options": [
+        "大多数语言有相似的核心运算符，但细节可能不同",
+        "Python用'&&'表示逻辑与，C语言用'and'",
+        "只有Python支持特殊的成员运算符",
+        "所有编程语言的运算符完全一样"
+      ],
+      "user_answer": "大多数语言有相似的核心运算符，但细节可能不同",
+      "correct_answer": "大多数语言有相似的核心运算符，但细节可能不同",
+      "is_correct": true
+    }
+  ]
+}

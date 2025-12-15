@@ -1,0 +1,18 @@
+{
+  "concept": "变量",
+  "steps": {
+    "explain": {
+      "completed": true,
+      "timestamp": "2025-11-25T16:10:46.588950"
+    },
+    "generate_quiz": {
+      "completed": true,
+      "timestamp": "2025-11-25T16:32:09.290148"
+    },
+    "quiz": {
+      "completed": false,
+      "timestamp": null
+    }
+  },
+  "created_at": "2025-11-25T16:09:26.926665"
+}

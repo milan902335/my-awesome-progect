@@ -1,0 +1,104 @@
+- question: 在Python中，特殊方法最显著的外部命名特征是什么？
+  options:
+    A: 以单下划线开头和结尾
+    B: 以大写字母开头
+    C: 以双下划线开头和结尾
+    D: 以'特殊'前缀命名
+  answer: C
+  explanation: 根据内容，特殊方法也被称为“双下方法”，其关键特征之一就是所有特殊方法都以双下划线 `__` 开头和结尾，例如 `__init__`。
+- question: Python解释器在什么情况下会调用特殊方法？
+  options:
+    A: 只有在调试程序时才会被调用
+    B: 只有在导入模块时自动调用
+    C: 需要由开发者手动显式调用
+    D: 在执行某些特定操作（如使用运算符）时自动调用
+  answer: D
+  explanation: 内容明确指出，特殊方法是Python解释器在特定场景下（如创建对象、使用运算符、调用`print`等）自动调用的“幕后工作者”，开发者无需直接调用它们。
+- question: 实现哪个特殊方法，可以让自定义类的对象能够使用内置的`len()`函数？
+  options:
+    A: __len__
+    B: __str__
+    C: __add__
+    D: __init__
+  answer: A
+  explanation: 内容中提到，特殊方法定义了对象与Python核心功能之间的“协议”。例如，实现了`__len__`方法的对象，就可以传递给内置的`len()`函数。
+- question: 根据文中的类比，`__init__`方法最像遥控器的哪个部分或流程？
+  options:
+    A: 遥控器外壳上的标签
+    B: 遥控器的“宏功能”按键
+    C: 遥控器的“装配出厂”流程
+    D: 遥控器的电池
+  answer: C
+  explanation: 在简单类比部分，`__init__`方法被比作遥控器的“装配出厂”流程。当创建新对象（生产新遥控器）时，会自动执行这个流程来初始化属性（如装电池、设频道）。
+- question: 特殊方法的主要作用是什么？
+  options:
+    A: 用于隐藏类的私有属性，提高安全性
+    B: 让自定义类能够接入Python的内置操作，使对象行为像内置类型一样自然
+    C: 替代普通的实例方法，提高代码执行速度
+    D: 主要用于模块级别的初始化和清理工作
+  answer: B
+  explanation: 核心定义部分指出，特殊方法的功能是让自定义的类能够“接入”Python的内置操作（如加法、比较、打印等），从而使你的对象表现得像内置类型一样自然。
+- question: 在Python中，当使用print()函数打印一个自定义类的对象时，会自动调用哪个特殊方法？
+  options:
+    A: __str__
+    B: __add__
+    C: __init__
+    D: __len__
+  answer: A
+  explanation: 根据内容，__str__方法在‘当使用 print() 函数或 str() 转换对象时自动调用’，用于返回一个对用户友好的字符串描述。
+- question: 对于给定的Book类，执行`len(book1)`会返回什么？
+  options:
+    A: 书名《Python 编程入门》的长度
+    B: 书的页数，即300
+    C: 作者‘张三’的长度
+    D: 会引发错误，因为Book对象没有长度
+  answer: B
+  explanation: 根据__len__方法的定义，‘这里定义书的“长度”为其页数。’ 因此，len(book1)返回的是self.pages，即书的页数。
+- question: 对于代码`book3 = book1 + book2`，以下哪个描述是正确的？
+  options:
+    A: 会调用__add__方法，返回一个合并了书名、作者和页数的新Book对象。
+    B: 会调用__init__方法来创建一个新对象。
+    C: 这是不合法的，因为Book类不支持加法操作。
+    D: 会将两个Book对象的内容打印出来。
+  answer: A
+  explanation: 根据__add__方法的定义，‘当使用 + 运算符连接两个 Book 对象时自动调用。’ 它创建并返回一个包含合并信息的新Book对象。
+- question: 在Book类的__add__方法中，新书的作者是如何生成的？
+  options:
+    A: 将两本书的作者用‘和’字连接起来。
+    B: 直接复制第一个书的作者。
+    C: 将两本书的作者用‘&’符号连接起来。
+    D: 新书的作者字段被设置为空。
+  answer: A
+  explanation: 根据__add__方法中的代码`new_author = f"{self.author} 和 {other_book.author}"`，新书的作者是两个原书作者用‘和’字连接而成的字符串。
+- question: 观察代码，当创建Book对象`book1 = Book("Python 编程入门", "张三", 300)`时，控制台会输出什么？
+  options:
+    A: 《Python 编程入门》 - 作者：张三
+    B: 『Python 编程入门』对象被创建了！
+    C: '300'
+    D: 什么也不会输出
+  answer: B
+  explanation: 根据__init__方法中的代码`print(f"『{self.title}』对象被创建了！")`，在创建对象（调用__init__）时，会打印出指定的消息。
+- question: 在Python中，当使用内置函数len()获取一个自定义对象的“长度”时，解释器会自动调用哪个特殊方法？
+  options:
+    A: __init__
+    B: __str__
+    C: __add__
+    D: __len__
+  answer: D
+  explanation: 根据内容，当使用len(book2)时，解释器会自动调用__len__方法来获取对象的长度。__init__用于初始化，__str__用于字符串表示，__add__用于加法操作。
+- question: 关于特殊方法的调用方式，以下哪种做法是符合Python风格的推荐做法？
+  options:
+    A: 直接调用特殊方法，如 `obj.__str__()`
+    B: 只在子类中调用特殊方法
+    C: 避免使用任何特殊方法
+    D: 使用对应的内置函数或操作符，如 `str(obj)`
+  answer: D
+  explanation: 内容中明确指出，虽然可以直接调用特殊方法（如book1.__str__()），但这强烈不推荐。应该始终使用对应的内置函数（如str(book1)）或操作符，这更符合Python风格，并能确保特殊逻辑被正确执行。
+- question: 在对象创建过程中，负责分配内存并返回新实例的特殊方法是？
+  options:
+    A: __add__
+    B: __init__
+    C: __new__
+    D: __len__
+  answer: C
+  explanation: 根据内容中关于__init__和__new__区别的解释，__new__是一个类方法，负责创建对象（分配内存空间）并返回一个新实例。而__init__是实例方法，负责初始化已被创建的对象。

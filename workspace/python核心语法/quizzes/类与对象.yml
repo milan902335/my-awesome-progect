@@ -1,0 +1,167 @@
+- question: 在面向对象编程中，'类'最贴切的描述是什么？
+  options:
+    A: 一个具体存在、拥有独立内存空间的实体
+    B: 一个定义了共有属性和行为的抽象蓝图或模板
+    C: 一个存储了特定数据的变量集合
+    D: 一个用于执行特定操作的过程或函数
+  answer: B
+  explanation: 根据核心定义，类是一个抽象蓝图或模板，它定义了一类事物共有的属性和行为，但其本身并不具体存在。选项A描述的是对象，选项C和D的描述均不准确。
+- question: 根据'饼干模具与饼干'的类比，以下哪项正确地对应了'类'与'对象'？
+  options:
+    A: 类 = 每一块独立的饼干，对象 = 饼干模具
+    B: 类 = 饼干模具，对象 = 用模具压出来的每一块饼干
+    C: 类 = 饼干的原材料，对象 = 制作饼干的厨师
+    D: 类 = 饼干的形状，对象 = 饼干的颜色
+  answer: B
+  explanation: 类比中明确指出，类如同饼干模具，它定义了饼干的形状（共有的特征）；对象则是用这个模具压出来的每一块具体的、独立的饼干。
+- question: 面向对象编程中'封装性'的主要含义是什么？
+  options:
+    A: 从具体事物中提取共同特征，忽略非本质细节
+    B: 根据一个类创建出多个具体对象的过程
+    C: 将数据（属性）和对数据的操作（行为）捆绑在一起，并通过公开接口进行交互
+    D: 确保每个对象都拥有独立的内存空间，互不影响
+  answer: C
+  explanation: 封装性是关键特征之一，指的是将数据和对数据的操作捆绑在一起，并隐藏内部实现细节，只对外提供公开的访问接口。选项A描述的是抽象性，选项B描述的是实例化，选项D描述的是独特性。
+- question: 在Python代码示例中，语句 `my_car = Car('Toyota', 'Red')` 主要体现了类和对象关系中的哪个概念？
+  options:
+    A: 抽象性
+    B: 封装性
+    C: 实例化
+    D: 独特性
+  answer: C
+  explanation: 该语句是根据`Car`类创建出一个具体对象`my_car`的过程，这正是'实例化'。它根据类的蓝图（构造函数），传入具体的属性值（'Toyota',
+    'Red'），生成了一个实实在在的对象。
+- question: 关于'对象'的说法，以下哪一项是正确的？
+  options:
+    A: 对象是抽象的，不能直接使用。
+    B: 对象是类的具体实例，拥有类定义的属性和行为，且属性值可以不同。
+    C: 同一个类创建的所有对象，其所有属性值必须完全相同。
+    D: 修改一个对象的属性，会直接影响同类的另一个对象。
+  answer: B
+  explanation: 根据核心定义，对象是类的具体实例，拥有类定义的属性和行为。每个对象都是独立的个体，其属性值可以各不相同（如不同的品牌和颜色），并且修改一个对象不会影响其他对象。选项A描述的是类，选项C和D均与'独特性'特征相悖。
+- question: 在Python中，定义一个名为Student的类时，以下哪个关键字是必须使用的？
+  options:
+    A: def
+    B: class
+    C: init
+    D: self
+  answer: B
+  explanation: 在Python中，使用关键字 'class' 来定义一个类。'def' 用于定义方法，'__init__' 是构造方法的特殊名称，'self'
+    是表示对象本身的参数。
+- question: 在Student类的__init__方法中，'self'参数的主要作用是什么？
+  options:
+    A: 代表当前正在创建或操作的对象实例本身
+    B: 代表类的名称
+    C: 用于引用父类
+    D: 是一个可选的占位符，可以省略
+  answer: A
+  explanation: 在类的方法定义中，第一个参数通常命名为'self'，它代表调用该方法的对象实例本身。通过self可以访问和操作该实例的属性。
+- question: 根据给出的代码，当创建一个Student对象时，哪个属性会被自动赋予默认值0？
+  options:
+    A: name
+    B: student_id
+    C: score
+    D: hours
+  answer: C
+  explanation: 在__init__方法中，有代码 `self.score = 0`，这意味着每次创建Student对象时，其score属性都会被初始化为0。name和student_id需要通过参数传入，hours是study方法的参数。
+- question: 观察Student类中的study方法：`def study(self, hours):`，调用这个方法时，以下哪种方式是正确且完整的？
+  options:
+    A: Student.study(2)
+    B: study(2)
+    C: 某个Student对象.study(2)
+    D: self.study(2)
+  answer: C
+  explanation: study是一个实例方法，必须通过类的具体实例（对象）来调用。正确的调用格式是：先创建一个对象（如 stu1 = Student('张三',
+    '001')），然后使用该对象调用方法（如 stu1.study(2)）。
+- question: 在Student类的__init__方法中，执行`self.name = name`这行代码的作用是什么？
+  options:
+    A: 为Student类本身创建一个类属性
+    B: 为当前创建的Student对象绑定一个名为name的属性，并将传入的name参数值赋给它
+    C: 定义了一个名为name的局部变量，仅在__init__方法内有效
+    D: 将传入的name参数值赋给全局变量
+  answer: B
+  explanation: '`self.name = name` 的作用是将通过参数传入的name值，绑定到当前正在初始化的对象（self）上，成为该对象的一个实例属性。这样，每个不同的Student对象都可以拥有自己独立的name值。'
+- question: 在给定的代码中，创建第一个学生对象 'student1' 时，传递给 `Student` 类的两个参数分别对应什么？
+  options:
+    A: 姓名和学号
+    B: 姓名和年龄
+    C: 学号和知识量
+    D: 姓名和学习时长
+  answer: A
+  explanation: 根据代码 `student1 = Student('张三', 'S2024001')`，传递给 `Student` 类构造函数的两个参数依次是姓名（'张三'）和学号（'S2024001'），这与类定义中
+    `__init__` 方法的参数 `name` 和 `student_id` 相对应。
+- question: 执行代码 `student1.study(2)` 后，`student1` 的 `score` 属性值会变成多少？
+  options:
+    A: '0'
+    B: '1.0'
+    C: '2.0'
+    D: '4.0'
+  answer: B
+  explanation: 在 `study` 方法中，知识增长的计算公式是 `self.score += hours * 0.5`。初始 `score` 为 0.0，学习
+    2 小时后，增长值为 `2 * 0.5 = 1.0`，所以 `score` 变为 1.0。
+- question: 在代码中，`student1.introduce()` 这行语句的主要作用是什么？
+  options:
+    A: 修改 student1 的姓名属性
+    B: 创建一个新的 Student 对象
+    C: 调用 student1 对象的 introduce 方法
+    D: 访问 student1 对象的 student_id 属性
+  answer: C
+  explanation: '`student1.introduce()` 是对象调用其方法的语法。这里 `introduce` 是 `Student` 类中定义的一个方法，调用它会执行该方法内的代码，即打印出对象的姓名和学号。'
+- question: 根据代码，以下哪条语句可以正确访问并打印出学生 '李四' 的学号？
+  options:
+    A: print(student2.name)
+    B: print(student1.student_id)
+    C: print(Student.student_id)
+    D: print(student2.student_id)
+  answer: D
+  explanation: 对象 `student2` 是根据 `Student('李四', 'S2024002')` 创建的，其 `student_id` 属性为
+    'S2024002'。访问对象属性的语法是 `对象名.属性名`，因此 `print(student2.student_id)` 是正确的。
+- question: 在 `study` 方法中，语句 `self.score += hours * 0.5` 里的 `self` 指的是什么？
+  options:
+    A: 调用此方法的那个具体对象
+    B: Student 这个类本身
+    C: 类中的一个固定属性
+    D: Python 语言的关键字，无具体指向
+  answer: A
+  explanation: 在类的方法定义中，`self` 是一个指向调用该方法的当前实例（对象）的引用。当执行 `student1.study(2)` 时，方法内的
+    `self` 就代表 `student1` 这个对象，`self.score` 就是访问该对象自己的 `score` 属性。
+- question: 根据提供的代码和解释，关于类和对象的区别，以下哪个类比最准确？
+  options:
+    A: 类是具体的个体，对象是抽象的模板
+    B: 对象是类的父集，一个对象可以衍生出多个类
+    C: 类和对象是同一个概念的不同说法
+    D: 类是抽象的模板，对象是具体的个体
+  answer: D
+  explanation: 根据内容中的Q1部分，'狗'是一个类，它抽象地定义了所有狗的共同特征和行为；'我的金毛犬多多'是一个对象，它是类的一个具体实例。这准确地说明了类是抽象的模板，对象是具体的个体。
+- question: 在Python中，一个类创建的两个对象（例如student1和student2），修改其中一个对象的属性（如score）会如何影响另一个对象？
+  options:
+    A: 完全不会影响，因为每个对象在内存中都是独立的
+    B: 会同步影响，因为它们的属性是共享的
+    C: 有时会影响，取决于属性的数据类型
+    D: 会导致另一个对象的属性被重置为默认值
+  answer: A
+  explanation: 根据内容中的Q2部分，一个类可以创建多个对象，每个对象在内存中都是独立的，拥有自己独立的属性值。修改student1的score完全不会影响student2的score。
+- question: 在Python类的方法定义中，参数`self`代表什么？
+  options:
+    A: 它代表类本身
+    B: 它代表对象实例本身
+    C: 它是一个指向父类的引用
+    D: 它是一个必须设置为None的占位符
+  answer: B
+  explanation: 根据内容中的Q3部分，`self`代表对象实例本身。当调用一个对象的方法时，Python会自动将该对象作为第一个参数（即`self`）传递给方法，以便方法内部可以访问和操作该具体对象的属性。
+- question: 根据提供的代码示例，调用`student1.study(2)`后，在`study`方法内部如何访问`student1`的`score`属性？
+  options:
+    A: 直接使用变量`score`
+    B: 使用`this.score`
+    C: 使用`student1.score`
+    D: 使用`self.score`
+  answer: D
+  explanation: 根据内容中的Q3部分，在类方法内部，通过`self.score`这样的形式来访问和操作调用该方法的那个具体对象的属性。`self`在调用`student1.study(2)`时自动指向`student1`。
+- question: 关于类和对象的关系，以下哪项描述符合文中内容？
+  options:
+    A: 一个对象只能属于一个类
+    B: 一个类只能创建一个对象
+    C: 对象是类的模具，类由对象生产出来
+    D: 类是对象的模具，可以创建多个独立的对象
+  answer: D
+  explanation: 根据内容中的Q2部分，'一个类就像一个模具，可以生产出无数个饼干（对象）'。这清晰地说明了类是创建对象的模板或模具，并且可以创建多个相互独立的对象。

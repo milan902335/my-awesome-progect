@@ -1,0 +1,191 @@
+{
+  "concept": "内置函数",
+  "concept_slug": "内置函数",
+  "topic": "python核心语法",
+  "quiz_time": "2025-11-25T21:09:57.911503",
+  "total_questions": 15,
+  "correct_count": 15,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "关于内置函数的核心定义，以下哪项描述最准确？",
+      "options": [
+        "需要用户导入外部库才能使用的函数",
+        "编程语言预先定义好，无需用户编写或导入即可直接调用的函数",
+        "由用户自己编写定义的函数",
+        "只包含数学计算功能的函数"
+      ],
+      "user_answer": "编程语言预先定义好，无需用户编写或导入即可直接调用的函数",
+      "correct_answer": "编程语言预先定义好，无需用户编写或导入即可直接调用的函数",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪项不是内置函数的关键特征？",
+      "options": [
+        "涵盖了编程中的常见操作",
+        "通常经过优化，执行效率高且稳定",
+        "需要用户额外编写函数定义代码",
+        "不同编程语言有各自的内置函数集"
+      ],
+      "user_answer": "需要用户额外编写函数定义代码",
+      "correct_answer": "需要用户额外编写函数定义代码",
+      "is_correct": true
+    },
+    {
+      "question": "根据文档中的类比，内置函数最像以下哪种物品？",
+      "options": [
+        "需要自己组装的家具",
+        "定制的专用工具",
+        "需要下载安装的软件",
+        "家里的工具箱"
+      ],
+      "user_answer": "家里的工具箱",
+      "correct_answer": "家里的工具箱",
+      "is_correct": true
+    },
+    {
+      "question": "关于内置函数的语言特定性，以下说法正确的是？",
+      "options": [
+        "所有编程语言的内置函数完全相同",
+        "Python和JavaScript的内置函数完全一样",
+        "不同编程语言有各自的内置函数集，但核心概念相似",
+        "内置函数在不同编程语言中没有任何共同点"
+      ],
+      "user_answer": "不同编程语言有各自的内置函数集，但核心概念相似",
+      "correct_answer": "不同编程语言有各自的内置函数集，但核心概念相似",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪项是使用内置函数的主要优势？",
+      "options": [
+        "减少了用户自己实现时可能出现的错误",
+        "执行效率低但功能强大",
+        "需要从零开始学习复杂实现",
+        "只适合高级程序员使用"
+      ],
+      "user_answer": "减少了用户自己实现时可能出现的错误",
+      "correct_answer": "减少了用户自己实现时可能出现的错误",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，`len()`函数的主要作用是什么？",
+      "options": [
+        "计算列表中所有元素的和",
+        "计算字符串或列表的长度",
+        "将字符串转换为列表",
+        "对列表中的元素进行排序"
+      ],
+      "user_answer": "计算字符串或列表的长度",
+      "correct_answer": "计算字符串或列表的长度",
+      "is_correct": true
+    },
+    {
+      "question": "执行代码 `my_list = [1, 2, 3, 4, 5]; print(len(my_list))` 会输出什么？",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "15"
+      ],
+      "user_answer": "5",
+      "correct_answer": "5",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个函数用于计算列表中所有元素的和？",
+      "options": [
+        "sum()",
+        "len()",
+        "count()",
+        "total()"
+      ],
+      "user_answer": "sum()",
+      "correct_answer": "sum()",
+      "is_correct": true
+    },
+    {
+      "question": "对于字符串 `my_string = 'Hello'`，执行 `len(my_string)` 的结果是？",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "语法错误"
+      ],
+      "user_answer": "5",
+      "correct_answer": "5",
+      "is_correct": true
+    },
+    {
+      "question": "如果 `numbers = [10, 20, 30]`，使用哪个函数可以正确计算其元素总和？",
+      "options": [
+        "len(numbers)",
+        "sum(numbers)",
+        "total(numbers)",
+        "add(numbers)"
+      ],
+      "user_answer": "sum(numbers)",
+      "correct_answer": "sum(numbers)",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，`sum([10, 20, 30])` 的计算结果是什么？",
+      "options": [
+        "30",
+        "50",
+        "100",
+        "60"
+      ],
+      "user_answer": "60",
+      "correct_answer": "60",
+      "is_correct": true
+    },
+    {
+      "question": "使用 `type(my_list)` 检查变量 `my_list` 的数据类型，如果 `my_list` 是一个列表，返回结果是什么？",
+      "options": [
+        "<class 'str'>",
+        "<class 'int'>",
+        "<class 'list'>",
+        "<class 'dict'>"
+      ],
+      "user_answer": "<class 'list'>",
+      "correct_answer": "<class 'list'>",
+      "is_correct": true
+    },
+    {
+      "question": "关于内置函数和自定义函数的区别，以下哪项描述是正确的？",
+      "options": [
+        "内置函数是编程语言自带的，直接可用；自定义函数需要用户自己编写",
+        "内置函数需要用户先定义才能使用，而自定义函数是语言自带的",
+        "内置函数只能用于特定逻辑，而自定义函数覆盖通用操作",
+        "内置函数和自定义函数在定义和使用上没有区别"
+      ],
+      "user_answer": "内置函数是编程语言自带的，直接可用；自定义函数需要用户自己编写",
+      "correct_answer": "内置函数是编程语言自带的，直接可用；自定义函数需要用户自己编写",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，如果自定义了一个与内置函数同名的函数，会发生什么？",
+      "options": [
+        "自定义函数会覆盖内置函数，可能导致错误",
+        "自定义函数会被忽略，内置函数优先使用",
+        "内置函数会自动重命名以避免冲突",
+        "程序会立即报错并停止运行"
+      ],
+      "user_answer": "自定义函数会覆盖内置函数，可能导致错误",
+      "correct_answer": "自定义函数会覆盖内置函数，可能导致错误",
+      "is_correct": true
+    },
+    {
+      "question": "如何确认一个函数是否是Python的内置函数？",
+      "options": [
+        "只能通过记忆所有内置函数名来确认",
+        "内置函数必须从特定模块（如 `math`）导入才能使用",
+        "所有不需要括号调用的函数都是内置函数",
+        "使用 `help(函数名)` 查看说明，如果无需导入模块即可使用，则很可能是内置函数"
+      ],
+      "user_answer": "使用 `help(函数名)` 查看说明，如果无需导入模块即可使用，则很可能是内置函数",
+      "correct_answer": "使用 `help(函数名)` 查看说明，如果无需导入模块即可使用，则很可能是内置函数",
+      "is_correct": true
+    }
+  ]
+}

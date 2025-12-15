@@ -1,0 +1,1422 @@
+{
+  "metadata": {
+    "version": "3.0",
+    "created_at": "2025-11-25T16:00:01.502091",
+    "last_updated": "2025-12-09T15:41:31.993344"
+  },
+  "topics": {
+    "python核心语法": {
+      "name": "Python核心语法",
+      "created_at": "2025-11-25T16:00:01.502091",
+      "modules": {
+        "基础语法": {
+          "name": "基础语法",
+          "description": "掌握Python程序的基本结构和语法元素",
+          "concepts": {
+            "变量": {
+              "name": "变量",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "基础语法",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "数据类型": {
+              "name": "数据类型",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "基础语法",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "运算符": {
+              "name": "运算符",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "基础语法",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "输入输出": {
+              "name": "输入输出",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "基础语法",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "注释": {
+              "name": "注释",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "基础语法",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            }
+          }
+        },
+        "流程控制": {
+          "name": "流程控制",
+          "description": "学习程序执行流程的控制方法",
+          "concepts": {
+            "条件语句": {
+              "name": "条件语句",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "流程控制",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "循环语句": {
+              "name": "循环语句",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "流程控制",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "循环控制": {
+              "name": "循环控制",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "流程控制",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            }
+          }
+        },
+        "函数与模块": {
+          "name": "函数与模块",
+          "description": "理解函数定义和模块化编程",
+          "concepts": {
+            "函数定义": {
+              "name": "函数定义",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "函数与模块",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "参数传递": {
+              "name": "参数传递",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "函数与模块",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "返回值": {
+              "name": "返回值",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "函数与模块",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "作用域": {
+              "name": "作用域",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "函数与模块",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "模块导入": {
+              "name": "模块导入",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "函数与模块",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "内置函数": {
+              "name": "内置函数",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "函数与模块",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            }
+          }
+        },
+        "数据结构": {
+          "name": "数据结构",
+          "description": "掌握Python内置数据结构的特性和操作",
+          "concepts": {
+            "列表": {
+              "name": "列表",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "数据结构",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "元组": {
+              "name": "元组",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "数据结构",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "字典": {
+              "name": "字典",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "数据结构",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "集合": {
+              "name": "集合",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "数据结构",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "字符串操作": {
+              "name": "字符串操作",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "数据结构",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            }
+          }
+        },
+        "异常处理": {
+          "name": "异常处理",
+          "description": "学习错误处理和程序健壮性",
+          "concepts": {
+            "异常类型": {
+              "name": "异常类型",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "异常处理",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "try-except": {
+              "name": "try-except",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "异常处理",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "finally": {
+              "name": "finally",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "异常处理",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "自定义异常": {
+              "name": "自定义异常",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "异常处理",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            }
+          }
+        },
+        "面向对象编程": {
+          "name": "面向对象编程",
+          "description": "理解面向对象编程的基本概念和实现",
+          "concepts": {
+            "类与对象": {
+              "name": "类与对象",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "面向对象编程",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "属性与方法": {
+              "name": "属性与方法",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "面向对象编程",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "继承": {
+              "name": "继承",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "面向对象编程",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "多态": {
+              "name": "多态",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "面向对象编程",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "封装": {
+              "name": "封装",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "面向对象编程",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            },
+            "特殊方法": {
+              "name": "特殊方法",
+              "children": [],
+              "status": {
+                "explained": false,
+                "quiz_generated": false
+              },
+              "mastery": {
+                "best_score_percent": -1
+              },
+              "module_id": "面向对象编程",
+              "relationships": {
+                "prerequisites": [],
+                "dependencies": [],
+                "related": [],
+                "enables": []
+              },
+              "graph_metadata": {
+                "difficulty": 1,
+                "importance": 1,
+                "tags": []
+              }
+            }
+          }
+        }
+      },
+      "concepts": {
+        "变量": {
+          "name": "变量",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-11-25T16:46:18.580817"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "数据类型": {
+          "name": "数据类型",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-11-25T16:52:16.577191"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "运算符": {
+          "name": "运算符",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-11-25T17:00:54.659769"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "输入输出": {
+          "name": "输入输出",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-11-25T17:04:40.218477"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "注释": {
+          "name": "注释",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-11-25T17:12:46.276437"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "条件语句": {
+          "name": "条件语句",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-11-25T20:27:51.356897"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "循环语句": {
+          "name": "循环语句",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-11-25T20:32:39.288300"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "循环控制": {
+          "name": "循环控制",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-11-25T20:35:31.701271"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "函数定义": {
+          "name": "函数定义",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-11-25T20:38:24.593184"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "参数传递": {
+          "name": "参数传递",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-11-25T20:43:11.028682"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "返回值": {
+          "name": "返回值",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-11-25T20:50:10.971461"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "作用域": {
+          "name": "作用域",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-11-25T20:56:14.017144"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "模块导入": {
+          "name": "模块导入",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-11-25T21:06:42.981928"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "内置函数": {
+          "name": "内置函数",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-11-25T21:09:57.913552"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "列表": {
+          "name": "列表",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-11-25T21:21:16.874222"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "元组": {
+          "name": "元组",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-11-29T22:39:07.281367"
+          },
+          "mastery": {
+            "best_score_percent": 94.44444444444444
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "字典": {
+          "name": "字典",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false
+          },
+          "mastery": {
+            "best_score_percent": -1
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "集合": {
+          "name": "集合",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-09T14:43:24.078256"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "字符串操作": {
+          "name": "字符串操作",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-09T14:49:53.795869"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "异常类型": {
+          "name": "异常类型",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-09T14:54:04.985487"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "try-except": {
+          "name": "try-except",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-09T14:59:47.825785"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "finally": {
+          "name": "finally",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-09T15:04:24.069260"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "自定义异常": {
+          "name": "自定义异常",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-09T15:12:05.277078"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "类与对象": {
+          "name": "类与对象",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-09T15:19:05.787939"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "属性与方法": {
+          "name": "属性与方法",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-09T15:23:20.222414"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "继承": {
+          "name": "继承",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-09T15:26:57.844902"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "多态": {
+          "name": "多态",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-09T15:31:10.555063"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "封装": {
+          "name": "封装",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-09T15:35:08.318453"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        },
+        "特殊方法": {
+          "name": "特殊方法",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-09T15:41:31.993344"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          },
+          "relationships": {
+            "prerequisites": [],
+            "dependencies": [],
+            "related": [],
+            "enables": []
+          },
+          "graph_metadata": {
+            "difficulty": 1,
+            "importance": 1,
+            "tags": []
+          }
+        }
+      },
+      "graph": {
+        "relationships": {}
+      }
+    }
+  },
+  "graph": {
+    "relationships": {},
+    "layout": {},
+    "styles": {}
+  }
+}
